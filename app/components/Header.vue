@@ -184,13 +184,13 @@ function scrollToTop() {
         <template #item-trailing> <div></div> </template>
 
         <template #projects-content="{ item }">
-          <div class="grid gap-5 p-6 lg:w-200 grid-cols-12">
-            <div class="col-span-6">
+          <div class="grid lg:min-w-200 grid-cols-12">
+            <div class="col-span-6 px-10 py-10 bg-surface/80">
               <ul class="list-none">
                 <li
                   v-for="(child, i) in item.children"
                   :key="i"
-                  class="not-first:mt-3"
+                  class="not-first:mt-4"
                 >
                   <ULink :to="child.to" :target="child.target" class="group">
                     <div class="flex items-center gap-2">
@@ -215,7 +215,7 @@ function scrollToTop() {
               </ul>
             </div>
 
-            <div class="col-span-4">
+            <div class="col-span-4 border-l border-border px-10 py-10">
               <h2 class="text-xl font-notch">
                 {{ $t("home.developerTools.subtitle") }}
               </h2>

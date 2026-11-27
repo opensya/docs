@@ -88,12 +88,6 @@
       "description": "A building block should remain useful as the project evolves or another team takes over maintenance. That’s why we prioritize readable code, document the decisions that matter, and fix the problems that emerge in use.",
       "action": "Read the manifesto"
     },
-    "origins": {
-      "title": "Opensya was founded in Senegal",
-      "description": "From Senegal, we want to contribute to the software foundations that teams around the world can build on. Openness makes that ambition tangible. A team can read a building block’s code, understand the decisions that shaped it, and adapt it to a need we hadn’t anticipated.",
-      "sovereignty": "That’s also how we think about digital sovereignty. It starts with the ability to understand the tools you rely on, choose which ones you adopt, and contribute to how they evolve.",
-      "action": "Read the manifesto"
-    },
     "insideOpensya": {
       "title": "Inside Opensya",
       "description": "A building block takes shape through decisions, experiments, and rethinking earlier choices. In Inside Opensya, we share what we’re building, why we make the choices we do, and what early use leads us to reconsider.",

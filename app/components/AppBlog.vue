@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { withLeadingSlash } from "ufo";
 import type { Collections } from "@nuxt/content";
+import type { BreadcrumbItem } from "@nuxt/ui";
 
 const { locale, localeCodes } = useI18n();
+const localePath = useLocalePath();
 const props = defineProps<{ slug?: string | string[]; isBlog?: boolean }>();
 
 const _slug = computed(() =>
@@ -58,6 +60,27 @@ if (!page.value) {
 const title = page.value?.seo?.title || page.value?.title;
 const description = page.value?.seo?.description || page.value?.description;
 
+const breads = computed(() => {
+  const items: BreadcrumbItem[] = [
+    {
+      label: $t("blog.header.title"),
+      to: localePath({ name: "blog" }),
+    },
+  ];
+
+  if (page.value?.category) {
+    items.push({
+      label: $t(`blog.categories.${page.value.category}.title`),
+      to: localePath({
+        name: "blog-category-code",
+        params: { code: page.value.category },
+      }),
+    });
+  }
+
+  return items;
+});
+
 useSeoMeta({
   title,
   ogTitle: title,
@@ -78,6 +101,12 @@ defineOgImage("BlogPost.takumi", {
         <div class="w-70 mt-12 md:mt-24 lg:mt-45 max-lg:hidden"></div>
 
         <UContainer class="max-w-5xl space-y-5">
+          <UBreadcrumb :items="breads" class="mx-auto justify-center w-max">
+            <template #separator>
+              <span class="mx-2 text-muted">/</span>
+            </template>
+          </UBreadcrumb>
+
           <h1 class="font-notch text-center">
             {{ page.title }}
           </h1>
