@@ -1,6 +1,8 @@
 import { defineContentConfig, defineCollection, z } from "@nuxt/content";
 
 const blogSchema = z.object({
+  index: z.string().optional(),
+  locale: z.string().optional(),
   subtitle: z.string().optional(),
   author: z.string().optional(),
   date: z.string().optional(),

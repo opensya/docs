@@ -1,4 +1,6 @@
 ---
+id: aVDk25NtCCvRuwPl
+locale: fr
 title: "Le noyau hexagonal, ou comment faire évoluer vos logiciels sans repartir de zéro"
 subtitle: "Préserver le travail accompli quand les outils changent."
 description: "Nous expliquons comment Opensya sépare les règles d’un service des outils qui les font fonctionner, pour que les équipes puissent les réutiliser et les faire évoluer."

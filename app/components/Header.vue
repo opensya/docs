@@ -81,6 +81,11 @@ const items = computed(() => {
       to: localePath({ name: "blog" }),
     },
 
+    {
+      label: $t("about.header.title"),
+      to: localePath({ name: "about" }),
+    },
+
     // {
     //   label: "GitHub",
     //   icon: "i-simple-icons-github",
@@ -257,9 +262,10 @@ function scrollToTop() {
           GitHub
         </UButton> -->
 
+        <UColorModeButton v-if="!$colorMode.forced" />
+
         <AppLanguage v-slot="{ label }">
           <UButton
-            :label
             icon="i-lucide-globe"
             color="neutral"
             variant="ghost"

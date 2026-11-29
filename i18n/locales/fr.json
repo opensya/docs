@@ -185,6 +185,133 @@
       "inside": { "title": "Inside Opensya" }
     }
   },
+  "about": {
+    "header": {
+      "title": "À propos"
+    },
+    "seo": {
+      "title": "À propos d’Opensya — L’histoire de nos premières briques",
+      "description": "De Tarico et Worcable à Runable et Epizod, découvrez comment des problèmes rencontrés en développant des applications ont donné naissance à Opensya."
+    },
+    "hero": {
+      "title": "Tout a commencé par une règle de formulaire.",
+      "description": "En développant Tarico, Mamadou Dia voulait pouvoir reprendre dans une autre application une règle qu’il avait déjà écrite. Cette question a fini par changer ce qu’il voulait construire.",
+      "primaryAction": "Lire notre histoire"
+    },
+    "story": {
+      "title": "Comment Opensya a pris forme",
+      "items0": {
+        "tarico": {
+          "project": "Tarico",
+          "title": "Avant Opensya, il y avait Tarico",
+          "description": "Mamadou travaillait sur un générateur de formulaires nommé Tarico. Il avait besoin de règles de validation qui fonctionnent dans plusieurs environnements et qu’il puisse reprendre d’un projet à l’autre. La règle répondait déjà au besoin. Restait à faire en sorte qu’elle puisse servir ailleurs."
+        },
+        "worcable": {
+          "project": "Worcable",
+          "title": "Et si d’autres pouvaient prolonger le travail ?",
+          "description": "Avec Worcable, un logiciel de recrutement open source, l’idée a pris une autre dimension. Mamadou voulait que d’autres développeurs puissent créer des extensions et que chaque équipe installe celles qui correspondent à sa façon de recruter. Le système d’extensions de Nuxt ne répondait pas à ce besoin. Il a alors essayé d’intégrer Vue directement à NestJS."
+        },
+        "runable": {
+          "project": "Runable",
+          "title": "Choisir son serveur et retrouver ses repères",
+          "description": "Avec NestJS, Mamadou retrouvait la liberté de choisir son serveur. Il perdait aussi ce qui lui faisait gagner du temps dans Nuxt, comme le routage par fichiers et le chargement des données. Il a créé Runable pour retrouver ces conventions tout en gardant le choix du serveur."
+        },
+        "epizod": {
+          "project": "Epizod",
+          "title": "Une règle à écrire, une règle à maintenir",
+          "description": "Le problème des formulaires restait entier. Écrire la même règle dans le navigateur et sur le serveur, c’était devoir penser à la modifier deux fois chaque fois qu’elle changeait. Epizod est né de cette friction. Une équipe peut définir une règle à un seul endroit et la réutiliser des deux côtés."
+        },
+        "origin": {
+          "project": "Opensya",
+          "title": "Créer au Sénégal des outils utiles partout",
+          "description": "Mamadou portait depuis longtemps une ambition : créer depuis le Sénégal des technologies utiles à des équipes partout dans le monde. Avec Runable et Epizod, cette ambition a commencé à prendre forme. Des outils conçus pour résoudre les problèmes qu’il rencontrait pouvaient désormais aider d’autres développeurs à faire avancer leurs propres projets, où qu’ils travaillent. C’est de cette rencontre entre une ambition de longue date et un travail déjà engagé qu’est née Opensya."
+        }
+      },
+
+      "items": {
+        "tarico": {
+          "project": "Tarico",
+          "title": "Avant Opensya, il y avait Tarico",
+          "description": "En développant le générateur de formulaires de Tarico, Mamadou s’est posé une question simple. Si une règle de validation répond déjà au besoin, pourquoi faudrait-il la réécrire pour l’utiliser dans une autre application ? Cette question, d’abord limitée aux formulaires, allait bientôt se poser à l’échelle d’un logiciel entier."
+        },
+        "worcable": {
+          "project": "Worcable",
+          "title": "Avec Worcable, d’autres devaient pouvoir prendre le relais",
+          "description": "Sur Worcable, un logiciel de recrutement open source, Mamadou voulait que d’autres développeurs puissent créer des extensions et que chaque équipe installe celles dont elle avait besoin. Le système d’extensions de Nuxt ne répondait pas à ce besoin. Il a alors essayé d’intégrer Vue directement à NestJS. Ce changement lui redonnait la main sur le serveur, mais il perdait une partie de ce qui lui faisait gagner du temps."
+        },
+        "runable": {
+          "project": "Runable",
+          "title": "Changer de serveur sans perdre ses repères",
+          "description": "Le routage par fichiers et le chargement des données restaient utiles à Worcable après le changement de serveur. Mamadou a créé Runable pour retrouver ces conventions avec le serveur de son choix. Cette expérience lui a donné une réponse à la question posée par Tarico : une partie du travail peut continuer à servir quand les outils autour d’elle changent. Restait à appliquer cette idée aux formulaires."
+        },
+        "epizod": {
+          "project": "Epizod",
+          "title": "Une règle à écrire, une règle à maintenir",
+          "description": "La question de Tarico se posait déjà au sein d’une même application. Il fallait souvent écrire une règle de validation dans le navigateur, puis l’écrire à nouveau sur le serveur. Avec Epizod, une équipe peut définir cette règle une seule fois et la réutiliser des deux côtés. Comme Runable, Epizod est devenu un outil que d’autres équipes peuvent reprendre, avec leurs propres choix techniques."
+        },
+        "origin": {
+          "project": "Opensya",
+          "title": "Créer au Sénégal des outils utiles partout",
+          "description": "Voir des outils nés de ses propres besoins pouvoir servir à d’autres projets rejoignait une ambition que Mamadou portait depuis longtemps : créer depuis le Sénégal des technologies utiles à des équipes partout dans le monde. Avec Runable et Epizod, cette ambition avait pris une forme concrète. Opensya est née pour poursuivre ce travail et mettre ces briques à la disposition d’équipes qui pourront en faire des choses auxquelles nous n’avons pas encore pensé."
+        }
+      }
+    },
+    "approach": {
+      "highlight": "En cherchant comment faire avancer Worcable, Mamadou a compris que les outils dont il avait besoin pouvaient aussi servir à des équipes qui ne feraient jamais de logiciel de recrutement.",
+      "title": "C’est là qu’Opensya a pris sa direction",
+      "description": "Nous avons choisi de consacrer du temps à ces fondations. Chaque brique répond à un besoin précis et peut être reprise dans un autre projet. Nous prenons le temps de séparer les règles qu’elle porte des outils utilisés pour les exécuter, parce que ces outils finiront parfois par changer.",
+      "example": {
+        "title": "Préserver ce que l’équipe a déjà construit",
+        "description": "Une équipe change de base de données. Elle a déjà passé du temps à définir ce qui rend une commande valide ou qui peut l’approuver. Ces décisions restent utiles. Notre travail consiste à faire en sorte que l’équipe puisse les conserver quand elle change la façon de stocker ses données."
+      }
+    },
+    "progress": {
+      "title": "Ce qui a déjà pris forme",
+      "items": {
+        "published": {
+          "title": "Quatre premières versions publiées",
+          "description": "Runable, Epizod, Persistence et Syt sont publiés sur npm et GitHub. Runable est en cours de refonte."
+        },
+        "authen": {
+          "title": "Authen en développement",
+          "description": "Le code de notre projet d’identité et d’authentification est accessible sur GitHub.",
+          "action": "En savoir plus"
+        }
+      }
+    },
+
+    "journal": {
+      "title": "L’histoire continue dans Inside Opensya",
+      "description": "Nous y racontons les décisions qui font avancer les projets et les raisons qui nous amènent parfois à reprendre une idée depuis le début.",
+      "action": "Lire Inside Opensya"
+    },
+
+    "faq": {
+      "title": "FAQ",
+      "items": [
+        {
+          "question": "Par où commencer si mon application fonctionne déjà ?",
+          "answer": "Par un besoin précis qui vous coûte du temps. Si votre équipe maintient les mêmes règles de validation dans le navigateur et sur le serveur, essayez Epizod sur un seul formulaire. Vous pourrez voir quelles règles vous pouvez partager et ce que leur intégration demande dans votre application."
+        },
+        {
+          "question": "Qu’est-ce que je peux garder si je change de framework ou de base de données ?",
+          "answer": "Les règles de votre application peuvent rester les mêmes. Une demande de congé doit toujours être approuvée avant de déduire les jours du solde, quelle que soit la base de données. Si cette règle est séparée du stockage, vous pouvez la conserver et adapter la façon dont l’application enregistre le solde."
+        },
+        {
+          "question": "Si j’adopte une brique, dois-je aussi intégrer les autres ?",
+          "answer": "Vous pouvez adopter une brique pour le seul besoin qu’elle couvre. Par exemple, vous pouvez utiliser Epizod pour partager les règles de vos formulaires tout en gardant votre framework et votre système d’authentification. Vous pouvez ensuite évaluer d’autres briques à mesure que de nouveaux besoins apparaissent."
+        },
+        {
+          "question": "Comment savoir si une brique est prête pour mon projet ?",
+          "answer": "Consultez les versions publiées et les limites documentées, puis testez un cas représentatif. Si vous évaluez une brique pour vos formulaires, essayez un formulaire qui contient vos règles les plus complexes. Cela vous aidera à voir ce que vous pouvez reprendre tel quel et ce que vous devrez adapter."
+        },
+        {
+          "question": "Que se passe-t-il si j’ai besoin d’une adaptation propre à mon projet ?",
+          "answer": "Commencez par regarder ce qui peut être configuré ou adapté dans votre intégration. Si vous devez modifier la brique elle-même, sa licence précise les droits dont vous disposez. Si l’adaptation peut aussi servir à d’autres équipes, vous pouvez décrire le besoin dans le dépôt pour en discuter avant d’écrire le code."
+        }
+      ]
+    }
+  },
 
   "home_0": {
     "hero": {

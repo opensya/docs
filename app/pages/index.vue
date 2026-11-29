@@ -7,7 +7,7 @@ useSeoMeta({
   twitterCard: "summary",
 });
 
-definePageMeta({ colorMode: "light" });
+// definePageMeta({ colorMode: "light" });
 
 const localePath = useLocalePath();
 
@@ -67,7 +67,7 @@ const currentItem = ref(2);
     </AppScrollShrinkContainer> -->
 
     <div
-      class="relative h- flex flex-col justify-center overflow-hidden border-b-2 border-border"
+      class="relative h-screen flex flex-col justify- overflow-hidden border-b- border-border"
     >
       <!-- <img
           src="/images/n1.gif"
@@ -79,29 +79,45 @@ const currentItem = ref(2);
           class="absolute inset-0 backdrop-blur-xl bg-radial-[at_25%_25%] from-ink-50/80 to-ink-200/80"
         ></div> -->
 
-      <UContainer class="relative mt-40 mb-20 flex flex-col items- text-">
-        <h1 class="max-w-9xl font-notch text-hero-sm">
+      <AppPulse class="w-full h-full absolute inset-4" />
+
+      <div
+        class="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-default"
+      ></div>
+
+      <UContainer
+        class="relative mt-40 mb-20 flex flex-col items- text- h-full"
+      >
+        <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
-          <!-- {{ $t("home.mission.highlight") }} -->
         </h1>
+
+        <!-- <h1 class="max-w-4xl font-notch text-4xl">
+          {{ $t("home.hero.title") }}
+        </h1> -->
         <p class="max-w-150 mt-5">
           {{ $t("home.hero.description") }}
         </p>
 
-        <div class="mt-20 flex flex-wrap gap-3">
+        <div class="mt-auto pt-50 flex flex-wrap gap-3">
           <UButton
             href="#projects"
             rel="noopener noreferrer"
             variant="solid"
             color="primary"
             size="2xl"
-            class="font-normal"
+            class="font-normal group"
           >
             <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
             {{ $t("home.hero.primaryAction") }}
+
+            <UIcon
+              name="i-lucide-arrow-right"
+              class="size-6 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+            />
           </UButton>
 
-          <UButton
+          <!-- <UButton
             :to="$localePath({ name: 'manifesto' })"
             variant="ghost"
             color="neutral"
@@ -109,7 +125,7 @@ const currentItem = ref(2);
             class="font-normal"
           >
             {{ $t("home.hero.secondaryAction") }}
-          </UButton>
+          </UButton> -->
         </div>
       </UContainer>
     </div>
@@ -201,9 +217,11 @@ const currentItem = ref(2);
             v-for="project in projects"
             :key="project.key"
             data-slot="project"
-            class="group flex h-full flex-col rounded-lg border-border bg-surface shadow-xs ring-0"
+            class="group flex h-full flex-col rounded-3xl border border-border bg- shadow-xs ring-0"
           >
-            <div class="flex-1 space-y-4 p-6 sm:p-8">
+            <div
+              class="flex-1 space-y-4 p-6 sm:p-8 bg-surface rounded-3xl border-b border-default"
+            >
               <h3 class="font-display text-h3 text-fg">
                 {{ $t(`home.projects.items.${project.key}.name`) }}
               </h3>
@@ -217,7 +235,7 @@ const currentItem = ref(2);
               </p>
             </div>
 
-            <div class="border-t border-default px-6 sm:px-8 py-4 mt-auto">
+            <div class="px-6 sm:px-8 py-4 mt-auto">
               <NuxtLink
                 :to="project.url"
                 :target="project.target"
@@ -241,8 +259,14 @@ const currentItem = ref(2);
     </section>
 
     <section class="durability relative">
-      <div class="back"></div>
-      <div class="fond"></div>
+      <!-- <div class="back"></div> -->
+      <!-- <div class="fond"></div> -->
+
+      <AppPulseLogo class="w-full h-full absolute inset-0" />
+
+      <div
+        class="absolute inset-0 bg-linear-to-b from-default via-transparent to-default"
+      ></div>
 
       <!-- <svg
         data-v-9e6b499c=""
@@ -286,7 +310,7 @@ const currentItem = ref(2);
       </svg> -->
 
       <div
-        class="py-16 sm:py-24 lg:py-28 relative overflow-hidden border-default"
+        class="py-16 sm:py-24 lg:py-36 relative overflow-hidden border-default"
       >
         <!-- <div class="absolute inset-0">
           <UContainer
@@ -384,8 +408,10 @@ const currentItem = ref(2);
               </div>
 
               <div
-                class="col-start-1 row-start-1 self-end rounded-lg bg-surface"
-                :class="{ 'rounded-[16remgg]!': currentItem !== index }"
+                class="col-start-1 row-start-1 self-end rounded-lg bg- border border-accented"
+                :class="{
+                  'rounded-[16remgg]!': currentItem !== index,
+                }"
               >
                 <div
                   class="grid px-7 transition-[grid-template-rows,opacity] duration-300 ease-in-out motion-reduce:transition-none"
@@ -551,40 +577,48 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <ScrollRevealText
-      class="max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8"
-      :text="$t('home.contribute.highlight')"
-      :ui="{
-        text: 'text-hero-sm font-light font-notch max-w-400 text-center',
-      }"
-    >
-      <template #after="{ isFullyRevealed }">
-        <div :class="{ 'opacity-0': !isFullyRevealed }" class="mt-6">
-          <div class="max-w-3xl mx-auto text-center">
-            <p class="section-eyebrow">{{ $t("home.contribute.eyebrow") }}</p>
+    <section class="relative border-t border-border">
+      <ScrollRevealText
+        class="max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8"
+        :text="$t('home.contribute.highlight')"
+        :ui="{
+          text: 'text-hero-sm font-light font-notch max-w-400 text-center',
+        }"
+      >
+        <template #after="{ isFullyRevealed }">
+          <AppPulse class="w-full h-full absolute inset-0" />
 
-            <h2 class="mt-4 text-4xl font-notch text-primary">
-              {{ $t("home.contribute.title") }}
-            </h2>
+          <div
+            class="absolute inset-0 bg-linear-to-b from-default via-transparent to-transparent"
+          ></div>
 
-            <p class="mt-5 text-lg font-light">
-              {{ $t("home.contribute.description") }}
-            </p>
+          <div :class="{ 'opacity-0': !isFullyRevealed }" class="mt-6 relative">
+            <div class="max-w-3xl mx-auto text-center">
+              <p class="section-eyebrow">{{ $t("home.contribute.eyebrow") }}</p>
 
-            <div class="mt-8 flex justify-center gap-3">
-              <UButton
-                to="mailto:contact@opensya.com"
-                size="2xl"
-                class="font-normal"
-                color="neutral"
-              >
-                {{ $t("home.contribute.action") }}
-              </UButton>
+              <h2 class="mt-4 text-4xl font-notch text-primary">
+                {{ $t("home.contribute.title") }}
+              </h2>
+
+              <p class="mt-5 text-lg font-light">
+                {{ $t("home.contribute.description") }}
+              </p>
+
+              <div class="mt-8 flex justify-center gap-3">
+                <UButton
+                  to="mailto:contact@opensya.com"
+                  size="2xl"
+                  class="font-normal"
+                  color="neutral"
+                >
+                  {{ $t("home.contribute.action") }}
+                </UButton>
+              </div>
             </div>
           </div>
-        </div>
-      </template>
-    </ScrollRevealText>
+        </template>
+      </ScrollRevealText>
+    </section>
   </main>
 </template>
 

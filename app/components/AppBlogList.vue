@@ -67,7 +67,7 @@ function getRandomInt(min: number, max: number) {
         <article
           v-for="(post, index) in posts"
           :key="index"
-          class="relative border-border rounded-3xl overflow-hidden hover:shadow-2xl"
+          class="relative border border-transparent rounded-3xl overflow-hidden hover:shadow-sm hover:border-border"
         >
           <NuxtLink
             :to="
@@ -83,8 +83,7 @@ function getRandomInt(min: number, max: number) {
 
           <div class="relative pointer-events-none">
             <div
-              data-slot="header"
-              class="relative overflow-hidden aspect-video w-full pointer-events-none rounded-2xl bg-surface mb-3"
+              class="relative overflow-hidden aspect-video w-full pointer-events-none rounded- bg-surface mb-3"
             >
               <div
                 class="absolute inset-0 rounded-[inherit] border-b border-border -linear-to-t to-30% from-default to-transparent flex items-center justify-center p-6"
