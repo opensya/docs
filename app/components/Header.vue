@@ -67,6 +67,11 @@ const items = computed(() => {
     },
 
     {
+      label: $t("about.header.title"),
+      to: localePath({ name: "about" }),
+    },
+
+    {
       label: $t("leadership.title"),
       to: localePath({ name: "leadership" }),
     },
@@ -79,11 +84,6 @@ const items = computed(() => {
     {
       label: $t("blog.header.title"),
       to: localePath({ name: "blog" }),
-    },
-
-    {
-      label: $t("about.header.title"),
-      to: localePath({ name: "about" }),
     },
 
     // {
@@ -249,7 +249,7 @@ function scrollToTop() {
 
             <div class="p-6 flex flex-wrap gap-3">
               <UButton
-                href="#projects"
+                :to="$localePath({ name: 'projects' })"
                 rel="noopener noreferrer"
                 variant="solid"
                 color="primary"

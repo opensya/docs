@@ -16,6 +16,8 @@
       "title": "Ce que nous construisons",
       "lead": "Comment partager des comptes entre plusieurs applications ? Comment appliquer les mêmes règles à vos données, quel que soit le point d’entrée ?",
       "description": "Ce sont des problèmes que l’on retrouve d’un projet à l’autre. Nous travaillons sur les briques qui permettent d’y répondre.",
+      "primaryAction": "Tous les projets",
+
       "items": {
         "persistence": {
           "name": "OpenSya Persistence",
@@ -57,6 +59,7 @@
       "title": "Des outils pour le travail quotidien des développeurs",
       "subtitle": "Outils de développement",
       "description": "L’indépendance technique se joue aussi dans des décisions très concrètes. Où définir les règles d’un formulaire ? Quel serveur utiliser avec Vue ? Comment vérifier la configuration d’un projet TypeScript ?",
+      "primaryAction": "Plus d'outils",
 
       "items": {
         "runable": {
@@ -131,7 +134,7 @@
       "title": "Aidez-nous à améliorer nos outils",
       "eyebrow": "Construisons ensemble",
       "description": "Un exemple vous aurait aidé à démarrer ? Une intégration vous a bloqué ? Ouvrez une issue dans le dépôt concerné et décrivez ce que vous essayiez de faire.",
-      "action": "Trouver le dépôt de votre outil"
+      "action": "Ouvrir une discussion"
     }
   },
   "blog": {
@@ -334,6 +337,20 @@
       "title": "Dernières notes",
       "action": "Lire la suite",
       "empty": "Les premières notes de construction seront publiées ici."
+    }
+  },
+
+  "projects": {
+    "header": { "title": "Nos projcts" },
+
+    "seo": {
+      "title": "Projets open source | Opensya",
+      "description": "Découvrez les projets Opensya pour la gestion des données, l’authentification et le développement d’applications Vue et TypeScript."
+    },
+
+    "hero": {
+      "title": "Trouvez la brique adaptée à votre projet",
+      "description": "Vos clients doivent accéder à plusieurs applications avec le même compte ? Vos données doivent suivre les mêmes règles, quelle que soit la façon dont elles sont modifiées ? Chaque projet ci-dessous répond à un besoin précis. Commencez par celui que vous cherchez à résoudre."
     }
   },
 
@@ -818,6 +835,7 @@
     "status": "Authen, Workspace et One RH sont en développement.",
     "projects": "Projets",
     "tools": "Outils",
+    "ressourcies": "Ressources",
     "company": "Opensya",
     "vision": "Vision",
     "leadership": "Leadership",

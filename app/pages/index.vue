@@ -66,7 +66,7 @@ const currentItem = ref(2);
     >
     </AppScrollShrinkContainer> -->
 
-    <div
+    <section
       class="relative lg:h-screen flex flex-col justify- overflow-hidden border-b- border-border"
     >
       <!-- <img
@@ -86,26 +86,28 @@ const currentItem = ref(2);
       ></div>
 
       <UContainer
-        class="relative mt-40 mb-20 flex flex-col items- text- h-full"
+        class="relative mt-24 md:mt-40 mb-20 flex flex-col justify-start text- h-full"
       >
-        <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
-          {{ $t("home.hero.title") }}
-        </h1>
-
-        <!-- <h1 class="max-w-4xl font-notch text-4xl">
+        <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
         </h1> -->
-        <p class="max-w-150 mt-5">
+
+        <h1
+          class="max-w-4xl font-notch text-4xl md:text-6xl lg:mt-24 lg:ml-auto lg:text-right"
+        >
+          {{ $t("home.hero.title") }}
+        </h1>
+        <p class="max-w-150 mt-5 text-muted lg:ml-auto lg:text-right">
           {{ $t("home.hero.description") }}
         </p>
 
-        <div class="mt-auto pt-10 lg:mt-50 flex flex-wrap gap-3">
+        <div class="mt-auto pt-18 flex flex-wrap gap-3">
           <UButton
-            href="#projects"
+            :to="$localePath({ name: 'projects' })"
             rel="noopener noreferrer"
             variant="solid"
-            color="primary"
-            size="2xl"
+            color="neutral"
+            size="3xl"
             class="font-normal group"
           >
             <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
@@ -113,7 +115,7 @@ const currentItem = ref(2);
 
             <UIcon
               name="i-lucide-arrow-right"
-              class="size-6 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+              class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
             />
           </UButton>
 
@@ -121,14 +123,14 @@ const currentItem = ref(2);
             :to="$localePath({ name: 'inside-opensya' })"
             variant="ghost"
             color="neutral"
-            size="2xl"
+            size="3xl"
             class="font-normal"
           >
             {{ $t("home.hero.secondaryAction") }}
           </UButton>
         </div>
       </UContainer>
-    </div>
+    </section>
 
     <section class="relative hidden md:min-h- bg- text- border- border-default">
       <div
@@ -193,7 +195,7 @@ const currentItem = ref(2);
       id="projects"
       data-slot="projects"
       aria-labelledby="projects-title"
-      class="scroll-mt-24 pt-30 pb-16 sm:pb-24"
+      class="scroll-mt-24 pb-16 sm:pb-24"
     >
       <UContainer>
         <header data-slot="header" class="mb-8 max-w-3xl space-y-4 sm:mb-12">
@@ -254,6 +256,25 @@ const currentItem = ref(2);
               </NuxtLink>
             </div>
           </article>
+        </div>
+
+        <div class="mt-auto pt-18 flex flex-wrap gap-3">
+          <UButton
+            :to="$localePath({ name: 'projects' })"
+            rel="noopener noreferrer"
+            variant="solid"
+            color="neutral"
+            size="2xl"
+            class="font-normal group"
+          >
+            <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+            {{ $t("home.projects.primaryAction") }}
+
+            <UIcon
+              name="i-lucide-arrow-right"
+              class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+            />
+          </UButton>
         </div>
       </UContainer>
     </section>
@@ -541,6 +562,25 @@ const currentItem = ref(2);
             </div>
           </article>
         </div>
+
+        <div class="mt-auto pt-8 flex flex-wrap gap-3">
+          <UButton
+            :to="$localePath({ name: 'projects', hash: '#developer-tools' })"
+            rel="noopener noreferrer"
+            variant="solid"
+            color="neutral"
+            size="2xl"
+            class="font-normal group"
+          >
+            <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+            {{ $t("home.developerTools.primaryAction") }}
+
+            <UIcon
+              name="i-lucide-arrow-right"
+              class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+            />
+          </UButton>
+        </div>
       </UContainer>
     </section>
 
@@ -606,7 +646,8 @@ const currentItem = ref(2);
 
               <div class="mt-8 flex justify-center gap-3">
                 <UButton
-                  to="mailto:contact@opensya.com"
+                  href="https://github.com/orgs/opensya/discussions"
+                  target="_blank"
                   size="2xl"
                   class="font-normal"
                   color="neutral"
