@@ -69,6 +69,12 @@ const active = computed({
 
 <template>
   <div class="relative h- flex flex-col justify-center overflow-hidden">
+    <AppPulse class="w-full h-full absolute inset-0" />
+
+    <div
+      class="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-default"
+    ></div>
+
     <UContainer class="relative mt-40 mb-20 flex flex-col items- text-">
       <h1 class="max-w-9xl font-notch text-hero-sm">
         {{

@@ -16,6 +16,13 @@ const { locale } = useI18n();
 const localePath = useLocalePath();
 const articleIndex = "GLwW5LR4iMMpdpcL";
 
+useSeoMeta({
+  title: $t("about.seo.title"),
+  description: $t("about.seo.description"),
+  ogTitle: $t("about.seo.title"),
+  ogDescription: $t("about.seo.description"),
+});
+
 const { data: post } = await useAsyncData(
   computed(() => `about-article:${articleIndex}:${locale.value}`),
   () => {
@@ -235,68 +242,75 @@ onUnmounted(() => {
 
   <section class="pt-12 lg:pt-24">
     <UContainer>
-      <h2 class="max-w-9xl font-notch text-3xl my-5 mx-5">
+      <!-- <h2 class="max-w-9xl font-notch text-3xl my-5 mx-5">
         {{ $t("about.progress.title") }}
-      </h2>
+      </h2> -->
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
-        <div class="bg-surface p-8 rounded-3xl">
-          <h3 class="mb-2 text-xl">
-            {{ $t("about.progress.items.published.title") }}
-          </h3>
-          <p>
-            {{ $t("about.progress.items.published.description") }}
-          </p>
-        </div>
-
-        <div class="bg-surface p-8 rounded-3xl">
-          <h3 class="mb-2 text-xl">
-            {{ $t("about.progress.items.authen.title") }}
-          </h3>
-          <p>
-            {{ $t("about.progress.items.authen.description") }}
-          </p>
-
-          <UButton
-            :to="$localePath({ name: 'authen' })"
-            rel="noopener noreferrer"
-            variant="solid"
-            color="neutral"
-            size="xl"
-            class="rounded- mt-5"
+      <div class="border border-border rounded-3xl overflow-hidden">
+        <div class="bg-surface border-b border-border rounded-3xl">
+          <h2
+            class="max-w-9xl font-notch text-3xl py-5 px-8 rounded-b-3xl border-b border-border"
           >
-            {{ $t("about.progress.items.authen.action") }}
-          </UButton>
-        </div>
-      </div>
-    </UContainer>
-  </section>
+            {{ $t("about.progress.title") }}
+          </h2>
 
-  <section class="pb-12 lg:pb-24 mt-2">
-    <UContainer>
-      <div class="grid grid-cols-12 gap-2 bg-surface rounded-3xl p-10">
-        <div class="col-span-8">
-          <h3 class="mb-2 text-xl">
-            {{ $t("about.journal.title") }}
-          </h3>
-          <p>
-            {{ $t("about.journal.description") }}
-          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2 rounded-b-3xl">
+            <div class="p-8 rounded- max-md:border-b border-border">
+              <h3 class="mb-2 text-xl">
+                {{ $t("about.progress.items.published.title") }}
+              </h3>
+              <p>
+                {{ $t("about.progress.items.published.description") }}
+              </p>
+            </div>
+
+            <div class="p-8 rounded-3xl">
+              <h3 class="mb-2 text-xl">
+                {{ $t("about.progress.items.authen.title") }}
+              </h3>
+              <p>
+                {{ $t("about.progress.items.authen.description") }}
+              </p>
+
+              <NuxtLink
+                :to="$localePath({ name: 'authen' })"
+                class="arrow-link group mt-3"
+              >
+                {{ $t("about.progress.items.authen.action") }}
+
+                <UIcon
+                  :name="'i-lucide-arrow-right'"
+                  class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                />
+              </NuxtLink>
+            </div>
+          </div>
         </div>
 
-        <div class="col-span-4 flex justify-end relative">
-          <div>
-            <UButton
-              href="#projects"
-              rel="noopener noreferrer"
-              variant="solid"
-              color="neutral"
-              size="3xl"
-              class="rounded-4xl ml-auto"
-            >
-              <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
-              {{ $t("about.journal.action") }}
-            </UButton>
+        <div class="grid grid-cols-12 gap-2 rounded-3xl p-10">
+          <div class="col-span-8">
+            <h3 class="mb-2 text-xl">
+              {{ $t("about.journal.title") }}
+            </h3>
+            <p>
+              {{ $t("about.journal.description") }}
+            </p>
+          </div>
+
+          <div class="col-span-4 flex justify-end relative">
+            <div>
+              <UButton
+                href="#projects"
+                rel="noopener noreferrer"
+                variant="solid"
+                color="neutral"
+                size="3xl"
+                class="rounded-4xl ml-auto"
+              >
+                <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+                {{ $t("about.journal.action") }}
+              </UButton>
+            </div>
           </div>
         </div>
       </div>

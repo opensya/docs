@@ -62,8 +62,8 @@ const items = computed(() => {
     },
 
     {
-      label: $t("vision.title"),
-      to: localePath({ name: "vision" }),
+      label: $t("insideOpensya.header.title"),
+      to: localePath({ name: "inside-opensya" }),
     },
 
     {
@@ -71,10 +71,10 @@ const items = computed(() => {
       to: localePath({ name: "leadership" }),
     },
 
-    {
-      label: $t("investors.hero.eyebrow"),
-      to: localePath({ name: "investors" }),
-    },
+    // {
+    //   label: $t("investors.hero.eyebrow"),
+    //   to: localePath({ name: "investors" }),
+    // },
 
     {
       label: $t("blog.header.title"),
@@ -174,7 +174,6 @@ function scrollToTop() {
 
       <UNavigationMenu
         :items
-        arrow
         class="w-full ml-10 justify-start max-lg:hidden"
         trailing-icon=""
         content-orientation="vertical"
@@ -189,59 +188,81 @@ function scrollToTop() {
         <template #item-trailing> <div></div> </template>
 
         <template #projects-content="{ item }">
-          <div class="grid lg:min-w-200 grid-cols-12">
-            <div class="col-span-6 px-10 py-10 bg-surface/80">
-              <ul class="list-none">
-                <li
-                  v-for="(child, i) in item.children"
-                  :key="i"
-                  class="not-first:mt-4"
-                >
-                  <ULink :to="child.to" :target="child.target" class="group">
-                    <div class="flex items-center gap-2">
-                      <p
-                        class="font-medium text-highlighted group-hover:text-primary font-notch"
-                      >
-                        {{ child.label }}
+          <div class="lg:w-210">
+            <div
+              class="grid grid-cols-12 rounded-b-2xl overflow-hidden border-b border-border bg-surface/80"
+            >
+              <div class="col-span-6 px-10 py-10">
+                <ul class="list-none">
+                  <li
+                    v-for="(child, i) in item.children"
+                    :key="i"
+                    class="not-first:mt-4"
+                  >
+                    <ULink :to="child.to" :target="child.target" class="group">
+                      <div class="flex items-center gap-2">
+                        <p
+                          class="font-medium text-highlighted group-hover:text-primary font-notch"
+                        >
+                          {{ child.label }}
+                        </p>
+
+                        <UIcon
+                          v-if="child.target === '_blank'"
+                          name="i-lucide-arrow-up-right"
+                          class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                        />
+                      </div>
+
+                      <p class="text-muted text-sm line-clamp-2">
+                        {{ child.description }}
                       </p>
+                    </ULink>
+                  </li>
+                </ul>
+              </div>
 
-                      <UIcon
-                        v-if="child.target === '_blank'"
-                        name="i-lucide-arrow-up-right"
-                        class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-                      />
-                    </div>
+              <div class="col-span-4 border-l border-border px-10 py-10">
+                <h2 class="text-xl font-notch">
+                  {{ $t("home.developerTools.subtitle") }}
+                </h2>
+                <div class="flex flex-col gap-2 mt-3">
+                  <a
+                    v-for="{ key, label, url } in tools"
+                    :key="key"
+                    :href="url"
+                    class="arrow-link flex items-center gap-2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {{ label }}
 
-                    <p class="text-muted text-sm line-clamp-2">
-                      {{ child.description }}
-                    </p>
-                  </ULink>
-                </li>
-              </ul>
+                    <UIcon
+                      name="i-lucide-arrow-up-right"
+                      class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                      aria-hidden="true"
+                    />
+                  </a>
+                </div>
+              </div>
             </div>
 
-            <div class="col-span-4 border-l border-border px-10 py-10">
-              <h2 class="text-xl font-notch">
-                {{ $t("home.developerTools.subtitle") }}
-              </h2>
-              <div class="flex flex-col gap-2 mt-3">
-                <a
-                  v-for="{ key, label, url } in tools"
-                  :key="key"
-                  :href="url"
-                  class="arrow-link flex items-center gap-2"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {{ label }}
+            <div class="p-6 flex flex-wrap gap-3">
+              <UButton
+                href="#projects"
+                rel="noopener noreferrer"
+                variant="solid"
+                color="primary"
+                size="xl"
+                class="font-normal group"
+              >
+                {{ $t("home.hero.primaryAction") }}
 
-                  <UIcon
-                    name="i-lucide-arrow-up-right"
-                    class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-                    aria-hidden="true"
-                  />
-                </a>
-              </div>
+                <UIcon
+                  name="i-lucide-arrow-right"
+                  class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                />
+              </UButton>
             </div>
           </div>
         </template>

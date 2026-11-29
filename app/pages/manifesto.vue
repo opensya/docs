@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({
-  colorMode: "light",
+  // colorMode: "light",
   i18n: { paths: { en: "/manifesto", fr: "/manifeste", pt: "/manifesto" } },
 });
 </script>

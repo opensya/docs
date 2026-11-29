@@ -67,7 +67,7 @@ const currentItem = ref(2);
     </AppScrollShrinkContainer> -->
 
     <div
-      class="relative h-screen flex flex-col justify- overflow-hidden border-b- border-border"
+      class="relative lg:h-screen flex flex-col justify- overflow-hidden border-b- border-border"
     >
       <!-- <img
           src="/images/n1.gif"
@@ -79,10 +79,10 @@ const currentItem = ref(2);
           class="absolute inset-0 backdrop-blur-xl bg-radial-[at_25%_25%] from-ink-50/80 to-ink-200/80"
         ></div> -->
 
-      <AppPulse class="w-full h-full absolute inset-4" />
+      <AppPulse class="w-full h-full absolute inset-0" />
 
       <div
-        class="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-default"
+        class="absolute inset-0 bg-linear-to-b from-transparent lg:from-default via-transparent to-default"
       ></div>
 
       <UContainer
@@ -99,7 +99,7 @@ const currentItem = ref(2);
           {{ $t("home.hero.description") }}
         </p>
 
-        <div class="mt-auto pt-50 flex flex-wrap gap-3">
+        <div class="mt-auto pt-10 lg:mt-50 flex flex-wrap gap-3">
           <UButton
             href="#projects"
             rel="noopener noreferrer"
@@ -117,15 +117,15 @@ const currentItem = ref(2);
             />
           </UButton>
 
-          <!-- <UButton
-            :to="$localePath({ name: 'manifesto' })"
+          <UButton
+            :to="$localePath({ name: 'inside-opensya' })"
             variant="ghost"
             color="neutral"
             size="2xl"
             class="font-normal"
           >
             {{ $t("home.hero.secondaryAction") }}
-          </UButton> -->
+          </UButton>
         </div>
       </UContainer>
     </div>
@@ -408,7 +408,7 @@ const currentItem = ref(2);
               </div>
 
               <div
-                class="col-start-1 row-start-1 self-end rounded-lg bg- border border-accented"
+                class="col-start-1 row-start-1 self-end rounded-lg bg- border border-border"
                 :class="{
                   'rounded-[16remgg]!': currentItem !== index,
                 }"
@@ -545,7 +545,7 @@ const currentItem = ref(2);
     </section>
 
     <!-- Notre approche -->
-    <section class="py-24 sm:py-32">
+    <section class="pt-24 sm:pt-32">
       <UContainer>
         <div class="max-w-2xl">
           <p class="section-eyebrow">{{ $t("home.approach.eyebrow") }}</p>
@@ -559,17 +559,17 @@ const currentItem = ref(2);
           </p>
         </div>
 
-        <div class="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+        <div class="mt-16 grid grid-cols-1 gap-3 md:grid-cols-3">
           <article
             v-for="item in ['open', 'modular', 'sustainable']"
             :key="item"
-            class="border-t border-default pt-5"
+            class="rounded-2xl bg-surface p-6 sm:p-8"
           >
             <h3 class="font-notch text-xl">
               {{ $t(`home.approach.items.${item}.title`) }}
             </h3>
 
-            <p class="mt-4 text-muted">
+            <p class="mt-2.5 text-muted">
               {{ $t(`home.approach.items.${item}.description`) }}
             </p>
           </article>
@@ -577,12 +577,12 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <section class="relative border-t border-border">
+    <section class="relative">
       <ScrollRevealText
         class="max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('home.contribute.highlight')"
         :ui="{
-          text: 'text-hero-sm font-light font-notch max-w-400 text-center',
+          text: 'text-hero font-bold font-notch max-w-400 text-center relative z-15',
         }"
       >
         <template #after="{ isFullyRevealed }">

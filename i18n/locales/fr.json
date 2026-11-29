@@ -8,7 +8,7 @@
       "title": "Des briques logicielles ouvertes pour garder la maîtrise de vos applications",
       "description": "Chaque brique répond à un besoin précis. Vous pouvez l’intégrer seule à un projet existant ou l’associer à d’autres pour construire une application autour de vos choix techniques.",
       "primaryAction": "Découvrir nos projets",
-      "secondaryAction": "Lire le manifeste",
+      "secondaryAction": "Inside Opensya",
 
       "manisfestPathCode": "manifeste"
     },
@@ -310,6 +310,30 @@
           "answer": "Commencez par regarder ce qui peut être configuré ou adapté dans votre intégration. Si vous devez modifier la brique elle-même, sa licence précise les droits dont vous disposez. Si l’adaptation peut aussi servir à d’autres équipes, vous pouvez décrire le besoin dans le dépôt pour en discuter avant d’écrire le code."
         }
       ]
+    }
+  },
+  "insideOpensya": {
+    "header": {
+      "title": "Inside Opensya"
+    },
+    "seo": {
+      "title": "Inside Opensya — Le journal de construction d’Opensya",
+      "description": "Suivez la construction des briques open source d’Opensya. Découvrez les essais, les difficultés et les décisions qui font évoluer nos projets."
+    },
+    "hero": {
+      "title": "Inside Opensya",
+      "subtitle": "Les décisions derrière ce que nous construisons.",
+      "description": "Pourquoi reprendre une idée depuis le début ? Qu’est-ce qu’un premier essai nous apprend ? Dans Inside Opensya, nous racontons le travail derrière nos briques open source : ce qui avance, ce qui bloque et les décisions qui en découlent.",
+      "primaryAction": "Lire les notes de construction"
+    },
+    "featured": {
+      "title": "À la une",
+      "action": "Lire l’article"
+    },
+    "latest": {
+      "title": "Dernières notes",
+      "action": "Lire la suite",
+      "empty": "Les premières notes de construction seront publiées ici."
     }
   },
 

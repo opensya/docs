@@ -130,6 +130,7 @@ onUnmounted(() => {
         <div v-if="$slots.before" data-slot="before" class="reveal-slot">
           <slot name="before" :isFullyRevealed="isFullyRevealed" />
         </div>
+
         <p
           data-slot="text"
           :class="classes.text({ class: ui?.text })"
@@ -141,16 +142,19 @@ onUnmounted(() => {
             maxWidth,
           }"
         >
-          <template v-for="(token, index) in tokens" :key="index"
-            ><span
+          <template v-for="(token, index) in tokens" :key="index">
+            <span
               v-if="token.wordNumber !== null"
               data-slot="word"
               class="word"
               :class="{ 'is-revealed': token.wordNumber <= revealedWords }"
               >{{ token.value }}</span
-            ><template v-else>{{ token.value }}</template></template
+            >
+
+            <template v-else>{{ token.value }}</template></template
           >
         </p>
+
         <div v-if="$slots.after" data-slot="after" class="reveal-slot">
           <slot name="after" :isFullyRevealed="isFullyRevealed" />
         </div>

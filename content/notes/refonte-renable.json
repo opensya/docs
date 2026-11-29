@@ -1,0 +1,10 @@
+{
+  "summary": {
+    "fr": "La refonte de Runable part d’une question très concrète : si une équipe utilise déjà Fastify ou NestJS, que devrait-elle changer pour adopter le routage par fichiers et le rendu côté serveur avec Vue ? Je veux qu’elle puisse garder le serveur qu’elle connaît. Pour guider la refonte, je me donne un test : prendre une même page Vue, la rendre côté serveur avec deux runtimes différents et regarder ce qu’il faut réécrire. Si je dois toucher à la page ou à sa route pour changer de serveur, c’est que Runable laisse encore le choix du runtime se répercuter trop loin dans l’application."
+  },
+  "link": {
+    "type": "external",
+    "to": "https://runablejs.com"
+  },
+  "date": "2026-11-30 10:53:00"
+}

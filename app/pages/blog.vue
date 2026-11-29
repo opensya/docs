@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-definePageMeta({ colorMode: "light" });
+// definePageMeta({ colorMode: "light" });
 </script>
 
 <template>

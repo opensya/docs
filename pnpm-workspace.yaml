@@ -1,7 +1,7 @@
 allowBuilds:
-  '@parcel/watcher': true
+  "@parcel/watcher": true
   esbuild: true
-  vue-demi: set this to true or false
-permissions:
-  nuxt-og-image:
-    skills: true
+  vue-demi: true
+# permissions:
+#   nuxt-og-image:
+#     skills: true

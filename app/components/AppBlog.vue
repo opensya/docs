@@ -1,7 +1,15 @@
 <script setup lang="ts">
 import { withLeadingSlash } from "ufo";
-import type { Collections } from "@nuxt/content";
+import type {
+  Collections,
+  ContentBlogFrCollectionItem,
+  ContentBlogPtCollectionItem,
+  ContentPtCollectionItem,
+} from "@nuxt/content";
 import type { BreadcrumbItem } from "@nuxt/ui";
+import type { ContentBlogEnCollectionItem } from "@nuxt/content";
+import type { ContentEnCollectionItem } from "@nuxt/content";
+import type { ContentFrCollectionItem } from "@nuxt/content";
 
 const { locale, localeCodes } = useI18n();
 const localePath = useLocalePath();
@@ -47,7 +55,14 @@ const { data: page } = await useAsyncData(
       }
     }
 
-    return content;
+    return content as
+      | ContentBlogEnCollectionItem
+      | ContentBlogFrCollectionItem
+      | ContentBlogPtCollectionItem
+      | ContentEnCollectionItem
+      | ContentFrCollectionItem
+      | ContentPtCollectionItem
+      | null;
   },
 
   { watch: [locale] },
@@ -101,7 +116,11 @@ defineOgImage("BlogPost.takumi", {
         <div class="w-70 mt-12 md:mt-24 lg:mt-45 max-lg:hidden"></div>
 
         <UContainer class="max-w-5xl space-y-5">
-          <UBreadcrumb :items="breads" class="mx-auto justify-center w-max">
+          <UBreadcrumb
+            v-if="breads.length >= 2"
+            :items="breads"
+            class="mx-auto justify-center w-max"
+          >
             <template #separator>
               <span class="mx-2 text-muted">/</span>
             </template>

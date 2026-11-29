@@ -1,0 +1,10 @@
+{
+  "summary": {
+    "fr": "Sur Tarico, une question revenait chaque fois qu’on ajoutait une règle à un formulaire : comment faire pour que le navigateur et le serveur l’appliquent de la même façon ? C’est de là qu’est né Epizod. L’idée est de stocker la règle avec la définition du champ, puis de reconstruire le validateur Zod dans chaque environnement. Si vous maintenez un générateur de formulaires, essayez avec une seule règle, par exemple la longueur minimale d’un champ. Faites passer les mêmes valeurs de part et d’autre. Vous saurez vite si vos deux validations peuvent évoluer ensemble."
+  },
+  "link": {
+    "type": "external",
+    "to": "https://github.com/domutala/epizod"
+  },
+  "date": "2026-11-29"
+}
