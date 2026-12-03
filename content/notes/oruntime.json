@@ -1,0 +1,10 @@
+{
+  "summary": {
+    "fr": "Détecter que du JavaScript tourne dans un navigateur ou dans un Cloudflare Worker ne suffit pas pour savoir quelles API utiliser. Les deux peuvent exécuter `fetch`, mais votre code ne peut pas compter sur les mêmes API de processus que sur Node.js. C’est le problème que résout oruntime : le code peut vérifier les capacités dont il a besoin et utiliser une interface commune pour les opérations prises en charge. Le code est prêt sur GitHub. La publication sur npm est la prochaine étape."
+  },
+  "link": {
+    "type": "external",
+    "to": "https://github.com/opensya/oruntime"
+  },
+  "date": "2026-12-03"
+}

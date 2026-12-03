@@ -21,10 +21,10 @@ const tools = computed(() => {
       url: "https://runablejs.com",
     },
 
-    // {
-    //   key: "persistence",
-    //   url: "https://persistence.opensya.com/",
-    // },
+    {
+      key: "oruntime",
+      url: "https://github.com/opensya/oruntime",
+    },
     {
       key: "epizod",
       url: "https://github.com/domutala/epizod",

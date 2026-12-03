@@ -85,6 +85,12 @@
           "category": "Configuration TypeScript",
           "description": "Aide à construire un tsconfig.json avec l’autocomplétion et la validation de sa configuration.",
           "action": "Découvrir Syt sur GitHub"
+        },
+        "oruntime": {
+          "name": "ORuntime",
+          "category": "Compatibilité entre runtimes JavaScript",
+          "description": "Aide à partager du code entre Node.js, Bun, Deno, Cloudflare Workers et le navigateur. La bibliothèque détecte les API disponibles et fournit une interface commune pour les requêtes Fetch, les délais d’attente et, selon l’environnement, la lecture des variables d’environnement.",
+          "action": "Découvrir oruntime sur GitHub"
         }
       },
 
