@@ -287,8 +287,8 @@ onUnmounted(() => {
           </div>
         </div>
 
-        <div class="grid grid-cols-12 gap-2 rounded-3xl p-10">
-          <div class="col-span-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 rounded-3xl p-10">
+          <div class="grid-cols-2 md:col-span-8">
             <h3 class="mb-2 text-xl">
               {{ $t("about.journal.title") }}
             </h3>
@@ -297,7 +297,7 @@ onUnmounted(() => {
             </p>
           </div>
 
-          <div class="col-span-4 flex justify-end relative">
+          <div class="grid-cols-2 md:col-span-4 flex md:justify-end relative">
             <div>
               <UButton
                 href="#projects"

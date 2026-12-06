@@ -172,6 +172,8 @@ function scrollToTop() {
         </span>
       </NuxtLink>
 
+      <UColorModeButton v-if="!$colorMode.forced" />
+
       <UNavigationMenu
         :items
         class="w-full ml-10 justify-start max-lg:hidden"

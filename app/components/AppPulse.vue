@@ -196,11 +196,11 @@
 
 .dark {
   .g-main {
-    stroke: var(--color-ink-700);
+    stroke: var(--color-ink-200);
   }
 
   .thread-lights {
-    stroke: var(--color-ink-600);
+    stroke: var(--color-ink-100);
   }
 }
 

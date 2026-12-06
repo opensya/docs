@@ -44,7 +44,7 @@ export default defineNuxtConfig({
           content:
             "Automatisations et intégrations sur mesure, à prix fixe, livrées sous 48 heures. One problem. One solution. Delivered in 48 hours.",
         },
-        { name: "theme-color", content: "#f56d00" },
+        // { name: "theme-color", content: "#f56d00" },
       ],
       link: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
     },
