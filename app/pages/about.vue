@@ -300,7 +300,7 @@ onUnmounted(() => {
           <div class="grid-cols-2 md:col-span-4 flex md:justify-end relative">
             <div>
               <UButton
-                href="#projects"
+                :to="$localePath({ name: 'inside-opensya' })"
                 rel="noopener noreferrer"
                 variant="solid"
                 color="neutral"
