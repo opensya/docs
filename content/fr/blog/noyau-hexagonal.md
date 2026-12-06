@@ -7,7 +7,6 @@ description: "Nous expliquons comment Opensya sépare les règles d’un service
 author: "Mamadou DIA"
 date: "26/11/2026"
 category: "inside"
-cover: https://i.pinimg.com/1200x/23/49/8c/23498c44d61d5959d302100fd191f5f9.jpg
 
 seo:
   title: "Le noyau hexagonal | Opensya"
