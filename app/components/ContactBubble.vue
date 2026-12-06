@@ -23,7 +23,7 @@ const contacts = [
     key: "mail",
     label: "E-mail",
     icon: "i-logos-google-gmail",
-    url: "mailto:mamadoutalladia@gmail.com",
+    url: "mailto:ibntalla@gmail.com",
   },
 ];
 

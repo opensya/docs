@@ -159,7 +159,7 @@ const currentItem = ref(2);
 
           <div class="mt-20 flex flex-wrap gap-3">
             <UButton
-              to="mailto:mamadoutalladia@gmail.com"
+              to="mailto:ibntalla@gmail.com"
               target="_blank"
               rel="noopener noreferrer"
               variant="solid"

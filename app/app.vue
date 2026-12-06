@@ -9,6 +9,6 @@ import AppHeader from "./components/Header.vue";
       <NuxtPage />
     </NuxtLayout>
     <AppFooter />
-    <!-- <ContactBubble /> -->
+    <ContactBubble />
   </UApp>
 </template>

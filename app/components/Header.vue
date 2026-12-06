@@ -296,7 +296,7 @@ function scrollToTop() {
         </AppLanguage>
 
         <UButton
-          to="mailto:mamadoutalladia@gmail.com"
+          to="mailto:ibntalla@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
           color="primary"
