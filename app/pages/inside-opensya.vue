@@ -1,6 +1,8 @@
 <script lang="ts" setup>
 import type { Collections } from "@nuxt/content";
 
+definePageMeta({ colorMode: "light" });
+
 const { locale } = useI18n();
 const localePath = useLocalePath();
 const articleIndex = "GLwW5LR4iMMpdpcL";

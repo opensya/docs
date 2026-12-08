@@ -7,7 +7,7 @@ useSeoMeta({
   twitterCard: "summary",
 });
 
-// definePageMeta({ colorMode: "light" });
+definePageMeta({ colorMode: "light" });
 
 const localePath = useLocalePath();
 
@@ -92,9 +92,8 @@ const currentItem = ref(2);
           {{ $t("home.hero.title") }}
         </h1> -->
 
-        <h1
-          class="max-w-4xl font-notch text-4xl md:text-6xl lg:mt-24 lg:ml-auto lg:text-right"
-        >
+        <h1 class="max-w-4xl font-notch lg:mt-24 lg:ml-auto lg:text-right">
+          <!-- text-3xl md:text-6xl  -->
           {{ $t("home.hero.title") }}
         </h1>
         <p class="max-w-150 mt-5 text-muted lg:ml-auto lg:text-right">
@@ -219,7 +218,7 @@ const currentItem = ref(2);
             v-for="project in projects"
             :key="project.key"
             data-slot="project"
-            class="group flex h-full flex-col rounded-3xl border border-border bg- shadow-xs ring-0"
+            class="group flex h-full flex-col rounded-3xl border border-border bg- shadow-xs"
           >
             <div
               class="flex-1 space-y-4 p-6 sm:p-8 bg-surface rounded-3xl border-b border-default"
@@ -243,7 +242,9 @@ const currentItem = ref(2);
                 :target="project.target"
                 class="arrow-link"
               >
-                {{ $t(`home.projects.items.${project.key}.action`) }}
+                <span class="truncate text-wrap">
+                  {{ $t(`home.projects.items.${project.key}.action`) }}
+                </span>
 
                 <UIcon
                   :name="

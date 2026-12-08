@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+definePageMeta({ colorMode: "light" });
+
 const localePath = useLocalePath();
 
 const projects = [

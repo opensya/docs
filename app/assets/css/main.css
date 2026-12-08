@@ -278,7 +278,7 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  width: max-content;
+  /* width: max-content; */
   color: var(--ui-primary);
   transition: color 150ms var(--ease-out-expo);
 
