@@ -5,7 +5,7 @@ title: "Comment Opensya a pris forme"
 subtitle: "De Tarico et Worcable aux premières briques open source."
 description: "L’histoire des problèmes rencontrés sur Tarico et Worcable, des premiers outils qui en sont nés et du choix qui a donné naissance à Opensya."
 author: "Opensya"
-date: 27/11/2027
+date: "27/11/2027 10:30"
 category: "inside"
 meta:
   title: "Comment Opensya a pris forme — Inside Opensya"

@@ -137,7 +137,7 @@
 
 :root {
   --ui-container: 72rem;
-  --ui-container: 92rem;
+  /* --ui-container: 84rem; */
   --ui-container: 100rem;
 }
 

@@ -96,6 +96,16 @@ const breads = computed(() => {
   return items;
 });
 
+const isMounted = ref(false);
+
+onMounted(() => {
+  isMounted.value = true;
+});
+
+const formatDate = computed(() =>
+  isMounted.value ? createDateFormatter(locale.value) : undefined,
+);
+
 useSeoMeta({
   title,
   ogTitle: title,
@@ -141,7 +151,14 @@ defineOgImage("BlogPost.takumi", {
 
             <span v-if="page.author" class="text-muted"> - </span>
 
-            <span class="text-muted">12 novembre 2026</span>
+            <span v-if="page.date" class="text-muted">
+              <time
+                :datetime="page.date"
+                class="text-sm tabular-nums text-muted"
+              >
+                {{ formatDate?.(page.date) }}
+              </time>
+            </span>
           </p>
         </UContainer>
 
