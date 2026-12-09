@@ -1,42 +1,42 @@
 ---
 index: GLwW5LR4iMMpdpcL
-locale: en
-title: "How Opensya took shape"
-subtitle: "From Tarico and Worcable to the first open source building blocks."
-description: "The story of the problems encountered on Tarico and Worcable, the first tools that came out of them and the choice that gave birth to Opensya."
+locale: pt
+title: "Como a Opensya tomou forma"
+subtitle: "Do Tarico e do Worcable aos primeiros blocos open source."
+description: "A história dos problemas encontrados no Tarico e no Worcable, das primeiras ferramentas que nasceram deles e da escolha que deu origem à Opensya."
 author: "Opensya"
 date: "27/11/2027 10:30"
 category: "inside"
 meta:
-  title: "How Opensya took shape — Inside Opensya"
-  description: "Discover how the work on Tarico and Worcable led to the creation of Runable, Epizod and Opensya."
+  title: "Como a Opensya tomou forma — Inside Opensya"
+  description: "Descubra como o trabalho no Tarico e no Worcable levou à criação do Runable, do Epizod e da Opensya."
 ---
 
 
-**The same validation rule had to be able to serve in several applications.** That is the problem Mamadou Dia was trying to solve while developing Tarico’s form generator. A rule already written and tested in one project had to be reusable in another. This idea became the starting point of Opensya.
+**Uma mesma regra de validação precisava poder servir em várias aplicações.** Esse é o problema que Mamadou Dia procurava resolver ao desenvolver o gerador de formulários do Tarico. Uma regra já escrita e testada em um projeto precisava poder ser reaproveitada em outro. Essa ideia se tornou o ponto de partida da Opensya.
 
-## From Tarico to Worcable
+## Do Tarico ao Worcable
 
-With Worcable, an open source recruitment software, the question took on another dimension. Mamadou wanted other developers to be able to create extensions, and each team to be able to install the ones it needed to adapt the software to its way of recruiting.
+Com o Worcable, um software de recrutamento open source, a pergunta ganhou outra dimensão. Mamadou queria que outros desenvolvedores pudessem criar extensões e que cada equipe pudesse instalar as de que precisava para adaptar o software ao seu jeito de recrutar.
 
-The project had started with Nuxt. File-based routing and data-loading conventions saved him time, but the extension system did not meet Worcable’s needs. By integrating Vue directly into NestJS, he regained the freedom to choose his server, and had to recreate the conventions that were useful to him. From this experiment, **Runable** was born, designed to bring back these conventions with the server of your choice.
+O projeto havia começado com o Nuxt. O roteamento por arquivos e as convenções de carregamento de dados faziam-no ganhar tempo, mas o sistema de extensões não atendia às necessidades do Worcable. Ao integrar o Vue diretamente ao NestJS, ele recuperava a liberdade de escolher seu servidor e precisava recriar as convenções que lhe eram úteis. Desse teste nasceu o **Runable**, pensado para recuperar essas convenções com o servidor de sua escolha.
 
-**Epizod** was born from a need encountered with forms. When the same rules are written twice, in the browser and on the server, every change has to be carried over on both sides. Epizod lets you define these rules once and reuse them wherever data needs to be validated.
+O **Epizod** nasceu de uma necessidade encontrada com os formulários. Quando as mesmas regras são escritas duas vezes, no navegador e no servidor, cada mudança precisa ser replicada dos dois lados. O Epizod permite definir essas regras uma só vez e reutilizá-las onde quer que os dados precisem ser validados.
 
-## What we chose to build
+## O que escolhemos construir
 
-While working on Worcable, Mamadou realized that the tools the project needed were a body of work in their own right. Well designed, they could serve Worcable as well as applications that had nothing to do with recruitment.
+Ao trabalhar no Worcable, Mamadou entendeu que as ferramentas de que o projeto precisava constituíam, por si só, um trabalho à parte. Bem projetadas, elas poderiam servir ao Worcable e a aplicações que nada tinham a ver com recrutamento.
 
-This is the work we have chosen to pursue with Opensya. We build open source building blocks that a team can adopt separately and integrate into the tools it already uses. We take the time to define what belongs to each building block and what depends on its environment. **When a team changes database or framework, it should be able to keep the rules that make its application work.**
+É esse o trabalho que escolhemos continuar com a Opensya. Construímos blocos open source que uma equipe pode adotar separadamente e integrar às ferramentas que já usa. Dedicamos tempo a definir o que cabe a cada bloco e o que depende do seu ambiente. **Quando uma equipe troca de banco de dados ou de framework, ela deve poder manter as regras que fazem sua aplicação funcionar.**
 
-## Where we stand
+## Onde estamos
 
-The first releases of Runable, Epizod, Persistence and Syt are published on npm and GitHub. Runable is being redesigned. The code of Authen, our identity and authentication project, is available on GitHub.
+As primeiras versões do Runable, do Epizod, do Persistence e do Syt estão publicadas no npm e no GitHub. O Runable está sendo reformulado. O código do Authen, nosso projeto de identidade e autenticação, está disponível no GitHub.
 
-In **Inside Opensya**, we document the choices that guide these projects, the difficulties we encounter and the reasons why we sometimes go back on an initial decision.
+Documentamos no **Inside Opensya** as escolhas que orientam esses projetos, as dificuldades encontradas e as razões pelas quais às vezes voltamos atrás em uma primeira decisão.
 
-## A company born in Senegal
+## Uma empresa nascida no Senegal
 
-Opensya was born in Senegal. We are proud that tools designed here can serve teams all over the world. Their value is measured in the work they make possible. If a team takes up one of our building blocks to solve a problem we had not anticipated, that is exactly the kind of use we designed it for.
+A Opensya nasceu no Senegal. Temos orgulho de que ferramentas concebidas aqui possam servir a equipes do mundo inteiro. O valor delas se mede pelo trabalho que permitem realizar. Se uma equipe adota um de nossos blocos para resolver um problema que não havíamos previsto, esse é exatamente o tipo de uso para o qual o concebemos.
 
-**Read Inside Opensya**
+**Ler o Inside Opensya**
