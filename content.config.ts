@@ -81,7 +81,7 @@ export default defineContentConfig({
     content_blog_en: defineCollection({
       type: "page",
       source: {
-        include: "en/blog/**/.md",
+        include: "en/blog/**/*.md",
         prefix: "",
       },
       schema: blogSchema,

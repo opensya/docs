@@ -71,10 +71,10 @@ const items = computed(() => {
       to: localePath({ name: "about" }),
     },
 
-    {
-      label: $t("leadership.title"),
-      to: localePath({ name: "leadership" }),
-    },
+    // {
+    //   label: $t("leadership.header.title"),
+    //   to: localePath({ name: "leadership" }),
+    // },
 
     // {
     //   label: $t("investors.hero.eyebrow"),
@@ -132,11 +132,14 @@ const tools = computed(() => {
 const mobileItems = computed(() => [
   ...projects.value,
   { label: $t("vision.title"), to: localePath({ name: "vision" }) },
-  { label: $t("leadership.title"), to: localePath({ name: "leadership" }) },
-  {
-    label: $t("investors.hero.eyebrow"),
-    to: localePath({ name: "investors" }),
-  },
+  // {
+  //   label: $t("leadership.header.title"),
+  //   to: localePath({ name: "leadership" }),
+  // },
+  // {
+  //   label: $t("investors.hero.eyebrow"),
+  //   to: localePath({ name: "investors" }),
+  // },
 ]);
 
 const isHome = computed(() => {
@@ -374,7 +377,6 @@ function scrollToTop() {
 
 <style scoped lang="scss">
 .header {
-  position: fixed;
   top: 0px;
   left: 0;
   width: 100%;
@@ -395,6 +397,7 @@ function scrollToTop() {
 }
 
 .header-bar--scrolled {
+  position: fixed;
   top: 0 !important;
   background-color: var(--color-bg);
   /* border-bottom-color: var(--ui-border); */

@@ -75,7 +75,7 @@ const columns = computed(() => {
       label: $t("footer.company"),
       children: [
         {
-          label: $t("leadership.title"),
+          label: $t("leadership.header.title"),
           to: localePath({ name: "leadership" }),
         },
         {
@@ -129,7 +129,7 @@ watch(
 </script>
 
 <template>
-  <footer class="border-t border-default">
+  <footer class="border- border-default">
     <UContainer class="pt-20 pb-10 sm:pt-28">
       <div class="grid gap-12 lg:grid-cols-[1.4fr_2fr] lg:gap-20">
         <div class="max-w-sm">

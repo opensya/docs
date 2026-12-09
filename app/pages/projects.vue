@@ -6,7 +6,7 @@ const localePath = useLocalePath();
 const projects = [
   {
     key: "persistence",
-    url: "https://persistence.opensya.com/",
+    url: "https://persistence.opensya.com",
     target: "_blank",
   },
   {
@@ -25,7 +25,7 @@ const tools = computed(() => {
 
     {
       key: "oruntime",
-      url: "https://github.com/opensya/oruntime",
+      url: "https://oruntime.opensya.com",
     },
     {
       key: "epizod",

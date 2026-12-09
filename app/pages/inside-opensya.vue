@@ -4,7 +4,6 @@ import type { Collections } from "@nuxt/content";
 definePageMeta({ colorMode: "light" });
 
 const { locale } = useI18n();
-const localePath = useLocalePath();
 const articleIndex = "GLwW5LR4iMMpdpcL";
 
 useSeoMeta({
@@ -211,7 +210,7 @@ function getSummary(summary: string | Record<string, string>): string {
           </p>
 
           <svg
-            v-else-if="!notes.length"
+            v-else
             xmlns="http://www.w3.org/2000/svg"
             viewBox="100 125 970 900"
             role="img"

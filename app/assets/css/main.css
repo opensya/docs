@@ -136,9 +136,10 @@
 }
 
 :root {
-  --ui-container: 72rem;
+  /* --ui-container: 72rem; */
   /* --ui-container: 84rem; */
-  --ui-container: 100rem;
+  /* --ui-container: 100rem; */
+  --ui-container: 90rem;
 }
 
 /* Dark mode: .dark on <html> */

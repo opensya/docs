@@ -3,6 +3,7 @@ import type { Collections } from "@nuxt/content";
 import type { AccordionItem } from "@nuxt/ui";
 
 definePageMeta({
+  colorMode: "light",
   i18n: {
     paths: {
       en: "/about",

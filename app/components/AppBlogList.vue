@@ -67,7 +67,7 @@ function getRandomInt(min: number, max: number) {
         <article
           v-for="(post, index) in posts"
           :key="index"
-          class="relative border border-transparent rounded-3xl overflow-hidden hover:shadow-sm hover:border-border"
+          class="relative border border-transparent rounded- overflow-hidden"
         >
           <NuxtLink
             :to="
@@ -104,7 +104,7 @@ function getRandomInt(min: number, max: number) {
               />
             </div>
 
-            <div class="px-5 pb-3 pt-2">
+            <div class="pt-2">
               <h2 v-if="post.cover" class="text-2xl">
                 {{ post.title }}
               </h2>

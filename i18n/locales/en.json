@@ -1,32 +1,39 @@
 {
+    "announcement": {
+    "message": "ORuntime is now available! One codebase, multiple JavaScript runtimes.",
+    "action": "Discover ORuntime"
+  },
   "home": {
     "meta": {
       "title": "Opensya — Open software building blocks",
-      "description": "Explore Opensya’s open software building blocks, designed to fit into your projects and help you stay in control of your applications."
+      "description": "Discover Opensya’s open software building blocks, designed to fit into your projects and leave you in control of your applications."
     },
     "hero": {
-      "title": "Open software building blocks that keep you in control of your applications",
-      "description": "Each building block addresses a specific need. You can add it on its own to an existing project or combine it with others to build an application around your own technical choices.",
-      "primaryAction": "Explore our projects",
-      "secondaryAction": "Read the manifesto",
-      "manisfestPathCode": "manifest"
+      "title": "Open software building blocks to stay in control of your applications",
+      "description": "Each building block addresses a specific need. You can plug it into an existing project on its own, or combine it with others to build an application around your own technical choices.",
+      "primaryAction": "Discover our projects",
+      "secondaryAction": "Inside Opensya",
+
+      "manisfestPathCode": "manifesto"
     },
     "projects": {
-      "title": "What we’re building",
-      "lead": "How do you share accounts across applications? How do you apply the same rules to your data, regardless of the entry point?",
-      "description": "These problems come up from one project to the next. We’re working on building blocks to address them.",
+      "title": "What we build",
+      "lead": "How do you share accounts across several applications? How do you apply the same rules to your data, whatever the entry point?",
+      "description": "These are problems that come up from one project to the next. We work on the building blocks that help solve them.",
+      "primaryAction": "All projects",
+
       "items": {
         "persistence": {
           "name": "OpenSya Persistence",
           "tagline": "Apply the same rules to your data, even when the entry point changes.",
-          "description": "OpenSya Persistence is a persistence engine for TypeScript. It uses a shared definition of your data to manage validation, relationships, and the rules that apply to each operation.",
+          "description": "OpenSya Persistence is a persistence engine for TypeScript. It relies on a shared definition of your data to handle validation, relationships and the rules that apply to each operation.",
           "action": "Read the Persistence documentation"
         },
         "authen": {
           "name": "Authen",
-          "tagline": "One account for multiple applications.",
-          "description": "Authen is an identity and authentication infrastructure project. We’re designing it so that multiple applications can share a user identity while teams retain the choice of sign-in methods.",
-          "action": "Explore the Authen project"
+          "tagline": "One account for several applications.",
+          "description": "Authen is an identity and authentication infrastructure project. We are designing it so that several applications can share the same user identity, while leaving the team free to choose its sign-in methods.",
+          "action": "Discover the Authen project"
         }
       }
     },
@@ -34,260 +41,379 @@
       "title": "What makes a building block independent",
       "examples": [
         {
-          "title": "Approve a leave request",
-          "description": "A leave request must be approved before the days are deducted from the employee’s leave balance. The same rule applies in the HR portal and the mobile app."
+          "title": "Approving a leave request",
+          "description": "A leave request must be approved before the days are deducted from the balance. The same rule applies from the HR portal and from the mobile app."
         },
         {
-          "title": "Validate an order based on stock availability",
-          "description": "An order can only be confirmed if the items are in stock. The online store and the point-of-sale system can use the same rule."
+          "title": "Validating an order based on stock",
+          "description": "An order can only be validated if the items are available. The online shop and the point-of-sale software can rely on the same rule."
         },
         {
-          "title": "Verify a new email address",
-          "description": "An email address must be verified before it becomes the account’s primary address. When the team redesigns the profile screen, it can reuse the existing rule."
+          "title": "Verifying an account’s new email address",
+          "description": "An email address must be verified before it becomes an account’s primary address. When the team redesigns the profile screen, it can reuse the existing rule."
         },
         {
-          "title": "Preserve the original amount of a paid invoice",
-          "description": "A paid invoice must retain its original amount. If the company switches databases, it can adapt how invoices are stored and keep the same rule."
+          "title": "Preserving the amount of a paid invoice",
+          "description": "A paid invoice must keep its original amount. If the company changes database, it can adapt the storage and keep this rule."
         }
       ],
-      "description": "We design our building blocks to separate the rules they enforce from the tools around them, such as the user interface, framework, or database. This separation lets teams reuse a building block in another project and adapt how it integrates with a new architecture."
+      "description": "We design our building blocks by separating the rules they run from the tools around them, such as the interface, the framework or the database. This separation lets each team take a building block into another project and adapt its integration to a new architecture."
     },
     "developerTools": {
-      "title": "Tools for everyday development work",
-      "description": "Technical independence comes down to everyday decisions, too. Where do you define a form’s rules? Which server do you use with Vue? How do you check a TypeScript project’s configuration?",
+      "title": "Tools for developers’ everyday work",
+      "subtitle": "Developer tools",
+      "description": "Technical independence is also decided in very concrete choices. Where should a form’s rules be defined? Which server should you use with Vue? How do you check the configuration of a TypeScript project?",
+      "primaryAction": "More tools",
+
       "items": {
         "runable": {
           "name": "Runable",
           "category": "Vue.js framework",
-          "description": "Brings {vueLink} conventions for routing and server-side rendering to the server of your choice.",
-          "action": "Explore Runable"
+          "description": "Brings the conventions of {vueLink} for routing and server-side rendering, with the server of your choice.",
+          "action": "Discover Runable"
         },
         "vContent": {
           "name": "v-content",
           "category": "Dynamic content for Vue.js",
-          "description": "A tool for managing and integrating content into Vue.js applications, designed to simplify content usage and rendering.",
+          "description": "A tool to manage and integrate content in Vue.js applications, with an approach designed to simplify its use and rendering.",
           "action": "Discover v-content"
         },
         "epizod": {
           "name": "ēpizod",
           "category": "Forms and validation",
-          "description": "Lets you describe a form and its rules in a format you can reuse on both the client and the server.",
-          "action": "Explore ēpizod on GitHub"
+          "description": "Lets you describe a form and its rules in a format that can be reused on both the client and the server.",
+          "action": "Discover ēpizod on GitHub"
         },
         "syt": {
           "name": "Syt",
           "category": "TypeScript configuration",
-          "description": "Helps you build a tsconfig.json file with autocomplete and configuration validation.",
-          "action": "Explore Syt on GitHub"
+          "description": "Helps you build a tsconfig.json with autocompletion and validation of its configuration.",
+          "action": "Discover Syt on GitHub"
+        },
+        "oruntime": {
+          "name": "ORuntime",
+          "category": "Compatibility across JavaScript runtimes",
+          "description": "Helps you share code between Node.js, Bun, Deno, Cloudflare Workers and the browser. The library detects the available APIs and provides a common interface for Fetch requests, timeouts and, depending on the environment, reading environment variables.",
+          "action": "Discover ORuntime"
         }
       },
+
       "action": "Explore the developer tools"
     },
+
     "durability": {
-      "title": "Building to last",
-      "description": "A building block should remain useful as the project evolves or another team takes over maintenance. That’s why we prioritize readable code, document the decisions that matter, and fix the problems that emerge in use.",
+      "title": "Built to last",
+      "description": "A building block must remain useful when the project evolves or when another team takes over its maintenance. That is why we favor readable code, document the decisions that matter and fix the problems that real-world use reveals.",
       "action": "Read the manifesto"
     },
+    "origins": {
+      "title": "Opensya was born in Senegal",
+      "description": "We want to contribute, from Senegal, to the software foundations that teams around the world can rely on. Openness gives concrete meaning to this ambition. A team can read a building block’s code, understand the choices that shaped it and adapt it to a need we had not anticipated.",
+      "sovereignty": "It is also our way of thinking about digital sovereignty. It starts with the ability to understand the tools we depend on, to choose the ones we adopt and to contribute to their evolution.",
+      "action": "Read the manifesto"
+    },
+
     "insideOpensya": {
       "title": "Inside Opensya",
-      "description": "A building block takes shape through decisions, experiments, and rethinking earlier choices. In Inside Opensya, we share what we’re building, why we make the choices we do, and what early use leads us to reconsider.",
-      "action": "Read the development journal"
+      "description": "A building block takes shape through decisions, experiments and rethinking. In Inside Opensya, we share what we are building, the reasons behind our choices and what early usage leads us to reconsider.",
+      "action": "Read the build journal"
     },
+
     "approach": {
       "eyebrow": "Our approach",
-      "title": "Evaluate a building block before you adopt it",
-      "description": "Start with what your project needs. The building block’s code and documentation help you understand what it covers and what it takes to integrate it.",
+      "title": "Evaluate a building block before adopting it",
+      "description": "Start with your project’s need. The building block’s code and documentation help you understand what it covers and what integrating it requires.",
       "items": {
         "open": {
           "title": "Check what it covers",
-          "description": "Look through the examples to see whether the building block supports your use case."
+          "description": "Look at the examples to see whether the building block supports the case you are trying to solve."
         },
         "modular": {
-          "title": "Review how it integrates",
-          "description": "Identify its dependencies and where it connects to your application."
+          "title": "Examine its integration",
+          "description": "Identify the dependencies and the connection points with your application."
         },
         "sustainable": {
-          "title": "See what you can adapt",
-          "description": "Explore the code to see what you can configure and what would require a code change."
+          "title": "Understand what you can adapt",
+          "description": "Explore the code to see what can be configured and what would require a change."
         }
       }
     },
+
     "contribute": {
-      "highlight": "Your projects show us what our building blocks still need to do.",
+      "highlight": "Your projects show us what our building blocks still have to learn to do.",
       "title": "Help us improve our tools",
       "eyebrow": "Let’s build together",
-      "description": "Would an example have helped you get started? Did you get stuck during integration? Open an issue in the relevant repository and describe what you were trying to do.",
-      "action": "Find your tool’s repository"
+      "description": "Would an example have helped you get started? Did an integration block you? Open an issue in the relevant repository and describe what you were trying to do.",
+      "action": "Open a discussion"
     }
   },
-
   "blog": {
     "header": { "title": "Blog" },
+
     "home": {
       "seo": {
-        "title": "Opensya Blog — News and Open Source Projects",
-        "description": "Follow Opensya’s latest news, explore our case studies, and learn about the decisions behind our open source software components."
+        "title": "Opensya Blog — News and open source projects",
+        "description": "Follow Opensya’s news, discover our case studies and understand the choices that guide the construction of our open source software building blocks."
       },
+
       "hero": {
         "title": "Blog",
-        "description": "Catch up on Opensya’s announcements, see how our open source projects are progressing, and learn about the technical decisions that shape them."
+        "description": "Find Opensya’s announcements, the progress of our open source projects and the technical choices that shape them."
       }
     },
     "news": {
       "title": "News",
       "seo": {
         "title": "News | Opensya Blog",
-        "description": "Follow Opensya’s announcements, new releases, and updates on our open source projects."
+        "description": "Follow Opensya’s announcements, new releases and the progress of our open source projects."
       }
     },
     "case-studies": {
-      "title": "Case Studies",
+      "title": "Case studies",
       "seo": {
-        "title": "Case Studies | Opensya Blog",
-        "description": "See how teams tackle real problems, what decisions they make, and what they learn as they build their software."
+        "title": "Case studies | Opensya Blog",
+        "description": "Discover how teams approach concrete problems, the choices they make and what they learn while building their software."
       }
     },
     "ecosystem": {
       "title": "Ecosystem",
       "seo": {
-        "title": "Open Source Ecosystem | Opensya Blog",
-        "description": "Explore the open source projects, tools, and communities that help teams build and evolve their software."
+        "title": "Open source ecosystem | Opensya Blog",
+        "description": "Explore the open source projects, tools and communities that help teams build and evolve their software."
       }
     },
     "inside": {
       "title": "Inside Opensya",
       "seo": {
-        "title": "Inside Opensya | The Opensya Journal",
-        "description": "Follow our work as we build Opensya. We share the decisions that shape our software components, the challenges we face, and what we learn along the way."
+        "title": "Inside Opensya | The Opensya journal",
+        "description": "Follow the construction of Opensya. We share the decisions that shape our software building blocks, the difficulties we encounter and what we learn."
       }
     },
+
     "categories": {
-      "all": { "title": "All Posts" },
+      "all": { "title": "All posts" },
       "news": { "title": "News" },
-      "case-studies": { "title": "Case Studies" },
+      "case-studies": { "title": "Case studies" },
       "ecosystem": { "title": "Ecosystem" },
       "inside": { "title": "Inside Opensya" }
     }
   },
-
-  "home_0": {
+  "about": {
+    "header": {
+      "title": "About"
+    },
+    "seo": {
+      "title": "About Opensya — The story of our first building blocks",
+      "description": "From Tarico and Worcable to Runable and Epizod, discover how problems encountered while developing applications gave birth to Opensya."
+    },
     "hero": {
-      "title": "We build open-source infrastructure for businesses.",
-      "description": "At Opensya, we build open-source infrastructure for businesses. Solid technological foundations designed to meet organizations’ real needs, support their growth, and empower them to build their own solutions. We believe the tools businesses rely on should not be black boxes, but infrastructure that anyone can understand, adapt, and evolve freely.",
-      "highlight": "We want to give businesses the freedom to build without limits. Open, modular, and sustainable technologies that let them stay in control of their tools, data, and digital future. Because innovation should not depend on imposed solutions, we create the foundations businesses can use to develop, connect, and grow their own ideas. Opensya does more than build software: we build what enables others to build.",
-      "actions": {
-        "projects": "Discover our projects",
-        "mail": "Get in touch",
-        "github": "Explore on GitHub"
-      }
+      "title": "It all started with a form rule.",
+      "description": "While developing Tarico, Mamadou Dia wanted to be able to reuse in another application a rule he had already written. That question ended up changing what he wanted to build.",
+      "primaryAction": "Read our story"
     },
-    "projects": {
-      "eyebrow": "Our projects",
-      "title": "What we’re building",
-      "description": "Practical solutions that help businesses work better, stay organized, and retain control of their digital environment.",
-      "items": {
-        "authen": {
-          "name": "Authen",
-          "category": "Identity and authentication",
-          "description": "Open-source infrastructure for managing user identities and authentication, connecting your applications, and building a unified sign-in experience without depending on a particular framework or provider.",
-          "tagline": "One identity. Every application.",
-          "action": "Discover Authen"
+    "story": {
+      "title": "How Opensya took shape",
+      "items0": {
+        "tarico": {
+          "project": "Tarico",
+          "title": "Before Opensya, there was Tarico",
+          "description": "Mamadou was working on a form generator called Tarico. He needed validation rules that work in several environments and that he could carry from one project to another. The rule already met the need. What remained was making it usable elsewhere."
         },
-        "workspace": {
-          "name": "Workspace",
-          "category": "Work and collaboration",
-          "description": "A workspace that brings together the essential tools your teams need to communicate, organize, and collaborate in a coherent environment designed to work as one.",
-          "tagline": "A workspace you own.",
-          "action": "Discover Workspace"
+        "worcable": {
+          "project": "Worcable",
+          "title": "What if others could extend the work?",
+          "description": "With Worcable, an open source recruitment software, the idea took on another dimension. Mamadou wanted other developers to be able to create extensions and each team to install those that match its way of recruiting. Nuxt’s extension system did not meet this need. He then tried integrating Vue directly into NestJS."
         },
-        "onerh": {
-          "name": "One RH",
-          "category": "Human resources management",
-          "description": "A human resources management solution that helps businesses structure HR processes, centralize information, and manage their teams more effectively.",
-          "tagline": "HR that supports your growth.",
-          "action": "Discover One RH"
-        }
-      }
-    },
-    "mission": {
-      "eyebrow": "Our purpose",
-      "title": "Why Opensya exists",
-      "description": "Businesses need technology that adapts to their ambitions, not constraints that limit their possibilities. We build open infrastructure to give them greater freedom and control over their digital environment.",
-      "highlight": "We don’t just build software. We build what enables others to build."
-    },
-    "approach": {
-      "eyebrow": "Our approach",
-      "title": "Open foundations. Unlimited possibilities.",
-      "description": "We design technology to meet real needs, evolve with changing uses, and give businesses the freedom to choose.",
-      "items": {
-        "open": {
-          "title": "Open by nature",
-          "description": "Open-source technologies that anyone can explore, understand, use, and improve."
-        },
-        "modular": {
-          "title": "Modular by design",
-          "description": "Components that can be used, integrated, and adapted to the needs of each project."
-        },
-        "sustainable": {
-          "title": "Built to last",
-          "description": "Technological foundations designed to evolve with businesses without limiting their future choices."
-        }
-      }
-    },
-    "tools": {
-      "eyebrow": "For developers",
-      "title": "The tools we build",
-      "description": "We also build open-source tools that make developers’ work simpler, more reliable, and easier to control.",
-      "action": "Explore our tools",
-      "items": {
         "runable": {
-          "name": "Runable",
-          "category": "Vue.js framework",
-          "description": "A framework for building modern Vue.js applications with file-based routing, server-side rendering, and data loading—while letting you choose your server runtime.",
-          "action": "Discover Runable"
-        },
-        "syt": {
-          "name": "Syt",
-          "category": "TypeScript configuration",
-          "description": "A fluent, type-safe builder for creating, editing, and merging tsconfig.json files, with Zod validation, autocomplete, and type checking.",
-          "action": "Discover Syt"
+          "project": "Runable",
+          "title": "Choosing your server and regaining your bearings",
+          "description": "With NestJS, Mamadou regained the freedom to choose his server. He also lost what saved him time in Nuxt, such as file-based routing and data loading. He created Runable to get these conventions back while keeping the choice of server."
         },
         "epizod": {
-          "name": "ēpizod",
-          "category": "Validation schemas",
-          "description": "A library that turns Zod schemas into storable and transferable JSON definitions, then rebuilds them as executable Zod schemas on both the frontend and backend.",
-          "action": "Discover Epizod"
+          "project": "Epizod",
+          "title": "A rule to write, a rule to maintain",
+          "description": "The forms problem remained unsolved. Writing the same rule in the browser and on the server meant remembering to change it twice every time it changed. Epizod was born from this friction. A team can define a rule in a single place and reuse it on both sides."
         },
-        "persistence": {
-          "name": "Persistence",
-          "category": "Data persistence",
-          "description": "A persistence layer that connects applications to different databases through a consistent API and extensible architecture.",
-          "action": "Discover Persistence"
+        "origin": {
+          "project": "Opensya",
+          "title": "Creating tools in Senegal that are useful everywhere",
+          "description": "Mamadou had long carried an ambition: to create, from Senegal, technologies useful to teams all over the world. With Runable and Epizod, this ambition began to take shape. Tools designed to solve the problems he encountered could now help other developers move their own projects forward, wherever they work. Opensya was born from this meeting between a long-standing ambition and work already underway."
+        }
+      },
+
+      "items": {
+        "tarico": {
+          "project": "Tarico",
+          "title": "Before Opensya, there was Tarico",
+          "description": "While developing Tarico’s form generator, Mamadou asked himself a simple question. If a validation rule already meets the need, why should it have to be rewritten to be used in another application? This question, at first limited to forms, would soon arise at the scale of an entire software product."
         },
-        "vContent": {
-          "name": "v-content",
-          "category": "Dynamic content for Vue.js",
-          "description": "A tool for managing and integrating content into Vue.js applications, designed to simplify content usage and rendering.",
-          "action": "Discover v-content"
+        "worcable": {
+          "project": "Worcable",
+          "title": "With Worcable, others had to be able to take over",
+          "description": "On Worcable, an open source recruitment software, Mamadou wanted other developers to be able to create extensions and each team to install the ones it needed. Nuxt’s extension system did not meet this need. He then tried integrating Vue directly into NestJS. This change gave him control over the server again, but he lost part of what saved him time."
+        },
+        "runable": {
+          "project": "Runable",
+          "title": "Changing servers without losing your bearings",
+          "description": "File-based routing and data loading remained useful to Worcable after the change of server. Mamadou created Runable to get these conventions back with the server of his choice. This experience gave him an answer to the question raised by Tarico: part of the work can keep being useful when the tools around it change. What remained was applying this idea to forms."
+        },
+        "epizod": {
+          "project": "Epizod",
+          "title": "A rule to write, a rule to maintain",
+          "description": "Tarico’s question already arose within a single application. A validation rule often had to be written in the browser, then written again on the server. With Epizod, a team can define this rule once and reuse it on both sides. Like Runable, Epizod became a tool that other teams can pick up, with their own technical choices."
+        },
+        "origin": {
+          "project": "Opensya",
+          "title": "Creating tools in Senegal that are useful everywhere",
+          "description": "Seeing tools born from his own needs serve other projects echoed an ambition Mamadou had long carried: to create, from Senegal, technologies useful to teams all over the world. With Runable and Epizod, this ambition had taken concrete form. Opensya was born to continue this work and make these building blocks available to teams who will build things with them that we have not yet thought of."
         }
       }
     },
-    "openSource": {
-      "eyebrow": "Our commitment",
-      "title": "Open source at the heart of what we do",
-      "description": "We believe technology should be understandable, adaptable, and improvable by the people who use it. That is why we develop in the open, giving everyone the opportunity to explore our projects, adapt them to their needs, and contribute to their evolution.",
-      "action": "Explore our projects on GitHub"
-    },
-    "community": {
-      "eyebrow": "Let’s build together",
-      "title": "The best ideas grow together.",
-      "description": "Are you part of a business, building software, or interested in contributing to an open-source project? Explore our work and let’s build what comes next together.",
-      "actions": {
-        "contact": "Let’s talk about your project",
-        "contribute": "Contribute on GitHub"
+    "approach": {
+      "highlight": "While looking for ways to move Worcable forward, Mamadou realized that the tools he needed could also serve teams that would never build recruitment software.",
+      "title": "This is where Opensya found its direction",
+      "description": "We chose to devote time to these foundations. Each building block addresses a specific need and can be taken up in another project. We take the time to separate the rules it carries from the tools used to run them, because those tools will sometimes end up changing.",
+      "example": {
+        "title": "Preserving what the team has already built",
+        "description": "A team changes database. It has already spent time defining what makes an order valid or who can approve it. These decisions remain useful. Our job is to make sure the team can keep them when it changes the way it stores its data."
       }
+    },
+    "progress": {
+      "title": "What has already taken shape",
+      "items": {
+        "published": {
+          "title": "Four first releases published",
+          "description": "Runable, Epizod, Persistence and Syt are published on npm and GitHub. Runable is being redesigned."
+        },
+        "authen": {
+          "title": "Authen in development",
+          "description": "The code of our identity and authentication project is available on GitHub.",
+          "action": "Learn more"
+        }
+      }
+    },
+
+    "journal": {
+      "title": "The story continues in Inside Opensya",
+      "description": "We tell there about the decisions that move projects forward and the reasons that sometimes lead us to start an idea over from scratch.",
+      "action": "Read Inside Opensya"
+    },
+
+    "faq": {
+      "title": "FAQ",
+      "items": [
+        {
+          "question": "Where should I start if my application already works?",
+          "answer": "With a specific need that costs you time. If your team maintains the same validation rules in the browser and on the server, try Epizod on a single form. You will see which rules you can share and what integrating them requires in your application."
+        },
+        {
+          "question": "What can I keep if I change framework or database?",
+          "answer": "Your application’s rules can stay the same. A leave request must always be approved before deducting days from the balance, whatever the database. If this rule is separated from storage, you can keep it and adapt the way the application records the balance."
+        },
+        {
+          "question": "If I adopt one building block, do I have to integrate the others too?",
+          "answer": "You can adopt a building block for the single need it covers. For example, you can use Epizod to share your form rules while keeping your framework and your authentication system. You can then evaluate other building blocks as new needs arise."
+        },
+        {
+          "question": "How do I know if a building block is ready for my project?",
+          "answer": "Look at the published releases and the documented limitations, then test a representative case. If you are evaluating a building block for your forms, try a form that contains your most complex rules. This will help you see what you can take as is and what you will need to adapt."
+        },
+        {
+          "question": "What if I need an adaptation specific to my project?",
+          "answer": "Start by looking at what can be configured or adapted in your integration. If you need to modify the building block itself, its license specifies the rights you have. If the adaptation could also serve other teams, you can describe the need in the repository to discuss it before writing the code."
+        }
+      ]
     }
   },
+  "insideOpensya": {
+    "header": {
+      "title": "Inside Opensya"
+    },
+    "seo": {
+      "title": "Inside Opensya — Opensya’s build journal",
+      "description": "Follow the construction of Opensya’s open source building blocks. Discover the experiments, difficulties and decisions that make our projects evolve."
+    },
+    "hero": {
+      "title": "Inside Opensya",
+      "subtitle": "The decisions behind what we build.",
+      "description": "Why start an idea over? What does a first attempt teach us? In Inside Opensya, we tell the story of the work behind our open source building blocks: what moves forward, what gets stuck and the decisions that follow.",
+      "primaryAction": "Read the build notes"
+    },
+    "featured": {
+      "title": "Featured",
+      "action": "Read the article"
+    },
+    "latest": {
+      "title": "Latest notes",
+      "action": "Read more",
+      "empty": "The first build notes will be published here."
+    }
+  },
+
+  "projects": {
+    "header": { "title": "Our projects" },
+
+    "seo": {
+      "title": "Open source projects | Opensya",
+      "description": "Discover Opensya’s projects for data management, authentication and Vue and TypeScript application development."
+    },
+
+    "hero": {
+      "title": "Find the building block that fits your project",
+      "description": "Do your customers need to access several applications with the same account? Does your data need to follow the same rules, however it is modified? Each project below addresses a specific need. Start with the one you are trying to solve."
+    }
+  },
+
+  "leadership": {
+    "header": { "title": "Leadership" },
+
+    "seo": {
+      "title": "The people behind Opensya | Opensya",
+      "description": "Discover the conviction that guides Opensya’s open source projects, how decisions are made and the role of its founder, Mamadou DIA."
+    },
+    "hero": {
+      "title": "The people behind Opensya",
+      "description": "We develop open source projects with a simple idea. What we build for one application should be able to serve elsewhere. This conviction guides the choice of the projects we launch and how we make them evolve."
+    },
+    "philosophy": {
+      "title": "Building for uses we don’t know yet",
+      "paragraphs": [
+        "A need encountered in one project can come back in a completely different context. A team that defines a form’s rules for its interface may also need to apply them on its server. If these rules can be reused separately, another team can in turn use them with its own tools.",
+        "We want the people who take up this work to be able to understand the choices behind the code and decide what they want to adapt. This requires caring as much for the examples and documentation as for the code itself."
+      ]
+    },
+    "priorities": {
+      "title": "How we make decisions",
+      "paragraphs": [
+        "Before launching a project, we try to find out whether the same problem arises in several applications. Then we look at what a team would have to change to adopt the solution. If the integration requires rethinking a part of the system that already works, this weighs on the design choice.",
+        "Once the project is published, usage helps decide what comes next. Feedback revealing that an integration is hard to complete can put a fix or an example ahead of a new feature."
+      ]
+    },
+    "projectDevelopment": {
+      "title": "Making decisions visible",
+      "paragraphs": [
+        "A team considering using a project should be able to understand what it can already try and which questions remain open. In Inside Opensya, we explain the choices that change a project’s direction and what leads us to reconsider them.",
+        "The repositories let you follow changes in the code and report a problem encountered in an application. Describing what you were trying to do and where you got stuck helps us understand what is missing."
+      ],
+      "primaryAction": "Read Inside Opensya",
+      "secondaryAction": "Discover the projects"
+    },
+    "founder": {
+      "title": "Mamadou DIA, developer and founder",
+      "paragraphs": [
+        "Mamadou DIA currently leads Opensya. He sets priorities, makes architecture decisions and takes a direct part in the development and documentation of the projects.",
+        "At Cegedim SmartRH, he led the migration of an application from Vue 2.7 to Vue 3. Evolving software used every day fed a question that guides his work at Opensya. When another team takes over this tool, will it be able to understand the choices made today and evolve it according to its needs?"
+      ]
+    },
+
+    "join": {
+      "title": "Join us",
+      "description": "Have you run into a problem that one of our projects addresses? Try it in your application and tell us what happened. An example that would have helped you get started, an integration that blocked you or a use we had not anticipated can guide the next decisions.",
+      "contribution": "You can share your feedback in the project’s repository. If you want to go further, propose an example, a documentation improvement or a fix.",
+      "primaryAction": "Find a project to contribute to"
+    }
+  },
+
   "header": {
     "menu": "Menu"
   },
@@ -295,61 +421,61 @@
     "previous": "Previous",
     "next": "Next"
   },
-
   "project": {
     "title": "Projects",
     "status": "In development",
     "github": "Explore on GitHub",
-    "contact": "Discuss the project",
+    "contact": "Talk about the project",
     "contactHref": "mailto:contact{'@'}opensya.com",
     "back": "All projects",
     "stateTitle": "Project status",
-    "stateCommon": "Opensya develops its projects in the open. The organization’s GitHub is the best source for seeing what actually exists.",
-    "envisaged": "Planned",
+    "stateCommon": "Opensya develops its projects in the open. The organization’s GitHub remains the best source for following what actually exists.",
+    "envisaged": "Envisioned",
     "newTab": "opens in a new tab",
+
     "items": {
       "authen": {
         "name": "Authen",
         "category": "Identity and authentication",
-        "description": "Open-source infrastructure for managing user identities and authentication, connecting your applications, and building a unified sign-in experience without depending on a particular framework or provider.",
-        "tagline": "One identity. Every application.",
+        "description": "An open source infrastructure to manage your users’ identities and authentication, connect your applications and build a unified sign-in experience, without depending on a particular framework or provider.",
+        "tagline": "One identity. All your applications.",
         "action": "Discover Authen"
       },
       "workspace": {
         "name": "Workspace",
         "category": "Work and collaboration",
-        "description": "A workspace that brings together the essential tools your teams need to communicate, organize, and collaborate in a coherent environment designed to work as one.",
-        "tagline": "A workspace you own.",
+        "description": "A workspace that brings together the essential tools for your teams to communicate, get organized and collaborate in a coherent environment, designed to work together.",
+        "tagline": "A workspace that belongs to you.",
         "action": "Discover Workspace"
       },
       "onerh": {
         "name": "One RH",
         "category": "Human resources management",
-        "description": "A human resources management solution that helps businesses structure HR processes, centralize information, and manage their teams more effectively.",
-        "tagline": "HR that supports your growth.",
+        "description": "A human resources management solution that helps companies structure their HR processes, centralize their information and better organize the management of their teams.",
+        "tagline": "HR in service of your growth.",
         "action": "Discover One RH"
       }
     }
   },
   "authen": {
     "meta": {
-      "title": "Authen — Open-source identity and authentication infrastructure | Opensya",
-      "description": "Authen is an identity and authentication infrastructure project, independent of frameworks and sign-in methods, designed to serve multiple applications."
+      "title": "Authen — Open source identity and authentication infrastructure | Opensya",
+      "description": "Authen is an identity and authentication infrastructure project, independent of frameworks and sign-in methods, designed to serve several applications."
     },
     "hero": {
       "category": "Identity and authentication",
-      "title": "One identity. Multiple applications. The freedom to choose.",
-      "intro": "Every new application brings its own accounts, sign-in flows, and rules. Authen is an open-source infrastructure project that aims to make identity a shared foundation, independent of frameworks and authentication methods.",
+      "title": "One identity. Several applications. The freedom to choose.",
+      "intro": "Every new application brings its own accounts, its own sign-ins, its own rules. Authen is an open source infrastructure project that aims to make identity a common foundation, independent of frameworks and authentication methods.",
       "tagline": "One identity. Any application. Any authentication provider."
     },
     "problem": {
-      "title": "When every application has its own identity",
-      "p1": "A person has one account here and another there, and must enter the same information everywhere. Each team rebuilds its own sign-in flow with its own choices, and changing authentication methods means updating every application.",
-      "p2": "With just one application, this may go unnoticed. As soon as several applications need to work together, identity stops being a sign-in detail and becomes an architectural concern."
+      "title": "When each application keeps its own identity",
+      "p1": "A person has one account here, another there, and the same information to re-enter everywhere. Each team rebuilds its own sign-in, with its own choices, and changing authentication method means touching every application.",
+      "p2": "As long as there is only one application, this goes unnoticed. As soon as several applications must work together, identity stops being a sign-in detail: it becomes an architecture question."
     },
     "approach": {
-      "title": "Separating what should be separate",
-      "intro": "Authen starts with a simple idea: identity infrastructure is more than a sign-in form. The project therefore separates several concepts that are often conflated.",
+      "title": "Separating what must be separated",
+      "intro": "Authen starts from a simple idea: an identity infrastructure is not just a sign-in form. The project therefore distinguishes several notions that are often conflated.",
       "items": {
         "identity": {
           "title": "Identity",
@@ -357,81 +483,81 @@
         },
         "profile": {
           "title": "Profile",
-          "description": "Information about the person, which may vary from one context to another."
+          "description": "What we know about them, which can vary from one context to another."
         },
         "credentials": {
           "title": "Credentials",
-          "description": "How the person proves who they are. This method can change without changing their identity."
+          "description": "How they prove who they are. This can change without changing the identity."
         },
         "sessions": {
           "title": "Sessions",
-          "description": "The period for which access is granted, and to which application."
+          "description": "The time during which access is granted, and to which application."
         }
       },
-      "principles": "Two principles guide the design around this separation: independence from any framework, stack, or authentication method, and extensibility, so new providers can be added without rethinking the whole system. Authen is open source under the Apache 2.0 license."
+      "principles": "Around this separation, two principles guide the design: independence from a framework, a stack or an authentication method, and extensibility, so that new providers can be considered without rethinking everything. Authen is open source, under the Apache 2.0 license."
     },
     "building": {
-      "title": "What we aim to build",
-      "intro": "Authen is designed as independent infrastructure that can be used by Opensya Workspace and other applications.",
+      "title": "What we are trying to build",
+      "intro": "Authen is designed as an independent infrastructure, usable by Opensya Workspace as well as by other applications.",
       "diagram": {
         "identity": "Identity",
         "otherApps": "Other applications"
       },
       "items": {
-        "shared": "An identity that can be used across multiple applications.",
-        "login": "Unified sign-in experiences and, eventually, single sign-on (SSO) scenarios.",
-        "methods": "Multiple authentication methods: email and password, codes or links sent by email, phone, and external providers."
+        "shared": "An identity usable across several applications.",
+        "login": "Unified sign-in experiences and, eventually, SSO scenarios.",
+        "methods": "Several authentication methods: email and password, codes or links sent by email, phone, external providers."
       }
     },
     "state": {
-      "description": "Authen is being designed and developed. The authentication methods and scenarios described above reflect the project’s goals; we do not present them as operational until they are documented in the repository."
+      "description": "Authen is being designed and developed. The authentication methods and scenarios described above reflect the project’s ambition: we do not present them as operational until they are documented in the repository."
     },
     "closing": {
-      "title": "A foundation built in the open",
-      "description": "If digital identity for organizations interests you, you can explore and discuss the project and, as it progresses, contribute to it."
+      "title": "A foundation built in public",
+      "description": "If organizations’ digital identity interests you, the project is open to reading, discussion and, as it progresses, contribution."
     }
   },
   "workspace": {
     "meta": {
-      "title": "Workspace — An open, modular work environment | Opensya",
-      "description": "Workspace is a digital work environment project that aims to bring an organization’s essential tools together in a coherent, open, and modular system."
+      "title": "Workspace — An open and modular work environment | Opensya",
+      "description": "Workspace is a digital work environment project that aims to bring an organization’s essential tools together in a coherent, open and modular whole."
     },
     "hero": {
       "category": "Work and collaboration",
       "title": "A workspace designed around your organization.",
-      "intro": "Calendars, notes, messages, video calls, and forms: everyday work relies on tools designed separately. Workspace aims to bring them together in a coherent, modular environment that the organization remains in control of."
+      "intro": "Calendar, notes, messages, video conferencing, forms: daily work relies on tools designed separately. Workspace is a project that aims to bring them together in a coherent, modular environment that the organization stays in control of."
     },
     "problem": {
       "title": "Tools that don’t talk to each other",
-      "p1": "A meeting is scheduled in one tool, prepared in another, and followed up in a third. Each has its own accounts, permissions, and administration.",
-      "p2": "Each tool may be excellent on its own. Bringing them together takes time, attention, and compromises—and the organization bears the cost."
+      "p1": "A meeting is scheduled in one tool, prepared in a second, continued in a third. Each has its own accounts, permissions and administration.",
+      "p2": "Each tool may be excellent on its own. It is putting them together that takes time, attention and compromises, and the organization bears the cost."
     },
     "approach": {
       "title": "Why a new work environment?",
-      "intro": "Many tools already exist, and many are excellent. Workspace explores a different approach: a system designed from the outset to work coherently, adapt to the organization, and give it greater control over its tools.",
+      "intro": "Many tools already exist, and many are of great quality. Workspace explores something else: a whole designed from the start to work coherently, adapt to the organization and give it more control over its tools.",
       "items": {
         "open": {
           "title": "Openness",
-          "description": "A project people can read, understand, and evolve."
+          "description": "A project you can read, understand and evolve."
         },
         "modular": {
           "title": "Modularity",
-          "description": "Components that adapt to needs, rather than the other way around."
+          "description": "Components that adapt to needs rather than the other way around."
         },
         "coherent": {
-          "title": "Consistency",
-          "description": "A seamless experience from one tool to another."
+          "title": "Coherence",
+          "description": "A continuous experience from one tool to the next."
         },
         "control": {
           "title": "Control",
-          "description": "An organization that remains in control of its digital environment."
+          "description": "An organization that stays in charge of its digital environment."
         }
       },
-      "origin": "The idea grew out of the needs of African businesses, particularly in Senegal, but is intended to serve organizations far beyond the region."
+      "origin": "The thinking was born from the needs of African companies, notably Senegalese ones. It is meant to serve organizations well beyond."
     },
     "building": {
       "title": "The scope we envision",
-      "intro": "These are the areas Workspace aims to cover. This is the intended scope, not a list of available features.",
+      "intro": "These are the areas Workspace aims to cover. It is a design scope, not a list of available features.",
       "items": [
         "Agenda and calendar",
         "Notes and information capture",
@@ -441,220 +567,302 @@
         "Work organization and coordination",
         "Users and administration"
       ],
-      "outro": "The goal is not to place applications side by side, but to make them work together."
+      "outro": "The point is not to line up applications side by side, but to make them work together."
     },
     "state": {
-      "description": "Workspace is under development. Its scope and capabilities will evolve as it is built, and we do not claim that all planned applications already exist or are currently connected."
+      "description": "Workspace is in development. The scope and capabilities will evolve as it is built, and we do not claim that all the envisioned applications exist or are currently connected to each other."
     },
     "closing": {
-      "title": "A work environment shaped in the open",
-      "description": "If you’re interested in how organizations work and choose their tools, explore the project or talk with us about its direction."
+      "title": "An environment taking shape with those who follow it",
+      "description": "If the way organizations work and equip themselves interests you, explore the project or let’s talk about its direction."
     }
   },
   "onerh": {
     "meta": {
       "title": "One RH — A modular HR platform | Opensya",
-      "description": "One RH is a human resources management platform project built around a shared core and modules that can evolve with the organization."
+      "description": "One RH is a human resources management platform project, built around a common core and modules able to evolve with the organization."
     },
     "hero": {
       "category": "Human resources management",
-      "title": "HR that supports business growth.",
-      "intro": "Teams grow, processes change, and needs become clearer. One RH is an HR platform project that aims to structure HR management around a shared foundation and modules that can evolve with the organization."
+      "title": "HR in service of the company’s growth.",
+      "intro": "Teams grow, processes change, needs become clearer. One RH is an HR platform project that aims to structure this management around a common foundation and modules able to evolve with the organization."
     },
     "problem": {
       "title": "HR evolves faster than its tools",
-      "p1": "As an organization grows, HR processes accumulate one by one, often informally. Team information becomes scattered, and every new need feels like another project to build.",
-      "p2": "Structuring these processes does not mean freezing them. It means giving them a clear foundation the organization can continue to build on."
+      "p1": "As an organization grows, HR processes pile up one by one, often informally. Information about teams gets scattered, and each new need looks like a new project.",
+      "p2": "Structuring these processes does not mean freezing them. It means giving them a clear base on which the organization can keep building."
     },
     "approach": {
-      "title": "A shared foundation, modular capabilities",
-      "intro": "One RH is built on a modular TypeScript architecture. Its core, One RH Core, provides a shared foundation. Business capabilities are built on this foundation, so every new need does not become a separate application.",
+      "title": "A common core, modules",
+      "intro": "One RH relies on a modular architecture in TypeScript. Its core, One RH Core, serves as a shared foundation. Business capabilities are built on this foundation, without each need becoming an independent application.",
       "modules": {
         "title": "Modules",
-        "description": "Business capabilities added progressively as the organization needs them."
+        "description": "Business capabilities added progressively, according to the organization’s needs."
       },
       "core": {
         "title": "One RH Core",
-        "description": "The shared foundation on which the modules rely."
+        "description": "The common foundation on which the modules rely."
       },
-      "outro": "This reflects a core belief: an HR product should evolve gradually, at the pace of the teams it supports."
+      "outro": "This choice reflects a conviction: an HR product must be able to evolve progressively, at the pace of the teams it supports."
     },
     "building": {
-      "title": "What One RH aims to make possible",
+      "title": "What One RH aims to enable",
       "items": {
         "processes": {
           "title": "Structure processes",
-          "description": "Provide a clear framework for how the organization works."
+          "description": "Give a clear framework to the organization’s ways of working."
         },
         "information": {
           "title": "Organize information",
-          "description": "Bring team-related information together in one place."
+          "description": "Gather everything about teams in one place."
         },
         "evolve": {
           "title": "Evolve the tools",
-          "description": "Add capabilities as needs arise, without starting from scratch."
+          "description": "Add capabilities when the need arises, without starting from scratch."
         }
       }
     },
     "state": {
-      "description": "One RH is under development. We do not present its modules as complete or the platform as commercially available. No adoption figures or pricing are being claimed."
+      "description": "One RH is in development. We do not present the modules as finished, nor the platform as commercially available. No adoption figures or pricing are put forward."
     },
     "closing": {
       "title": "A product that grows with its needs",
-      "description": "If you’re interested in structuring HR processes and products that evolve gradually, explore the project or talk with us about its direction."
+      "description": "If structuring HR processes and products that evolve progressively interest you, explore the project or let’s talk about its direction."
     }
   },
+
   "investors": {
     "meta": {
       "title": "Investors — Why Opensya builds open infrastructure | Opensya",
-      "description": "Opensya’s vision, its three projects in development, and how they fit together: Authen, Workspace, and One RH—open-source infrastructure for businesses."
+      "description": "Opensya’s vision, its three projects in development and how they fit together: Authen, Workspace and One RH, open source infrastructure for companies."
     },
     "contactHref": "mailto:contact{'@'}opensya.com",
     "actions": {
-      "contact": "Start a conversation",
+      "contact": "Start the conversation",
       "projects": "Discover the projects",
       "github": "Explore on GitHub"
     },
     "hero": {
       "eyebrow": "Investors",
       "title": "Open foundations, built to last.",
-      "intro": "Opensya builds open-source infrastructure for businesses. This page presents our vision, the coherence of our three projects, and their actual stage of progress today."
+      "intro": "Opensya builds open source infrastructure for companies. This page presents our vision, the coherence of our three projects and the real state of their progress, as it is today."
     },
     "thesis": {
       "title": "Why these projects, and why now",
-      "p1": "An organization’s essential tools—its digital identity, workspace, and team management—are often black boxes assembled after the fact. Organizations depend on them without being able to understand, adapt, or evolve them.",
-      "p2": "Opensya takes a different approach: open, modular infrastructure that businesses can build on and remain in control of."
+      "p1": "An organization’s essential tools (its digital identity, its workspace, the management of its teams) are most often black boxes assembled after the fact. Organizations depend on them without being able to understand, adapt or evolve them.",
+      "p2": "Opensya starts from a different bet: open and modular infrastructure, on which companies can build and over which they keep control."
     },
     "beliefs": {
-      "title": "What guides our decisions",
-      "intro": "Three beliefs shape the design of every project.",
+      "title": "What guides our choices",
+      "intro": "Three convictions shape the design of each of our projects.",
       "items": {
         "ownership": {
           "title": "Control belongs to the organization",
-          "description": "Businesses should remain in control of their tools, data, and digital environment."
+          "description": "Companies must keep control of their tools, their data and their digital environment."
         },
         "foundations": {
           "title": "Foundations before features",
-          "description": "Open, modular foundations that allow new capabilities to be added without rebuilding everything."
+          "description": "Open and modular foundations, on which capabilities can be added without rebuilding everything."
         },
         "durability": {
           "title": "Designed for the long term",
-          "description": "Technology designed to evolve with organizations without limiting their future choices."
+          "description": "Technologies designed to evolve with organizations, without locking in tomorrow’s choices."
         }
       }
     },
     "projects": {
       "title": "Three projects, one philosophy",
-      "intro": "Each project addresses a different need. All share the same approach: open, modular, and sustainable.",
+      "intro": "Each project addresses a different need. All share the same approach: open, modular, durable.",
       "items": {
-        "authen": "Identity and authentication as a shared foundation for multiple applications, including Workspace.",
-        "workspace": "A work environment designed to bring an organization’s essential tools together in a coherent system.",
-        "onerh": "An HR platform built around a shared core, One RH Core, and modules that evolve with the organization."
+        "authen": "Identity and authentication as a common foundation for several applications, usable by Workspace as well as others.",
+        "workspace": "A work environment that aims to bring an organization’s essential tools together in a coherent whole.",
+        "onerh": "An HR platform built around a common core, One RH Core, and modules that evolve with the organization."
       }
     },
     "transparency": {
       "title": "What we can say today",
-      "intro": "We prefer to present the projects as they really are, rather than portray them as more advanced than they are.",
+      "intro": "We prefer to present the real state of the projects rather than an image more advanced than reality.",
       "items": {
         "stage": {
           "title": "Projects in development",
-          "description": "Authen, Workspace, and One RH are being built. None is presented here as a finished product."
+          "description": "Authen, Workspace and One RH are under construction. None is presented here as a finished product."
         },
         "open": {
           "title": "Open development",
-          "description": "The work is done in the open. The organization’s GitHub is the most reliable source for seeing what exists."
+          "description": "The work is done in open source. The organization’s GitHub is the most reliable source for seeing what exists."
         },
         "claims": {
-          "title": "No figures we cannot substantiate",
-          "description": "We make no claims about adoption metrics, projections, or customer references. We prefer to discuss these matters directly and in context."
+          "title": "No figures we can’t defend",
+          "description": "We put forward no adoption metric, projection or customer reference. We prefer to discuss it directly, with context."
         }
       }
     },
     "closing": {
-      "title": "If this vision resonates with you",
-      "description": "We welcome conversations about the purpose of these projects, their design decisions, and the direction they are taking. Get in touch, or start by exploring what’s available on GitHub."
+      "title": "If this vision speaks to you",
+      "description": "We enjoy talking about the meaning of these projects, their design choices and the direction they are taking. Write to us, or start by exploring what exists on GitHub."
     }
   },
-  "leadership": {
-    "title": "Leadership",
-    "meta": {
-      "title": "Leadership — Mamadou DIA, Founder of Opensya | Opensya",
-      "description": "Mamadou DIA, founder and technical lead at Opensya: his approach to engineering, open source, and building sustainable products."
-    },
-    "hero": {
-      "name": "Mamadou DIA",
-      "role": "Founder and Technical Lead at Opensya",
-      "photoAlt": "Portrait of Mamadou DIA",
-      "title": "Understand the problem first. Build the foundations next.",
-      "intro": "At Opensya, Mamadou DIA leads technical strategy and development. His work starts from a simple principle: a good system is not the one that does the most, but the one that remains understandable as needs change."
-    },
-    "approach": {
-      "title": "An engineering approach",
-      "background": "A senior developer specializing in the JavaScript and TypeScript ecosystem, Mamadou works across both frontend and backend. He has held technical leadership responsibilities, including codebase organization, code reviews, and mentoring developers.",
-      "p1": "It starts with the problem. Before choosing a framework or database, he seeks to understand what the organization is really trying to achieve—and what is getting in its way today.",
-      "p2": "For him, architecture is a way to manage complexity: breaking a system into modular parts that can evolve without forcing changes elsewhere. Every technical decision is judged by the value it brings and the long-term cost it imposes on those who maintain it.",
-      "p3": "That is why the developer experience matters as much as the user experience: a system that is hard to understand soon becomes hard to evolve. Complexity that adds no real value is a debt best avoided."
-    },
-    "work": {
-      "title": "From code to products",
-      "intro": "Existing tools are not always enough. We must also understand their limitations, explore other approaches, and, when there is a genuine need, build the missing tool.",
-      "items": {
-        "products": {
-          "title": "Infrastructure and products",
-          "description": "Opensya projects designed around real organizational problems."
-        },
-        "tools": {
-          "title": "Tools for developers",
-          "description": "Open-source tools that make development simpler and easier to control."
-        },
-        "practice": {
-          "title": "Thinking about the craft",
-          "description": "Architecture, conventions, and developer experience—all of which shape a product’s lifespan."
-        }
-      },
-      "outro": "These are not unrelated ideas. They express the same approach: understand problems deeply, design solid foundations, and build reusable solutions."
-    },
-    "openSource": {
-      "title": "Why openness matters",
-      "p1": "For Mamadou, open source is about more than publishing code. It is a way to build technology that others can examine, understand, adapt, and evolve.",
-      "p2": "In practical terms, an organization that can inspect how its tools work can adapt them to its needs without waiting for others to make decisions on its behalf. Opensya exists to support that freedom to build its own digital environment."
-    },
-    "projects": {
-      "title": "Projects reflecting one vision",
-      "intro": "Each project illustrates one aspect of this approach. Their individual pages provide more detail.",
-      "items": {
-        "authen": "An exploration of digital identity and technological independence.",
-        "workspace": "An exploration of consistency across work and collaboration tools.",
-        "onerh": "An HR product built around business needs and a modular architecture."
-      },
-      "status": "Authen, Workspace, and One RH are in development.",
-      "tools": "Alongside these projects, Opensya builds tools for developers:"
-    },
-    "closing": {
-      "title": "Keep building",
-      "description": "The best way to understand Opensya’s work is through the projects themselves. Explore them, read the code, or contact us if you’re working through a concrete problem.",
-      "projects": "Discover the projects",
-      "repos": "Explore the repositories",
-      "contact": "Contact Opensya"
-    }
-  },
+
   "footer": {
     "homeLabel": "Opensya, back to home",
     "navLabel": "Footer navigation",
-    "mission": "We build open-source infrastructure for businesses.",
-    "status": "Authen, Workspace, and One RH are in development.",
+    "mission": "We build open source infrastructure for companies.",
+    "status": "Authen, Workspace and One RH are in development.",
     "projects": "Projects",
     "tools": "Tools",
+    "ressourcies": "Resources",
     "company": "Opensya",
+    "vision": "Vision",
     "leadership": "Leadership",
     "investors": "Investors",
     "contact": "Contact",
     "rights": "All rights reserved.",
     "backToTop": "Back to top"
   },
+
   "contactBubble": {
     "label": "Contact me",
-    "line1": "A question or an idea?",
-    "line2": "Let's talk directly."
+    "line1": "A question, an idea?",
+    "line2": "Let’s write to each other directly."
+  },
+
+  "vision": {
+    "title": "Our vision",
+    "meta": {
+      "title": "Vision — Building technology, from Africa | Opensya",
+      "description": "Opensya builds open source technology building blocks so that Senegal and Africa develop their own technologies and companies keep control of their digital future."
+    },
+    "hero": {
+      "eyebrow": "Our vision",
+      "title": "Building open blocks that can be assembled into more ambitious systems.",
+      "description": "From Africa, we build open source infrastructure to develop our own technological capabilities, reduce our dependencies and give companies more control over their digital future.",
+      "actions": {
+        "projects": "Discover our projects",
+        "openSource": "Explore open source"
+      }
+    },
+    "hero2": {
+      "eyebrow": "Our vision",
+      "title": "Building technology, from Africa.",
+      "description": "Opensya develops open source infrastructure so that Senegal and Africa can build their own technologies, and so that companies keep control of their digital future. It is a long-term ambition that we achieve step by step.",
+      "actions": {
+        "projects": "Discover our projects",
+        "openSource": "Explore open source"
+      }
+    },
+    "context": {
+      "eyebrow": "The observation",
+      "title": "Africa must build too",
+      "paragraphs": [
+        "Using technology is not enough. To make your own choices, you must also be able to understand, build and evolve the tools you depend on.",
+        "Senegal and Africa have developers, companies and ideas. To turn this potential into concrete solutions, we must also build our own infrastructure and develop the means to evolve it.",
+        "It is neither about rebuilding everything on our own, nor about turning our backs on technologies designed elsewhere. It is about being able to choose, build and master our own solutions."
+      ],
+      "items": [
+        {
+          "title": "Choose",
+          "description": "Compare solutions and pick the one that meets our needs, without depending on an imposed choice."
+        },
+        {
+          "title": "Build",
+          "description": "Create our own tools when existing solutions do not meet our needs."
+        },
+        {
+          "title": "Master",
+          "description": "Understand our technologies so we can adapt, maintain and evolve them."
+        }
+      ]
+    },
+    "openSource": {
+      "eyebrow": "Our conviction",
+      "title": "Open source as a foundation",
+      "description": "Open source is not just about being free. It is a way of building together: the code is accessible, knowledge is shared and everyone can build on the work of others to go further.",
+      "items": [
+        {
+          "title": "Reuse what has been achieved",
+          "description": "No need to start over. We can take existing building blocks, improve them and build new solutions from what already works."
+        },
+        {
+          "title": "Progress together",
+          "description": "By sharing code and knowledge, we enable other developers and organizations to contribute to the same foundations and evolve them."
+        },
+        {
+          "title": "Understand and adapt",
+          "description": "Open code can be studied, modified and adapted. Everyone can understand how it works and evolve it according to their needs."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Our method",
+      "title": "Building block by block",
+      "description": "Rather than multiplying isolated applications, we develop open technology building blocks. Each addresses a specific need and can be reused, combined and assembled with others.",
+      "steps": [
+        {
+          "title": "One block",
+          "description": "An open component that addresses a specific need and can serve as a foundation for other projects."
+        },
+        {
+          "title": "Several uses",
+          "description": "The same block can serve several applications, developers, companies and organizations."
+        },
+        {
+          "title": "More ambitious systems",
+          "description": "By combining these blocks, we can build more complete systems and bring new ideas to life."
+        }
+      ],
+      "conclusion": "We do not want to merely create products. We want to build foundations on which others can build their own solutions."
+    },
+    "ecosystem": {
+      "eyebrow": "Our ambition",
+      "title": "An African technology ecosystem",
+      "description": "We want to contribute to an ecosystem in which developers, companies and organizations can rely on technologies built from Africa to create their own solutions.",
+      "items": [
+        {
+          "title": "Developers",
+          "description": "Who have solid foundations to create, share and evolve their own tools."
+        },
+        {
+          "title": "Companies",
+          "description": "Who can build solutions adapted to their needs and their reality."
+        },
+        {
+          "title": "Organizations",
+          "description": "Who can take part in the evolution of the technologies they use and depend on."
+        }
+      ],
+      "worldwide": "Built from Africa, these technologies are meant to be used, adapted and enriched all over the world.",
+      "note": "This ecosystem remains to be built. We want to contribute to it progressively, with everyone who wishes to take part in this ambition."
+    },
+    "sovereignty": {
+      "eyebrow": "For companies",
+      "title": "Sovereignty, concretely",
+      "description": "For a company, technological sovereignty is concrete: it means keeping control of the tools that make its business run and remaining free in its choices.",
+      "items": [
+        {
+          "title": "Its tools",
+          "description": "Adapt them to its needs and evolve them with its business."
+        },
+        {
+          "title": "Its data",
+          "description": "Know where it is, how it is used and be able to get it back."
+        },
+        {
+          "title": "Its choices",
+          "description": "Evolve its systems and change provider without depending entirely on a single player."
+        }
+      ],
+      "conclusion": "Sovereignty excludes neither cooperation nor technologies from elsewhere. It means keeping the ability to choose, decide and evolve one’s tools."
+    },
+    "conclusion": {
+      "eyebrow": "What’s next",
+      "title": "Building what comes next",
+      "statement": "We do not want merely to use the world’s technology. We also want to help build it, from Africa, for Africa and for the world.",
+      "description": "This ambition is achieved block by block, thanks to the foundations we develop and to everyone who can use them, improve them and build on them.",
+      "actions": {
+        "projects": "Discover our projects",
+        "github": "Explore GitHub",
+        "contact": "Talk with us"
+      }
+    }
   }
 }

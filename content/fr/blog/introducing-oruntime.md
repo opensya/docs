@@ -7,7 +7,7 @@ description: "Nous publions la première version d’ORuntime, une bibliothèque
 author: "Mamadou DIA"
 date: "12/08/2026 10:32"
 category: "news"
-cover: /images/introducing-oruntime/x.png
+cover: /images/introducing-oruntime/blog.png
 meta:
   title: "Présentation d’ORuntime — Opensya"
   description: "Découvrez ORuntime, une bibliothèque JavaScript open source conçue pour réduire la complexité liée aux différences entre les environnements d’exécution."

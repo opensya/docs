@@ -7,7 +7,7 @@ description: "We are releasing the first version of ORuntime, an open-source lib
 author: "Mamadou DIA"
 date: "12/08/2026 10:32"
 category: "news"
-cover: /images/introducing-oruntime/x.png
+cover: /images/introducing-oruntime/blog.png
 meta:
   title: "Introducing ORuntime — Opensya"
   description: "Discover ORuntime, an open-source JavaScript library designed to reduce the complexity of working across different runtime environments."

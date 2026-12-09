@@ -620,14 +620,14 @@ const currentItem = ref(2);
 
     <section class="relative">
       <ScrollRevealText
-        class="max-w-(--ui-container) mx-auto px-4 sm:px-6 lg:px-8"
+        class="mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('home.contribute.highlight')"
         :ui="{
-          text: 'text-hero font-bold font-notch max-w-400 text-center relative z-15',
+          text: 'mx-auto text-hero font-bold font-notch max-w-400 text-center relative z-15',
         }"
       >
         <template #after="{ isFullyRevealed }">
-          <AppPulse class="w-full h-full absolute inset-0" />
+          <AppPulseZero class="w-full h-full absolute inset-0" />
 
           <div
             class="absolute inset-0 bg-linear-to-b from-default via-transparent to-transparent"

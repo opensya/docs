@@ -25,8 +25,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: "fr" },
-      title:
-        "Opensya — Nous construisons des infrastructures open source pour les entreprises.",
+      title: "Opensya — Des briques logicielles ouvertes.",
       script: [
         {
           src: "https://analytics.runablejs.com/script.js",
@@ -39,11 +38,6 @@ export default defineNuxtConfig({
       ],
 
       meta: [
-        {
-          name: "description",
-          content:
-            "Automatisations et intégrations sur mesure, à prix fixe, livrées sous 48 heures. One problem. One solution. Delivered in 48 hours.",
-        },
         // { name: "theme-color", content: "#f56d00" },
       ],
       link: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],

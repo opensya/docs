@@ -1,10 +1,61 @@
 <script lang="ts" setup>
+import type { Collections } from "@nuxt/content";
 import AppHeader from "./components/Header.vue";
+
+const { locale } = useI18n();
+const postID = "K8mR4vN2pL7xQ9wB";
+
+const { data: post } = await useAsyncData(
+  computed(() => `inide-opensya-featured:${postID}:${locale.value}`),
+  () => {
+    const collection = ["content", "blog", locale.value];
+
+    const post = queryCollection(collection.join("_") as keyof Collections)
+      .where("index", "=", postID)
+      .first();
+
+    return post;
+  },
+);
 </script>
 
 <template>
   <UApp>
+    <div
+      v-if="post"
+      color="neutral"
+      class="bg-surface text- px-5 py-2 relative"
+      close
+    >
+      <nuxt-link
+        class="absolute inset-0"
+        :to="
+          $localePath({
+            name: 'blog-slugs',
+            params: { slugs: post.path.split('/').filter(Boolean).join('/') },
+          })
+        "
+      />
+
+      <UContainer class="pointer-events-none">
+        <div class="flex">
+          {{ $t("announcement.message") }}
+
+          <div class="ml-auto">
+            <UButton
+              :label="$t('announcement.action')"
+              color="neutral"
+              variant="soft"
+              class="rounded-4xl"
+              trailing-icon="i-lucide-arrow-right"
+            />
+          </div>
+        </div>
+      </UContainer>
+    </div>
+
     <AppHeader />
+
     <NuxtLayout>
       <NuxtPage />
     </NuxtLayout>
