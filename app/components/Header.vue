@@ -377,14 +377,15 @@ function scrollToTop() {
 
 <style scoped lang="scss">
 .header {
-  top: 0px;
+  position: fixed;
+  top: 40px;
   left: 0;
   width: 100%;
   height: 64px;
   transition: transform 0.3s var(--ease-out-expo);
   z-index: 1000;
 
-  &.is-homed {
+  &.is-home {
     top: 40px;
   }
 }
@@ -397,7 +398,6 @@ function scrollToTop() {
 }
 
 .header-bar--scrolled {
-  position: fixed;
   top: 0 !important;
   background-color: var(--color-bg);
   /* border-bottom-color: var(--ui-border); */

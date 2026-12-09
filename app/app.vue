@@ -24,7 +24,7 @@ const { data: post } = await useAsyncData(
     <div
       v-if="post"
       color="neutral"
-      class="bg-surface text- px-5 py-2 relative"
+      class="bg-surface text- px-5 h-10 relative z-150 flex items-center"
       close
     >
       <nuxt-link
@@ -39,7 +39,9 @@ const { data: post } = await useAsyncData(
 
       <UContainer class="pointer-events-none">
         <div class="flex">
-          {{ $t("announcement.message") }}
+          <div class="truncate">
+            {{ $t("announcement.message") }}
+          </div>
 
           <div class="ml-auto">
             <UButton
