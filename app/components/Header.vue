@@ -162,10 +162,11 @@ function scrollToTop() {
 
 <template>
   <header
-    class="header flex items-center py-0 border-b border-transparent"
+    class="header flex items-center py-0 border-0 border-transparent"
     :class="{
       'header--hidden': isHidden,
-      'header-bar--scrolled border-border!': scrollY > 50,
+      'header-bar--scrolled border-border! bg-default/20 backdrop-blur-3xl':
+        scrollY > 50,
       'is-home': isHome,
       'dark text-highlighted': isHome && scrollY === 0,
     }"
@@ -175,7 +176,7 @@ function scrollToTop() {
     >
       <NuxtLink
         :to="localePath('/')"
-        class="flex items-end gap-1.5 leading-[1.1] select-none hover:text-primary dark:hover:text-inverted"
+        class="flex items-end gap-1.5 leading-[1.1] select-none"
         :aria-label="$t('footer.homeLabel')"
       >
         <AppLogo aria-hidden="true" class="text- h-8" />
@@ -196,7 +197,7 @@ function scrollToTop() {
           content: 'sm:w-auto',
           childList: 'sm:w-96',
           childLinkDescription: 'text-balance line-clamp-2',
-          link: 'dark:text-highlighted',
+          link: 'text-highlighted',
         }"
       >
         <template #item-trailing> <div></div> </template>
@@ -402,7 +403,7 @@ function scrollToTop() {
 }
 
 .header-bar {
-  border-bottom: 1px solid transparent;
+  // border-bottom: 1px solid transparent;
   transition:
     background-color 0.3s var(--ease-out-expo),
     border-color 0.3s var(--ease-out-expo);
@@ -410,7 +411,7 @@ function scrollToTop() {
 
 .header-bar--scrolled {
   top: 0 !important;
-  background-color: var(--color-bg);
+  // background-color: var(--color-bg);
   /* border-bottom-color: var(--ui-border); */
 }
 

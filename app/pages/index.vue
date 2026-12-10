@@ -218,7 +218,7 @@ const currentItem = ref(2);
       id="projects"
       data-slot="projects"
       aria-labelledby="projects-title"
-      class="bg-primary dark text-default relative mb-30"
+      class="bg-primary lg:pt-24 dark text-default relative mb-30"
     >
       <svg
         aria-hidden="true"
@@ -430,8 +430,21 @@ const currentItem = ref(2);
       id="architecture"
       data-slot="architecture"
       aria-labelledby="architecture-title"
-      class="scroll-mt-24 py-24 sm:py-40 relative"
+      class="mt-24 py-24 sm:py-40 relative bg-accented"
     >
+      <svg
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-x-0 top-0 -translate-y-full h-auto w-full"
+        fill="none"
+        focusable="false"
+        preserveAspectRatio="none"
+        role="presentation"
+        viewBox="0 0 1441 97"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path d="M0 97V50.5L1441 0V97H0Z" class="fill-default"></path>
+      </svg>
+
       <UContainer>
         <div class="space-y-4">
           <div data-slot="content" class="text-center max-w-4xl mx-auto">
@@ -455,7 +468,7 @@ const currentItem = ref(2);
             <div
               v-for="index in 4"
               :key="index"
-              class="p-8 bg-accented rounded-2xl"
+              class="p-8 bg-muted rounded-2xl"
             >
               <h3>
                 {{ $t(`home.architecture.examples.${index - 1}.title`) }}
@@ -553,7 +566,7 @@ const currentItem = ref(2);
     </section>
 
     <!-- Outils développeurs -->
-    <section class="py-24 relative mt-30 bg-surface">
+    <section class="py-24 relative bg-surface">
       <svg
         aria-hidden="true"
         class="absolute inset-x-0 top-0 -translate-y-full h-auto w-full text-surface"
