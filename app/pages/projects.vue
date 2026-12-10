@@ -1,5 +1,14 @@
 <script lang="ts" setup>
-definePageMeta({ colorMode: "light" });
+definePageMeta({
+  colorMode: "light",
+  i18n: {
+    paths: {
+      en: "/projects",
+      fr: "/projets",
+      pt: "/projetos",
+    },
+  },
+});
 
 const localePath = useLocalePath();
 
@@ -55,37 +64,42 @@ const tools = computed(() => {
 </script>
 
 <template>
-  <section
-    class="relative lg:h- flex flex-col justify- overflow-hidden border-b- border-border"
-  >
-    <AppPulse class="w-full h-full absolute inset-0" />
-
+  <section class="relative lg:h-screen flex flex-col overflow-hidden">
     <div
-      class="absolute inset-0 bg-linear-to-b from-transparent lg:from-default via-transparent to-default"
+      class="absolute inset-0 bg-linear-to-br from-default to-accented"
     ></div>
 
-    <UContainer
-      class="relative mt-24 md:mt-40 mb-20 grid grid-cols-1 lg:grid-cols-2 gap-10 h-full"
-    >
-      <div>
-        <h1 class="max-w-4xl font-notch text-4xl md:text-6xl">
-          {{ $t("projects.hero.title") }}
-        </h1>
-        <p class="max-w-150 mt-5 text-muted">
-          {{ $t("projects.hero.description") }}
-        </p>
-      </div>
+    <div
+      class="absolute inset-0 bg-linear-to-tr from-ink-50 via-ink-100 to-ink-200"
+    ></div>
 
-      <div class="flex items-center">
-        <div class="flex flex-wrap gap-3 lg:ml-auto">
+    <!-- <AppPulse class="w-full h-full absolute inset-0" /> -->
+
+    <div
+      class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
+    >
+      <UContainer class="relative mb-auto -rotate-4">
+        <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
+          {{ $t("home.hero.title") }}
+        </h1> -->
+
+        <div class="flex flex-col lg:items-center">
+          <h1 class="max-w-4xl font-notch lg:mt-24 lg:text-right">
+            <!-- text-3xl md:text-6xl  -->
+            {{ $t("projects.hero.title") }}
+          </h1>
+          <p class="max-w-150 mt-5 lg:text-right">
+            {{ $t("projects.hero.description") }}
+          </p>
+
           <UButton
             href="https://github.com/orgs/opensya/repositories"
             target="_blank"
             rel="noopener noreferrer"
-            variant="soft"
+            variant="solid"
             color="neutral"
             size="3xl"
-            class="font-normal group rounded-4xl"
+            class="font-normal group rounded-4xl mt-5"
             icon="i-simple-icons-github"
           >
             <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
@@ -97,8 +111,34 @@ const tools = computed(() => {
             />
           </UButton>
         </div>
-      </div>
-    </UContainer>
+      </UContainer>
+
+      <section class="mt-10 relative z-51 mb-16 bg-">
+        <div
+          class="bg-ink-100 h-200 inset-0 -rotate-3 absolute w-[300%] top-0 left-1/2 -translate-x-1/2"
+        ></div>
+
+        <div class="bg-ink-100 -rotate-3 relative py-5">
+          <UContainer class="relative">
+            <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
+          {{ $t("home.hero.title") }}
+        </h1> -->
+
+            <div class="flex flex-wrap gap-3">
+              <UButton
+                :to="$localePath({ name: 'inside-opensya' })"
+                variant="ghost"
+                color="neutral"
+                size="3xl"
+                class="font-normal rounded-4xl"
+              >
+                {{ $t("home.hero.secondaryAction") }}
+              </UButton>
+            </div>
+          </UContainer>
+        </div>
+      </section>
+    </div>
   </section>
 
   <!-- Projets -->
@@ -106,8 +146,21 @@ const tools = computed(() => {
     id="projects"
     data-slot="projects"
     aria-labelledby="projects-title"
-    class="scroll-mt-24 py-16 sm:py-24"
+    class="relative py-16 sm:py-24 bg-ink-100 mb-30"
   >
+    <svg
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-x-0 bottom-0 translate-y-[calc(100%-5px)] rotate-180 z-50 h-auto w-full"
+      fill="none"
+      focusable="false"
+      preserveAspectRatio="none"
+      role="presentation"
+      viewBox="0 0 1441 97"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M0 97V50.5L1441 0V97H0Z" class="fill-ink-100"></path>
+    </svg>
+
     <UContainer>
       <header data-slot="header" class="mb-8 max-w-3xl space-y-4 sm:mb-12">
         <h2 id="projects-title" class="font-notch-title text-h2 text-fg">
@@ -130,10 +183,17 @@ const tools = computed(() => {
           v-for="project in projects"
           :key="project.key"
           data-slot="project"
-          class="group flex h-full flex-col rounded-3xl border border-border bg- shadow-xs ring-0"
+          class="relative group flex h-full flex-col rounded-4xl border-primary bg-accented hover:bg-ink-200 shadow-xs"
         >
+          <NuxtLink
+            :to="project.url"
+            :target="project.target"
+            class="absolute inset-0"
+          >
+          </NuxtLink>
+
           <div
-            class="flex-1 space-y-4 p-6 sm:p-8 bg-surface rounded-3xl border-b border-default"
+            class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- b pointer-events-none"
           >
             <h3 class="font-display text-h3 text-fg">
               {{ $t(`home.projects.items.${project.key}.name`) }}
@@ -143,29 +203,31 @@ const tools = computed(() => {
               {{ $t(`home.projects.items.${project.key}.tagline`) }}
             </p>
 
-            <p class="text-pretty text-body text-ink-600 dark:text-fg-muted">
+            <p class="text-pretty text-body text-fg opacity-75">
               {{ $t(`home.projects.items.${project.key}.description`) }}
             </p>
           </div>
 
-          <div class="px-6 sm:px-8 py-4 mt-auto">
+          <div class="px-6 sm:px-8 py-4 mt-auto pointer-events-none">
             <NuxtLink
               :to="project.url"
               :target="project.target"
-              class="arrow-link"
+              class="arrow-link pointer-events-auto"
             >
-              {{ $t(`home.projects.items.${project.key}.action`) }}
-
-              <UIcon
-                :name="
-                  project.target === '_blank'
-                    ? 'i-lucide-arrow-up-right'
-                    : 'i-lucide-arrow-right'
-                "
-                class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-              />
+              <span class="truncate text-wrap">
+                {{ $t(`home.projects.items.${project.key}.action`) }}
+              </span>
             </NuxtLink>
           </div>
+
+          <UIcon
+            :name="
+              project.target === '_blank'
+                ? 'i-lucide-arrow-up-right'
+                : 'i-lucide-arrow-right'
+            "
+            class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+          />
         </article>
       </div>
     </UContainer>
@@ -190,59 +252,69 @@ const tools = computed(() => {
         <article
           v-for="{ key, label, url } in tools"
           :key="key"
-          class="group bg- p-5 md:p-8 flex flex-col border border-border rounded-lg"
+          class="group bg- p-5 md:p-8 border border-border rounded-lg relative"
         >
-          <h3 class="font-notch text-2xl">
-            {{ label }}
-            <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
-          </h3>
-          <p class="text-sm text-muted">
-            {{ $t(`home.developerTools.items.${key}.category`) }}
-          </p>
+          <UIcon
+            name="i-lucide-arrow-up-right"
+            class="size-4 absolute top-5 right-5 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+            aria-hidden="true"
+          />
 
-          <div class="mt-5"></div>
-
-          <i18n-t
-            v-if="key === 'runable'"
-            keypath="home.developerTools.items.runable.description"
-            scope="global"
-            tag="p"
+          <a
+            :href="url"
+            class="absolute inset-0"
+            target="_blank"
+            rel="noopener noreferrer"
           >
-            <template #vueLink>
-              <a
-                href="https://vuejs.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline underline-offset-2 mr-1"
-              >
-                Vue.js
-              </a>
-            </template>
-          </i18n-t>
+          </a>
 
-          <p v-else>
-            {{ $t(`home.developerTools.items.${key}.description`) }}
-          </p>
+          <div class="flex flex-col pointer-events-none h-full">
+            <h3 class="font-notch text-2xl">
+              {{ label }}
+              <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
+            </h3>
+            <p class="text-sm text-muted">
+              {{ $t(`home.developerTools.items.${key}.category`) }}
+            </p>
 
-          <!-- <p class="mt-5">
+            <div class="mt-5"></div>
+
+            <i18n-t
+              v-if="key === 'runable'"
+              keypath="home.developerTools.items.runable.description"
+              scope="global"
+              tag="p"
+            >
+              <template #vueLink>
+                <a
+                  href="https://vuejs.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline underline-offset-2 mr-1"
+                >
+                  Vue.js
+                </a>
+              </template>
+            </i18n-t>
+
+            <p v-else>
+              {{ $t(`home.developerTools.items.${key}.description`) }}
+            </p>
+
+            <!-- <p class="mt-5">
               {{ $t(`home.developerTools.items.${key}.description`) }}
             </p> -->
 
-          <div class="mt-auto">
-            <a
-              :href="url"
-              class="arrow-link mt-5"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {{ $t(`home.developerTools.items.${key}.action`) }}
-
-              <UIcon
-                name="i-lucide-arrow-up-right"
-                class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-                aria-hidden="true"
-              />
-            </a>
+            <div class="mt-auto">
+              <a
+                :href="url"
+                class="arrow-link mt-5 pointer-events-auto"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ $t(`home.developerTools.items.${key}.action`) }}
+              </a>
+            </div>
           </div>
         </article>
       </div>
