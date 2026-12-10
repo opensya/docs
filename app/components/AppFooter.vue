@@ -129,7 +129,20 @@ watch(
 </script>
 
 <template>
-  <footer class="border- border-default">
+  <footer class="border- border-default bg-surface relative mt-30">
+    <svg
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-x-0 top-0 -translate-y-full h-auto w-full"
+      fill="none"
+      focusable="false"
+      preserveAspectRatio="none"
+      role="presentation"
+      viewBox="0 0 1441 97"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path d="M0 97V50.5L1441 0V97H0Z" class="fill-surface"></path>
+    </svg>
+
     <UContainer class="pt-20 pb-10 sm:pt-28">
       <div class="grid gap-12 lg:grid-cols-[1.4fr_2fr] lg:gap-20">
         <div class="max-w-sm">

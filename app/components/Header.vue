@@ -158,6 +158,7 @@ function scrollToTop() {
       'header--hidden': isHidden,
       'header-bar--scrolled border-border!': scrollY > 50,
       'is-home': isHome,
+      'dark text-highlighted': isHome && scrollY === 0,
     }"
   >
     <div
@@ -165,7 +166,7 @@ function scrollToTop() {
     >
       <NuxtLink
         :to="localePath('/')"
-        class="flex items-end gap-1.5 leading-[1.1] select-none hover:text-primary"
+        class="flex items-end gap-1.5 leading-[1.1] select-none hover:text-primary dark:hover:text-inverted"
         :aria-label="$t('footer.homeLabel')"
       >
         <AppLogo aria-hidden="true" class="text- h-8" />
@@ -186,6 +187,7 @@ function scrollToTop() {
           content: 'sm:w-auto',
           childList: 'sm:w-96',
           childLinkDescription: 'text-balance line-clamp-2',
+          link: 'dark:text-highlighted',
         }"
       >
         <template #item-trailing> <div></div> </template>
@@ -378,14 +380,14 @@ function scrollToTop() {
 <style scoped lang="scss">
 .header {
   position: fixed;
-  top: 40px;
+  top: 0px;
   left: 0;
   width: 100%;
   height: 64px;
   transition: transform 0.3s var(--ease-out-expo);
   z-index: 1000;
 
-  &.is-home {
+  &.is-homed {
     top: 40px;
   }
 }

@@ -24,7 +24,7 @@ const { data: post } = await useAsyncData(
     <div
       v-if="post"
       color="neutral"
-      class="bg-surface text- px-5 h-10 relative z-150 flex items-center"
+      class="bg-primary dark text-default hidden px-5 h-10 relative z-150 items-center"
       close
     >
       <nuxt-link
@@ -47,7 +47,7 @@ const { data: post } = await useAsyncData(
             <UButton
               :label="$t('announcement.action')"
               color="neutral"
-              variant="soft"
+              variant="ghost"
               class="rounded-4xl"
               trailing-icon="i-lucide-arrow-right"
             />
