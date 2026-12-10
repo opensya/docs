@@ -34,6 +34,12 @@
           "tagline": "Uma mesma conta para várias aplicações.",
           "description": "Authen é um projeto de infraestrutura de identidade e autenticação. Estamos projetando-o para que várias aplicações possam compartilhar a mesma identidade de usuário, deixando à equipe a escolha dos métodos de login.",
           "action": "Conhecer o projeto Authen"
+        },
+        "unvite": {
+          "name": "Unvite",
+          "tagline": "Integre o Vite com o servidor HTTP da sua escolha.",
+          "description": "Unvite é uma biblioteca que simplifica a integração do Vite com diferentes servidores HTTP. Pode manter a arquitetura do seu servidor e beneficiar das ferramentas de desenvolvimento do Vite, incluindo a substituição de módulos a quente e a renderização no lado do servidor.",
+          "action": "Descobrir Unvite no GitHub"
         }
       }
     },

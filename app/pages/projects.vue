@@ -10,6 +10,11 @@ const projects = [
     target: "_blank",
   },
   {
+    key: "unvite",
+    url: "https://github.com/opensya/unvite",
+    target: "_blank",
+  },
+  {
     key: "authen",
     url: localePath({ name: "authen" }),
     target: "_self",

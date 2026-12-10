@@ -1,5 +1,5 @@
 {
-    "announcement": {
+  "announcement": {
     "message": "ORuntime is now available! One codebase, multiple JavaScript runtimes.",
     "action": "Discover ORuntime"
   },
@@ -34,6 +34,12 @@
           "tagline": "One account for several applications.",
           "description": "Authen is an identity and authentication infrastructure project. We are designing it so that several applications can share the same user identity, while leaving the team free to choose its sign-in methods.",
           "action": "Discover the Authen project"
+        },
+        "unvite": {
+          "name": "Unvite",
+          "tagline": "Integrate Vite with the HTTP server of your choice.",
+          "description": "Unvite is a library that simplifies the integration of Vite with different HTTP servers. You can keep your existing server architecture while benefiting from Vite's development tools, including hot module replacement and server-side rendering.",
+          "action": "Discover Unvite on GitHub"
         }
       }
     },

@@ -42,6 +42,13 @@ const projects = computed(() => {
       description: $t(`home.projects.items.persistence.description`),
     },
     {
+      key: "unvite",
+      to: "https://github.com/opensya/unvite",
+      target: "_blank",
+      label: $t(`home.projects.items.unvite.name`),
+      description: $t(`home.projects.items.unvite.description`),
+    },
+    {
       key: "authen",
       to: localePath({ name: "authen" }),
       target: "_self",
@@ -58,6 +65,7 @@ const items = computed(() => {
     {
       label: $t("project.title"),
       slot: "projects" as const,
+      to: localePath({ name: "iprojects" }),
       children: projects.value,
     },
 
@@ -130,6 +138,7 @@ const tools = computed(() => {
 });
 
 const mobileItems = computed(() => [
+  ...items.value.slice(1),
   ...projects.value,
   { label: $t("vision.title"), to: localePath({ name: "vision" }) },
   // {
@@ -193,7 +202,7 @@ function scrollToTop() {
         <template #item-trailing> <div></div> </template>
 
         <template #projects-content="{ item }">
-          <div class="lg:w-210">
+          <div class="lg:w-160">
             <div
               class="grid grid-cols-12 rounded-b-2xl overflow-hidden border-b border-border bg-surface/80"
             >
