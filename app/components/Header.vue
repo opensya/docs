@@ -152,7 +152,7 @@ const mobileItems = computed(() => [
 ]);
 
 const isHome = computed(() => {
-  return route.path === localePath({ name: "index" });
+  return false; // route.path === localePath({ name: "index" });
 });
 
 function scrollToTop() {

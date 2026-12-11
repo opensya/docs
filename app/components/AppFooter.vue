@@ -222,7 +222,7 @@ watch(
       <div
         role="img"
         aria-label="Opensya"
-        class="relative isolate aspect-1610/379 w-full bg-linear-to-r from-cyan-400 via-primary to-violet-500 mask-[url('/icons/opensya.svg')] mask-contain mask-center mask-no-repeat"
+        class="relative isolate aspect-1610/379 w-full bg-linear-to-r from-primary via-primary to-violet-500 mask-[url('/icons/opensya.svg')] mask-contain mask-center mask-no-repeat"
       >
         <!--  -->
         <div

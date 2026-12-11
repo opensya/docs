@@ -7,7 +7,7 @@ useSeoMeta({
   twitterCard: "summary",
 });
 
-definePageMeta({ colorMode: "light" });
+// definePageMeta({ colorMode: "dark" });
 
 const localePath = useLocalePath();
 
@@ -22,12 +22,22 @@ const projects = [
     url: "https://github.com/opensya/unvite",
     target: "_blank",
   },
+  {
+    key: "authen",
+    url: localePath({ name: "authen" }),
+    target: "_self",
+  },
 ] as const;
 
 const tools = [
   {
     key: "runable",
     url: "https://runablejs.com",
+  },
+
+  {
+    key: "oruntime",
+    url: "https://oruntime.opensya.com",
   },
 
   // {
@@ -83,20 +93,32 @@ const currentItem = ref(2);
         class="absolute inset-0 bg-linear-to-b from-transparent lg:from-default via-transparent to-default"
       ></div> -->
 
-      <div
+      <!-- <div
         class="absolute inset-0 bg-linear-to-br from-default to-accented"
-      ></div>
+      ></div> -->
 
-      <div
+      <!-- <div
         class="absolute inset-0 bg-linear-to-tr from-cyan-400 via-primary to-violet-500"
       ></div>
 
-      <AppPulse class="w-full h-full absolute inset-0" />
+      <div
+        class="absolute inset-0 bg-linear-to-tr from-violet-300 via-primary-100 to-primary-200"
+      ></div> -->
+
+      <div
+        class="absolute inset-0 bg-linear-to-br from-bg to-neutral-300 dark:to-neutral-800"
+      ></div>
+
+      <!-- <AppPulse class="w-full h-full absolute inset-0" />
+
+      <div
+        class="absolute inset-0 bg-linear-to-b from-bg lg:from-bg via-transparent to-bg"
+      ></div> -->
 
       <div
         class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
       >
-        <UContainer class="relative mb-auto dark text-white -rotate-4">
+        <UContainer class="relative mb-auto -rotate-4 flex flex-col gap-5">
           <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
         </h1> -->
@@ -105,17 +127,37 @@ const currentItem = ref(2);
             <!-- text-3xl md:text-6xl  -->
             {{ $t("home.hero.title") }}
           </h1>
-          <p class="max-w-150 mt-5 text- lg:ml-auto lg:text-right">
+
+          <div class="max-lg:order-3">
+            <UButton
+              :to="$localePath({ name: 'projects' })"
+              rel="noopener noreferrer"
+              variant="solid"
+              color="primary"
+              size="3xl"
+              class="font-normal group rounded-4xl"
+            >
+              <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+              {{ $t("home.hero.primaryAction") }}
+
+              <UIcon
+                name="i-lucide-arrow-right"
+                class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+              />
+            </UButton>
+          </div>
+
+          <p class="max-w-150 text- lg:ml-auto lg:text-right">
             {{ $t("home.hero.description") }}
           </p>
         </UContainer>
 
-        <section class="mt-10 relative z-51 dark mb-16 bg-">
+        <section class="mt-10 relative z-51 mb-16 bg-">
           <div
-            class="bg-primary h-200 inset-0 -rotate-3 absolute w-[300%] top-0 left-1/2 -translate-x-1/2"
+            class="bg-default h-200 inset-0 -rotate-3 absolute w-[300%] top-0 left-1/2 -translate-x-1/2"
           ></div>
 
-          <div class="bg-primary -rotate-3 relative py-5">
+          <div class="bg-default -rotate-3 relative py-5">
             <UContainer class="relative">
               <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
@@ -123,20 +165,22 @@ const currentItem = ref(2);
 
               <div class="flex flex-wrap gap-3">
                 <UButton
-                  :to="$localePath({ name: 'projects' })"
+                  href="https://github.com/orgs/opensya"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  variant="solid"
+                  variant="soft"
                   color="neutral"
                   size="3xl"
                   class="font-normal group rounded-4xl"
+                  icon="i-simple-icons-github"
                 >
-                  <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
-                  {{ $t("home.hero.primaryAction") }}
+                  Github
+                  <!-- {{ $t("home.hero.primaryAction") }}
 
                   <UIcon
                     name="i-lucide-arrow-right"
                     class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-                  />
+                  /> -->
                 </UButton>
 
                 <UButton
@@ -218,7 +262,7 @@ const currentItem = ref(2);
       id="projects"
       data-slot="projects"
       aria-labelledby="projects-title"
-      class="bg-primary lg:pt-24 dark text-default relative mb-30"
+      class="bg-bg lg:pt-24 relative mb-30"
     >
       <svg
         aria-hidden="true"
@@ -230,13 +274,13 @@ const currentItem = ref(2);
         viewBox="0 0 1441 97"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <path d="M0 97V50.5L1441 0V97H0Z" class="fill-primary"></path>
+        <path d="M0 97V50.5L1441 0V97H0Z" class="fill-bg"></path>
       </svg>
 
       <UContainer class="relative z-51">
         <header
           data-slot="header"
-          class="mb-8 max-w-3xl space-y-4 sm:mb-12 text-center mx-auto"
+          class="mb-8 max-w-3xl space-y-4 sm:mb-12 text-right ml-auto flex flex-col items-end"
         >
           <h2 id="projects-title" class="font-notch-title text-h2 text-fg">
             {{ $t("home.projects.title") }}
@@ -251,12 +295,13 @@ const currentItem = ref(2);
           </p>
         </header>
 
-        <div data-slot="grid" class="grid gap-4 md:grid-cols-2 md:gap-4">
-          <article
+        <div data-slot="grid" class="grid gap-4 md:grid-cols-3 md:gap-4 group">
+          <AppFrame
             v-for="project in projects"
             :key="project.key"
+            tag="article"
             data-slot="project"
-            class="relative group flex h-full flex-col rounded-4xl border-primary bg-primary-600 hover:bg-primary-700 shadow-xs"
+            class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/15 shadow-xs"
           >
             <NuxtLink
               :to="project.url"
@@ -266,7 +311,7 @@ const currentItem = ref(2);
             </NuxtLink>
 
             <div
-              class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-primary pointer-events-none"
+              class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-border pointer-events-none"
             >
               <h3 class="font-display text-h3 text-fg">
                 {{ $t(`home.projects.items.${project.key}.name`) }}
@@ -281,7 +326,7 @@ const currentItem = ref(2);
               </p>
             </div>
 
-            <div class="px-6 sm:px-8 py-4 mt-auto pointer-events-none">
+            <!-- <div class="px-6 sm:px-8 py-4 mt-auto pointer-events-none">
               <NuxtLink
                 :to="project.url"
                 :target="project.target"
@@ -291,7 +336,7 @@ const currentItem = ref(2);
                   {{ $t(`home.projects.items.${project.key}.action`) }}
                 </span>
               </NuxtLink>
-            </div>
+            </div> -->
 
             <UIcon
               :name="
@@ -299,12 +344,12 @@ const currentItem = ref(2);
                   ? 'i-lucide-arrow-up-right'
                   : 'i-lucide-arrow-right'
               "
-              class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+              class="absolute top-5 right-5 size-4 transition-transform group-hover:text-primary group-hover:translate-x-0.5 motion-reduce:transform-none"
             />
-          </article>
+          </AppFrame>
         </div>
 
-        <div class="mt-auto pt-18 px-5 flex flex-wrap justify-end gap-3">
+        <div class="mt-auto pt-18 px-5 flex flex-wrap justify-center gap-3">
           <UButton
             :to="$localePath({ name: 'projects' })"
             rel="noopener noreferrer"
@@ -325,11 +370,11 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <section class="durability relative">
+    <section class="durability relative mb-30">
       <!-- <div class="back"></div> -->
       <!-- <div class="fond"></div> -->
 
-      <AppPulseLogo class="w-full h-full absolute inset-0" />
+      <AppPulse class="w-full h-full absolute inset-0" />
 
       <div
         class="absolute inset-0 bg-linear-to-b from-default via-transparent to-default"
@@ -388,7 +433,7 @@ const currentItem = ref(2);
           class="absolute inset-0 bg-default/10 lg:hiddend backdrop-blur-2xl"
         /> -->
 
-        <UContainer class="relative">
+        <UContainer class="relative rotate-3">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div>
               <h1
@@ -407,9 +452,9 @@ const currentItem = ref(2);
               <div>
                 <UButton
                   :to="$localePath({ name: 'manifesto' })"
-                  color="neutral"
-                  class="py-3 px-4 group"
-                  size="xl"
+                  color="primary"
+                  class="group rounded-4xl"
+                  size="2xl"
                 >
                   {{ $t("home.durability.action") }}
 
@@ -430,9 +475,9 @@ const currentItem = ref(2);
       id="architecture"
       data-slot="architecture"
       aria-labelledby="architecture-title"
-      class="mt-24 py-24 sm:py-40 relative bg-accented"
+      class="mt-24 py-24 sm:py-40 relative bg- hidden"
     >
-      <svg
+      <!-- <svg
         aria-hidden="true"
         class="pointer-events-none absolute inset-x-0 top-0 -translate-y-full h-auto w-full"
         fill="none"
@@ -443,7 +488,7 @@ const currentItem = ref(2);
         xmlns="http://www.w3.org/2000/svg"
       >
         <path d="M0 97V50.5L1441 0V97H0Z" class="fill-default"></path>
-      </svg>
+      </svg> -->
 
       <UContainer>
         <div class="space-y-4">
@@ -468,7 +513,7 @@ const currentItem = ref(2);
             <div
               v-for="index in 4"
               :key="index"
-              class="p-8 bg-muted rounded-2xl"
+              class="p-8 bg-accented rounded-2xl"
             >
               <h3>
                 {{ $t(`home.architecture.examples.${index - 1}.title`) }}
@@ -628,11 +673,11 @@ const currentItem = ref(2);
           </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-8">
-          <article
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-8">
+          <AppFrame
             v-for="{ key, label, url } in toolItems"
             :key="key"
-            class="relative group p-5 md:p-8 border border-border rounded-lg bg-accented"
+            class="relative group rounded-xl p-5 md:p-8 hover:bg-accented/15"
           >
             <UIcon
               name="i-lucide-arrow-up-right"
@@ -685,7 +730,7 @@ const currentItem = ref(2);
               {{ $t(`home.developerTools.items.${key}.description`) }}
             </p> -->
 
-              <div class="mt-auto">
+              <!-- <div class="mt-auto">
                 <a
                   :href="url"
                   class="arrow-link mt-5 pointer-events-auto"
@@ -694,19 +739,19 @@ const currentItem = ref(2);
                 >
                   {{ $t(`home.developerTools.items.${key}.action`) }}
                 </a>
-              </div>
+              </div> -->
             </div>
-          </article>
+          </AppFrame>
         </div>
 
-        <div class="mt-auto pt-8 flex flex-wrap gap-3">
+        <div class="mt-auto pt-8 flex flex-wrap justify-end gap-3">
           <UButton
             :to="$localePath({ name: 'projects', hash: '#developer-tools' })"
             rel="noopener noreferrer"
             variant="solid"
             color="neutral"
             size="2xl"
-            class="font-normal group"
+            class="font-normal group rounded-4xl"
           >
             <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
             {{ $t("home.developerTools.primaryAction") }}
@@ -729,7 +774,7 @@ const currentItem = ref(2);
     </div> -->
 
     <!-- Notre approche -->
-    <section class="pt-24 sm:pt-32">
+    <section class="pt-24 sm:pt-32 hidden">
       <UContainer>
         <div class="max-w-2xl">
           <p class="section-eyebrow">{{ $t("home.approach.eyebrow") }}</p>

@@ -70,7 +70,7 @@ const tools = computed(() => {
     ></div>
 
     <div
-      class="absolute inset-0 bg-linear-to-tr from-ink-50 via-ink-100 to-ink-200"
+      class="absolute inset-0 bg-linear-to-tr from-violet-300 via-primary-100 to-primary-200"
     ></div>
 
     <!-- <AppPulse class="w-full h-full absolute inset-0" /> -->
@@ -178,12 +178,13 @@ const tools = computed(() => {
         </p>
       </header>
 
-      <div data-slot="grid" class="grid gap-4 md:grid-cols-2 md:gap-4">
-        <article
+      <div data-slot="grid" class="grid gap-4 md:grid-cols-3 md:gap-4 group">
+        <AppFrame
           v-for="project in projects"
           :key="project.key"
+          tag="article"
           data-slot="project"
-          class="relative group flex h-full flex-col rounded-4xl border-primary bg-accented hover:bg-ink-200 shadow-xs"
+          class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/15 shadow-xs"
         >
           <NuxtLink
             :to="project.url"
@@ -193,7 +194,7 @@ const tools = computed(() => {
           </NuxtLink>
 
           <div
-            class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- b pointer-events-none"
+            class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-border pointer-events-none"
           >
             <h3 class="font-display text-h3 text-fg">
               {{ $t(`home.projects.items.${project.key}.name`) }}
@@ -208,17 +209,17 @@ const tools = computed(() => {
             </p>
           </div>
 
-          <div class="px-6 sm:px-8 py-4 mt-auto pointer-events-none">
-            <NuxtLink
-              :to="project.url"
-              :target="project.target"
-              class="arrow-link pointer-events-auto"
-            >
-              <span class="truncate text-wrap">
-                {{ $t(`home.projects.items.${project.key}.action`) }}
-              </span>
-            </NuxtLink>
-          </div>
+          <!-- <div class="px-6 sm:px-8 py-4 mt-auto pointer-events-none">
+              <NuxtLink
+                :to="project.url"
+                :target="project.target"
+                class="arrow-link pointer-events-auto text-white"
+              >
+                <span class="truncate text-wrap">
+                  {{ $t(`home.projects.items.${project.key}.action`) }}
+                </span>
+              </NuxtLink>
+            </div> -->
 
           <UIcon
             :name="
@@ -226,9 +227,9 @@ const tools = computed(() => {
                 ? 'i-lucide-arrow-up-right'
                 : 'i-lucide-arrow-right'
             "
-            class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+            class="absolute top-5 right-5 size-4 transition-transform group-hover:text-primary group-hover:translate-x-0.5 motion-reduce:transform-none"
           />
-        </article>
+        </AppFrame>
       </div>
     </UContainer>
   </section>

@@ -9,7 +9,7 @@ export default defineAppConfig({
     },
 
     colors: {
-      primary: "blue",
+      primary: "red",
       secondary: "purple",
       neutral: "neutral",
     },

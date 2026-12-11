@@ -99,7 +99,7 @@
         "oruntime": {
           "name": "ORuntime",
           "category": "Compatibilidade entre runtimes JavaScript",
-          "description": "Ajuda a compartilhar código entre Node.js, Bun, Deno, Cloudflare Workers e o navegador. A biblioteca detecta as APIs disponíveis e fornece uma interface comum para requisições Fetch, tempos limite e, conforme o ambiente, leitura de variáveis de ambiente.",
+          "description": "Ajuda a compartilhar código entre Node.js, Bun, Deno, Cloudflare Workers e o navegador.",
           "action": "Conhecer o ORuntime"
         }
       },
