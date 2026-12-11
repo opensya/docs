@@ -60,7 +60,7 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    defaultLocale: "fr",
+    defaultLocale: "en",
     strategy: "prefix_and_default",
     customRoutes: "meta",
     locales: [

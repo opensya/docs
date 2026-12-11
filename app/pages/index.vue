@@ -181,7 +181,7 @@ const currentItem = ref(2);
                   href="https://github.com/orgs/opensya"
                   target="_blank"
                   rel="noopener noreferrer"
-                  variant="ghost"
+                  variant="soft"
                   color="neutral"
                   size="3xl"
                   class="font-normal group rounded-4xl"
@@ -732,7 +732,7 @@ const currentItem = ref(2);
         class="mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('home.contribute.highlight')"
         :ui="{
-          text: 'mx-auto text-hero font-bold font-notch max-w-400 text-center relative z-15',
+          text: 'mx-auto text-hero font-bold font-notch max-w-350 text-center relative z-15',
         }"
       >
         <template #after="{ isFullyRevealed }">
