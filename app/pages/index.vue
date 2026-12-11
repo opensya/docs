@@ -118,7 +118,7 @@ const currentItem = ref(2);
       <div
         class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
       >
-        <UContainer class="relative mb-auto -rotate-4 flex flex-col gap-5">
+        <UContainer class="relative mb-auto sm:-rotate-4 flex flex-col gap-5">
           <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
         </h1> -->
@@ -295,7 +295,10 @@ const currentItem = ref(2);
           </p>
         </header>
 
-        <div data-slot="grid" class="grid gap-4 md:grid-cols-3 md:gap-4 group">
+        <div
+          data-slot="grid"
+          class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-4 group"
+        >
           <AppFrame
             v-for="project in projects"
             :key="project.key"
@@ -370,7 +373,7 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <section class="durability relative mb-30">
+    <section class="durability relative md:mb-30">
       <!-- <div class="back"></div> -->
       <!-- <div class="fond"></div> -->
 
@@ -433,7 +436,7 @@ const currentItem = ref(2);
           class="absolute inset-0 bg-default/10 lg:hiddend backdrop-blur-2xl"
         /> -->
 
-        <UContainer class="relative rotate-3">
+        <UContainer class="relative sm:rotate-3">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div>
               <h1
