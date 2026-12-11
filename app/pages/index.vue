@@ -7,7 +7,7 @@ useSeoMeta({
   twitterCard: "summary",
 });
 
-// definePageMeta({ colorMode: "dark" });
+definePageMeta({ colorMode: "dark" });
 
 const localePath = useLocalePath();
 
