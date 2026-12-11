@@ -1,28 +1,30 @@
 <script lang="ts" setup>
+const props = defineProps<{ showContacts?: boolean }>();
+
 const contacts = [
   {
     key: "linkedin",
     label: "LinkedIn",
-    icon: "i-logos-linkedin-icon",
+    icon: "i-simple-icons-linkedin",
     url: "https://www.linkedin.com/in/domutala",
   },
   {
     key: "whatsapp",
     label: "WhatsApp",
-    icon: "i-logos-whatsapp-icon",
+    icon: "i-simple-icons-whatsapp",
     url: "https://wa.me/+212602715352",
   },
   {
     key: "x",
     label: "X",
-    icon: "i-logos-x",
+    icon: "i-simple-icons-x",
     url: "https://x.com/domutala",
   },
 
   {
     key: "mail",
     label: "E-mail",
-    icon: "i-logos-google-gmail",
+    icon: "i-simple-icons-gmail",
     url: "mailto:ibntalla@gmail.com",
   },
 ];
@@ -30,6 +32,10 @@ const contacts = [
 const root = ref<HTMLElement | null>(null);
 const open = ref(false);
 let lastPointer = "mouse";
+
+const show = computed(() => {
+  return open.value || props.showContacts;
+});
 
 // Souris : ouverture au survol. Tactile : ouverture au toucher.
 const onPointerEnter = (e: PointerEvent) => {
@@ -73,15 +79,15 @@ onUnmounted(() =>
   >
     <div
       class="flex items-center rounded-full bg-default ring ring-border shadow-2xl transition-shadow duration-300 h-full"
-      :class="{ 'shadow-[0_20px_50px_-12px_rgb(0_0_0/0.35)]': open }"
+      :class="{ 'shadow-[0_20px_50px_-12px_rgb(0_0_0/0.35)]': show }"
     >
       <!-- Contacts : le panneau se déplie vers la gauche -->
       <div
         class="grid transition-[grid-template-columns] duration-500 ease-out motion-reduce:transition-none"
-        :class="open ? 'grid-cols-[1fr]' : 'grid-cols-[0fr]'"
+        :class="show ? 'grid-cols-[1fr]' : 'grid-cols-[0fr]'"
       >
         <div class="min-w-0 overflow-hidden">
-          <ul class="flex items-center gap-1 pr-3 pl-5" :inert="!open">
+          <ul class="flex items-center gap-1 pr-3 pl-5" :inert="!show">
             <li v-for="(contact, i) in contacts" :key="contact.key">
               <a
                 :href="contact.url"
@@ -90,12 +96,12 @@ onUnmounted(() =>
                 :aria-label="`${contact.label} (${$t('project.newTab')})`"
                 class="flex size-11 items-center justify-center rounded-full ring-border transition duration-300 ease-out hover:bg-accented/40 hover:text-primary hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-primary motion-reduce:transition-none"
                 :class="
-                  open
+                  show
                     ? 'opacity-100 translate-x-0 scale-100'
                     : 'opacity-0 translate-x-6 scale-75'
                 "
                 :style="{
-                  transitionDelay: open ? `${150 + i * 80}ms` : '0ms',
+                  transitionDelay: show ? `${150 + i * 80}ms` : '0ms',
                 }"
               >
                 <UIcon :name="contact.icon" class="size-6" aria-hidden="true" />
@@ -126,9 +132,9 @@ onUnmounted(() =>
           :class="{ 'ml-7': !open }"
         >
           <span class="block">{{ $t("contactBubble.line1") }}</span>
-          <span class="block font-bold font-notch">{{
-            $t("contactBubble.line2")
-          }}</span>
+          <span class="block font-bold font-notch">
+            {{ $t("contactBubble.line2") }}
+          </span>
         </span>
 
         <div class="relative m-1">
@@ -138,7 +144,7 @@ onUnmounted(() =>
             width="64"
             height="64"
             class="w-14 sm:w-16 rounded-full transition-transform duration-500 motion-reduce:transition-none"
-            :class="{ 'scale-105': open }"
+            :class="{ 'scale-105': show }"
           />
 
           <div
@@ -147,7 +153,7 @@ onUnmounted(() =>
             <UIcon
               name="i-lucide-message-circle-check"
               class="size-4 text-white"
-              :class="{ 'scale-110 -rotate-6': open }"
+              :class="{ 'scale-110 -rotate-6': show }"
               aria-hidden="true"
             />
           </div>

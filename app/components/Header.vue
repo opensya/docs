@@ -158,6 +158,12 @@ const isHome = computed(() => {
 function scrollToTop() {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
+
+const showBubleContacts = computed(() => {
+  if (scrollY.value > 0) return false;
+
+  return route.path === localePath({ name: "index" });
+});
 </script>
 
 <template>
@@ -385,6 +391,8 @@ function scrollToTop() {
   >
     <UButton icon="i-lucide-arrow-up" variant="ghost" color="neutral" />
   </div>
+
+  <ContactBubble />
 </template>
 
 <style scoped lang="scss">

@@ -366,7 +366,8 @@
 
     "hero": {
       "title": "Encontre o bloco certo para o seu projeto",
-      "description": "Seus clientes precisam acessar várias aplicações com a mesma conta? Seus dados precisam seguir as mesmas regras, qualquer que seja a forma como são modificados? Cada projeto abaixo atende a uma necessidade específica. Comece por aquele que você quer resolver."
+      "description": "Seus clientes precisam acessar várias aplicações com a mesma conta? Seus dados precisam seguir as mesmas regras, qualquer que seja a forma como são modificados? Cada projeto abaixo atende a uma necessidade específica. Comece por aquele que você quer resolver.",
+      "primaryAction": "Open source"
     }
   },
 

@@ -170,7 +170,7 @@ const currentItem = ref(2);
             class="bg-default h-200 inset-0 -rotate-3 absolute w-[300%] top-0 left-1/2 -translate-x-1/2"
           ></div>
 
-          <div class="bg-default -rotate-3 relative py-5">
+          <div class="-rotate-3 relative py-5">
             <UContainer class="relative">
               <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
@@ -391,60 +391,8 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <section class="durability relative md:mb-30">
-      <!-- <div class="back"></div> -->
-      <!-- <div class="fond"></div> -->
-
-      <!-- <AppPulse class="w-full h-full absolute inset-0" /> -->
-
-      <div
-        class="absolute inset-0 bg-linear-to-b from-default via-transparent to-default"
-      ></div>
-
-      <!-- <svg
-        data-v-9e6b499c=""
-        viewBox="0 0 1280 384"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        style="
-          position: absolute;
-          bottom: 0px;
-          width: 100lvw;
-          left: 50%;
-          transform: translateX(-50%);
-          z-index: 0;
-          pointer-events: none;
-        "
-      >
-        <rect
-          data-v-9e6b499c=""
-          width="1280"
-          height="384"
-          fill="url(#paint0_radial_4211_5930)"
-        ></rect>
-        <defs data-v-9e6b499c="">
-          <radialGradient
-            data-v-9e6b499c=""
-            id="paint0_radial_4211_5930"
-            cx="0"
-            cy="0"
-            r="1"
-            gradientUnits="userSpaceOnUse"
-            gradientTransform="translate(640 384) rotate(-90) scale(275.5 918.333)"
-          >
-            <stop
-              data-v-9e6b499c=""
-              stop-color="rgba(var(--v-theme-on-background))"
-              stop-opacity=".07"
-            ></stop>
-            <stop data-v-9e6b499c="" offset="1" stop-opacity="0"></stop>
-          </radialGradient>
-        </defs>
-      </svg> -->
-
-      <div
-        class="py-16 sm:py-24 lg:py-36 relative overflow-hidden border-default"
-      >
+    <section class="durability relative">
+      <div class="py-16 relative overflow-hidden border-default">
         <!-- <div class="absolute inset-0">
           <UContainer
             class="relative h-full bg-[url('https://stackoverflow.co/img/product/data-licensing/data-licensing-hero.svg')] bg-no-repeat bg-size-[auto_100%]"
@@ -632,55 +580,7 @@ const currentItem = ref(2);
     </section>
 
     <!-- Outils développeurs -->
-    <section class="py-24 relative bg-surface">
-      <svg
-        aria-hidden="true"
-        class="absolute inset-x-0 top-0 -translate-y-full h-auto w-full text-surface"
-        fill="none"
-        focusable="false"
-        preserveAspectRatio="none"
-        role="presentation"
-        viewBox="0 0 1440 83"
-      >
-        <g clip-path="url(#a)">
-          <rect
-            fill="currentColor"
-            height="605.505"
-            transform="translate(-49.1484) rotate(2)"
-            width="1563.57"
-          ></rect>
-        </g>
-        <defs>
-          <clipPath id="a">
-            <rect fill="white" height="83" width="1440"></rect>
-          </clipPath>
-        </defs>
-      </svg>
-
-      <svg
-        aria-hidden="true"
-        class="absolute inset-x-0 bottom-0 translate-y-full rotate-180 h-auto w-full text-surface"
-        fill="none"
-        focusable="false"
-        preserveAspectRatio="none"
-        role="presentation"
-        viewBox="0 0 1440 83"
-      >
-        <g clip-path="url(#a)">
-          <rect
-            fill="currentColor"
-            height="605.505"
-            transform="translate(-49.1484) rotate(2)"
-            width="1563.57"
-          ></rect>
-        </g>
-        <defs>
-          <clipPath id="a">
-            <rect fill="white" height="83" width="1440"></rect>
-          </clipPath>
-        </defs>
-      </svg>
-
+    <AppOblicContainer class="py-16 lg:py-30 bg-surface" :rotate="-3">
       <UContainer>
         <div class="max-w-2xl">
           <!-- <p class="section-eyebrow">{{ $t("home.tools.eyebrow") }}</p> -->
@@ -784,7 +684,7 @@ const currentItem = ref(2);
           </UButton>
         </div>
       </UContainer>
-    </section>
+    </AppOblicContainer>
 
     <!-- <div class="relative h-70">
       <AppPulse class="w-full h-full absolute inset-0" />

@@ -366,7 +366,8 @@
 
     "hero": {
       "title": "Find the building block that fits your project",
-      "description": "Do your customers need to access several applications with the same account? Does your data need to follow the same rules, however it is modified? Each project below addresses a specific need. Start with the one you are trying to solve."
+      "description": "Do your customers need to access several applications with the same account? Does your data need to follow the same rules, however it is modified? Each project below addresses a specific need. Start with the one you are trying to solve.",
+      "primaryAction": "Open source"
     }
   },
 

@@ -62,6 +62,5 @@ const { data: post } = await useAsyncData(
       <NuxtPage />
     </NuxtLayout>
     <AppFooter />
-    <ContactBubble />
   </UApp>
 </template>

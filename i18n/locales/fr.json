@@ -366,7 +366,8 @@
 
     "hero": {
       "title": "Trouvez la brique adaptée à votre projet",
-      "description": "Vos clients doivent accéder à plusieurs applications avec le même compte ? Vos données doivent suivre les mêmes règles, quelle que soit la façon dont elles sont modifiées ? Chaque projet ci-dessous répond à un besoin précis. Commencez par celui que vous cherchez à résoudre."
+      "description": "Vos clients doivent accéder à plusieurs applications avec le même compte ? Vos données doivent suivre les mêmes règles, quelle que soit la façon dont elles sont modifiées ? Chaque projet ci-dessous répond à un besoin précis. Commencez par celui que vous cherchez à résoudre.",
+      "primaryAction": "Open source"
     }
   },
 

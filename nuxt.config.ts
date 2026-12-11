@@ -24,8 +24,8 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: "fr" },
-      title: "Opensya — Des briques logicielles ouvertes.",
+      htmlAttrs: { lang: "en" },
+      title: "Opensya — Open software building blocks.",
       script: [
         {
           src: "https://analytics.runablejs.com/script.js",
