@@ -71,110 +71,63 @@ const tools = computed(() => {
 </style>
 
 <template>
-  <section class="relative lg:h-screen flex flex-col overflow-hidden">
-    <div
-      class="absolute inset-0 bg-linear-to-br from-default to-accented"
-    ></div>
-
-    <div
-      class="absolute inset-0 bg-linear-to-tr from-default via-primary-100 to-primary-200"
-    >
+  <AppOblicContainer
+    class="py-16 lg:py-30 bg-linear-to-tr from-default via-primary-100 to-primary-200"
+    :rotate="5"
+    side="bottom"
+  >
+    <template #back>
       <div
-        aria-hidden="true"
-        class="grain pointer-events-none absolute inset-0 opacity- mix-blend-soft-light"
-      ></div>
-    </div>
-
-    <!-- <AppPulse class="w-full h-full absolute inset-0" /> -->
-
-    <div
-      class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
-    >
-      <UContainer class="relative mb-auto md:-rotate-4">
-        <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
-          {{ $t("home.hero.title") }}
-        </h1> -->
-
-        <div class="flex flex-col lg:items-center">
-          <h1 class="max-w-4xl font-notch lg:mt-24 lg:text-right">
-            <!-- text-3xl md:text-6xl  -->
-            {{ $t("projects.hero.title") }}
-          </h1>
-          <p class="max-w-150 mt-5 lg:text-right">
-            {{ $t("projects.hero.description") }}
-          </p>
-
-          <div>
-            <UButton
-              href="https://github.com/orgs/opensya/repositories"
-              target="_blank"
-              rel="noopener noreferrer"
-              variant="solid"
-              color="neutral"
-              size="3xl"
-              class="font-normal group rounded-4xl mt-5"
-              icon="i-simple-icons-github"
-            >
-              <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
-              {{ $t("projects.hero.primaryAction") }}
-
-              <UIcon
-                name="i-lucide-arrow-up-right"
-                class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-              />
-            </UButton>
-          </div>
-        </div>
-      </UContainer>
-
-      <section class="mt-10 relative z-51 mb-16 bg-">
+        class="absolute inset-0 bg-linear-to-tl from-default via-primary-100 to-primary-200"
+      >
         <div
-          class="bg-surface h-200 inset-0 -rotate-3 absolute w-[300%] top-0 left-1/2 -translate-x-1/2"
+          aria-hidden="true"
+          class="grain pointer-events-none absolute inset-0 opacity- mix-blend-soft-light"
         ></div>
+      </div>
+    </template>
 
-        <div class="bg-surface -rotate-3 relative py-5">
-          <UContainer class="relative">
-            <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
-          {{ $t("home.hero.title") }}
-        </h1> -->
+    <UContainer class="sm:-rotate-4">
+      <div class="flex flex-col">
+        <h1 class="max-w-4xl font-notch lg:mt-24 lg:text-right">
+          <!-- text-3xl md:text-6xl  -->
+          {{ $t("projects.hero.title") }}
+        </h1>
+        <p class="max-w-150 mt-5 lg:text-right">
+          {{ $t("projects.hero.description") }}
+        </p>
+      </div>
 
-            <div class="flex flex-wrap gap-3">
-              <UButton
-                :to="$localePath({ name: 'inside-opensya' })"
-                variant="soft"
-                color="neutral"
-                size="3xl"
-                class="font-normal rounded-4xl"
-              >
-                {{ $t("home.hero.secondaryAction") }}
-              </UButton>
-            </div>
-          </UContainer>
-        </div>
-      </section>
-    </div>
-  </section>
+      <div class="mt-auto pt-8 flex flex-wrap justify-end gap-3">
+        <UButton
+          href="https://github.com/orgs/opensya/repositories"
+          target="_blank"
+          rel="noopener noreferrer"
+          variant="solid"
+          color="neutral"
+          size="3xl"
+          class="font-normal group rounded-4xl mt-5"
+          icon="i-simple-icons-github"
+        >
+          <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+          {{ $t("projects.hero.primaryAction") }}
+
+          <UIcon
+            name="i-lucide-arrow-up-right"
+            class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+          />
+        </UButton>
+      </div>
+    </UContainer>
+  </AppOblicContainer>
 
   <!-- Projets -->
   <section
     id="projects"
     data-slot="projects"
     aria-labelledby="projects-title"
-    class="relative py-16 sm:py-24 bg-surface mb-30"
+    class="relative py-16 sm:py-24"
   >
-    <svg
-      aria-hidden="true"
-      class="pointer-events-none absolute inset-x-0 bottom-0 translate-y-[calc(100%-5px)] rotate-180 z-50 h-auto w-full"
-      fill="none"
-      focusable="false"
-      preserveAspectRatio="none"
-      role="presentation"
-      viewBox="0 0 1441 97"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <path d="M0 97V50.5L1441 0V97H0Z" class="fill-surfbg-surface"></path>
-    </svg>
-
     <UContainer>
       <header data-slot="header" class="mb-8 max-w-3xl space-y-4 sm:mb-12">
         <h2 id="projects-title" class="font-notch-title text-h2 text-fg">
@@ -198,7 +151,7 @@ const tools = computed(() => {
           :key="project.key"
           tag="article"
           data-slot="project"
-          class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/15 shadow-xs"
+          class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/50 shadow-xs"
         >
           <NuxtLink
             :to="project.url"

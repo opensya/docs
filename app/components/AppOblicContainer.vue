@@ -45,7 +45,9 @@ const backgroundStyle = computed(() => {
       class="absolute inset-0 bg-inherit"
       :style="backgroundStyle"
       aria-hidden="true"
-    />
+    >
+      <slot name="back" />
+    </div>
 
     <div class="relative">
       <slot />
