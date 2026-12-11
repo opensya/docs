@@ -24,8 +24,8 @@ const projects = [
   },
   {
     key: "authen",
-    url: localePath({ name: "authen" }),
-    target: "_self",
+    url: "https://github.com/opensya/authen", // localePath({ name: "authen" }),
+    target: "_blank",
   },
 ] as const;
 
@@ -129,7 +129,9 @@ const currentItem = ref(2);
       <div
         class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
       >
-        <UContainer class="relative mb-auto sm:-rotate-4 flex flex-col gap-5">
+        <UContainer
+          class="relative mb-auto sm:-rotate-4 flex flex-col gap-5 max-w-4xl"
+        >
           <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
         </h1> -->
@@ -179,7 +181,7 @@ const currentItem = ref(2);
                   href="https://github.com/orgs/opensya"
                   target="_blank"
                   rel="noopener noreferrer"
-                  variant="soft"
+                  variant="ghost"
                   color="neutral"
                   size="3xl"
                   class="font-normal group rounded-4xl"
@@ -196,12 +198,17 @@ const currentItem = ref(2);
 
                 <UButton
                   :to="$localePath({ name: 'inside-opensya' })"
-                  variant="ghost"
+                  variant="soft"
                   color="neutral"
                   size="3xl"
-                  class="font-normal rounded-4xl"
+                  class="group font-normal rounded-4xl"
                 >
                   {{ $t("home.hero.secondaryAction") }}
+
+                  <UIcon
+                    name="i-lucide-arrow-right"
+                    class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                  />
                 </UButton>
               </div>
             </UContainer>
@@ -293,7 +300,7 @@ const currentItem = ref(2);
           data-slot="header"
           class="mb-8 max-w-3xl space-y-4 sm:mb-12 text-right ml-auto flex flex-col items-end"
         >
-          <h2 id="projects-title" class="font-notch-title text-h2 text-fg">
+          <h2 id="projects-title" class="font-notch-title text-h2 text-primary">
             {{ $t("home.projects.title") }}
           </h2>
 
@@ -327,7 +334,7 @@ const currentItem = ref(2);
             <div
               class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-border pointer-events-none"
             >
-              <h3 class="font-display text-h3 text-fg">
+              <h3 class="font-display text-h3 text-primary">
                 {{ $t(`home.projects.items.${project.key}.name`) }}
               </h3>
 
@@ -388,7 +395,7 @@ const currentItem = ref(2);
       <!-- <div class="back"></div> -->
       <!-- <div class="fond"></div> -->
 
-      <AppPulse class="w-full h-full absolute inset-0" />
+      <!-- <AppPulse class="w-full h-full absolute inset-0" /> -->
 
       <div
         class="absolute inset-0 bg-linear-to-b from-default via-transparent to-default"
@@ -859,29 +866,3 @@ const currentItem = ref(2);
     </section>
   </main>
 </template>
-
-<style scoped lang="scss">
-.back {
-  background: var(--color-brand-400);
-  -webkit-mask: url(/images/grid.svg) center / cover no-repeat;
-  mask: url(/images/grid.svg) center / cover no-repeat;
-  overflow: hidden;
-  position: absolute;
-  inset: 0;
-  opacity: 0.205;
-}
-
-.durability {
-  .fond {
-    background: linear-gradient(
-      to top left,
-      rgba(255, 255, 255, 0) 0%,
-      var(--color-bg) 70%
-    );
-
-    content: "";
-    inset: 0;
-    position: absolute;
-  }
-}
-</style>
