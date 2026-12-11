@@ -96,6 +96,18 @@
   --color-brand-900: #0b2da4;
   --color-brand-950: #07185f;
 
+  --color-blue-50: #e7f3ff;
+  --color-blue-100: #d3e8ff;
+  --color-blue-200: #b0d4ff;
+  --color-blue-300: #81b8ff;
+  --color-blue-400: #4f8dff;
+  --color-blue-500: #2865ff;
+  --color-blue-600: #0437ff;
+  --color-blue-700: #002fff;
+  --color-blue-800: #002ee6;
+  --color-blue-900: #0b2da4;
+  --color-blue-950: #07185f;
+
   /* Colors — status */
   --color-success: oklch(0.65 0.17 150);
   --color-warning: oklch(0.8 0.16 85);
