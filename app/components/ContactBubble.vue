@@ -24,13 +24,22 @@ const contacts = [
   {
     key: "mail",
     label: "E-mail",
-    icon: "i-simple-icons-gmail",
-    url: "mailto:ibntalla@gmail.com",
+    icon: "i-iconoir-mail-open-solid",
+    url: "mailto:mamadou@opensya.com",
+  },
+
+  {
+    key: "mail",
+    label: "E-mail",
+    icon: "i-iconoir-calendar-plus-solid",
+    url: "https://cal.com/mamadou-dia",
   },
 ];
 
 const root = ref<HTMLElement | null>(null);
-const open = ref(false);
+// const open = ref(false);
+const { open } = useContactBubble();
+
 let lastPointer = "mouse";
 
 const show = computed(() => {
@@ -70,7 +79,7 @@ onUnmounted(() =>
 <template>
   <div
     ref="root"
-    class="fixed right-4 -rotate-3 sm:bottom-26 sm:right-10 z-200"
+    class="fixed right-4 -rotate-3 bottom-26 sm:right-10 z-200"
     @pointerenter="onPointerEnter"
     @pointerleave="onPointerLeave"
     @focusin="open = true"

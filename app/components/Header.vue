@@ -3,6 +3,7 @@ import type { NavigationMenuChildItem, NavigationMenuItem } from "@nuxt/ui";
 
 const localePath = useLocalePath();
 const route = useRoute();
+const { open: openContactBubble } = useContactBubble();
 
 const scrollY = ref(0);
 const isHidden = ref(false);
@@ -72,6 +73,11 @@ const items = computed(() => {
     {
       label: $t("insideOpensya.header.title"),
       to: localePath({ name: "inside-opensya" }),
+    },
+
+    {
+      label: $t("forCompany.header.title"),
+      to: localePath({ name: "for-company" }),
     },
 
     {
@@ -317,15 +323,15 @@ const showBubleContacts = computed(() => {
         </AppLanguage>
 
         <UButton
-          to="mailto:ibntalla@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
           color="primary"
           variant="solid"
           size="xl"
           class="rounded-4xl text-nowrap"
+          @click="openContactBubble = true"
         >
-          Contactez-nous
+          {{ $t("header.actions.contact") }}
         </UButton>
       </div>
 

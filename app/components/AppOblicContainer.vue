@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { computed } from "vue";
+import { tv } from "@nuxt/ui/utils/tv";
 
 type Side = "top" | "bottom" | "both";
 
@@ -7,12 +8,22 @@ const props = withDefaults(
   defineProps<{
     rotate?: number;
     side?: Side;
+    ui?: { back?: string };
   }>(),
   {
     rotate: 3,
     side: "both",
   },
 );
+
+const styles = tv({
+  slots: {
+    back: "",
+  },
+  variants: {},
+});
+
+const classes = computed(() => styles({}));
 
 const backgroundStyle = computed(() => {
   const angle = Math.abs(props.rotate);
@@ -42,9 +53,10 @@ const backgroundStyle = computed(() => {
 <template>
   <section class="relative bg-clip-text">
     <div
+      aria-hidden="true"
       class="absolute inset-0 bg-inherit"
       :style="backgroundStyle"
-      aria-hidden="true"
+      :class="classes.back({ class: ui?.back })"
     >
       <slot name="back" />
     </div>

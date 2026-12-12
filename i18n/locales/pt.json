@@ -420,8 +420,131 @@
     }
   },
 
+  "forCompany": {
+    "header": {
+      "title": "Para empresas"
+    },
+    "seo": {
+      "title": "Opensya para empresas — Mantenha o controlo do seu software",
+      "description": "Descubra como as tecnologias abertas da Opensya e a sua experiência em engenharia de software podem apoiar o desenvolvimento e a evolução das suas aplicações."
+    },
+    "hero": {
+      "eyebrow": "Opensya para empresas",
+      "title": "Faça evoluir o seu software ao ritmo da sua empresa.",
+      "description": "As suas necessidades mudam, as suas equipas crescem e surgem novos serviços. Construímos fundações de software abertas que permitem fazer evoluir as suas aplicações, preservando os seus investimentos tecnológicos.",
+      "primaryAction": "Vamos falar sobre o seu projeto",
+      "secondaryAction": "Descobrir as nossas tecnologias"
+    },
+    "challenges": {
+      "title": "O seu software deve evoluir com a sua atividade",
+      "description": "Uma empresa pode começar com uma única aplicação e, mais tarde, precisar de um portal de clientes, de um espaço para colaboradores ou de novos serviços. Cada evolução levanta questões de compatibilidade, manutenção e continuidade da atividade.",
+      "highlight": "As escolhas técnicas feitas hoje devem oferecer flexibilidade suficiente para responder às necessidades de amanhã.",
+      "items": {
+        "interoperability": {
+          "title": "Ligar as suas aplicações",
+          "description": "Partilhe contas de utilizadores, dados e regras de negócio entre vários serviços."
+        },
+        "reuse": {
+          "title": "Preservar o trabalho já realizado",
+          "description": "Tire partido dos componentes existentes para desenvolver novos serviços."
+        },
+        "modernization": {
+          "title": "Modernizar progressivamente",
+          "description": "Faça evoluir as diferentes partes do seu sistema ao ritmo das suas necessidades."
+        },
+        "independence": {
+          "title": "Manter o controlo do seu software",
+          "description": "Compreenda as suas dependências e preserve a capacidade de decidir como as suas aplicações evoluem."
+        }
+      }
+    },
+    "foundations": {
+      "title": "Fundações comuns a várias aplicações",
+      "description": "Várias aplicações de uma mesma empresa podem partilhar necessidades essenciais, como a identidade dos utilizadores, a validação de dados e a aplicação de regras de negócio.",
+      "lead": "Construímos tecnologias que as suas equipas podem integrar e reutilizar em diferentes projetos.",
+      "diagram": {
+        "applications": {
+          "customerPortal": "Portal de clientes",
+          "humanResources": "Aplicação de RH",
+          "internalTools": "Ferramentas internas"
+        },
+        "foundations": {
+          "title": "Fundações de software Opensya",
+          "identity": "Identidade",
+          "businessRules": "Regras de negócio",
+          "data": "Dados"
+        },
+        "infrastructure": "A sua infraestrutura técnica",
+        "caption": "Exemplo de uma arquitetura em que várias aplicações assentam em fundações comuns."
+      },
+      "action": "Descobrir os nossos projetos"
+    },
+    "durability": {
+      "title": "O valor do seu software deve perdurar para além das suas tecnologias",
+      "paragraphs": [
+        "Uma framework pode evoluir. Uma base de dados pode ser substituída. Um fornecedor pode alterar as suas condições de serviço. As regras que definem o funcionamento da sua atividade podem, contudo, permanecer relevantes durante muitos anos.",
+        "Damos especial atenção à separação entre essas regras e as tecnologias que as executam. Esta abordagem permite às suas equipas considerar evoluções técnicas, preservando parte do trabalho já realizado."
+      ]
+    },
+    "openSource": {
+      "title": "O open source ao serviço da sua independência",
+      "lead": "Quando a sua atividade depende de um software, compreender o seu funcionamento torna-se uma questão estratégica.",
+      "description": "O acesso ao código-fonte permite-lhe avaliar as ferramentas que adota, compreender as suas dependências e adaptá-las à medida que as suas necessidades evoluem.",
+      "items": {
+        "evaluate": {
+          "title": "Avaliar antes de adotar",
+          "description": "Analise o código, a documentação e os requisitos de integração de uma tecnologia."
+        },
+        "adapt": {
+          "title": "Adaptar à sua organização",
+          "description": "Faça evoluir as ferramentas de acordo com os seus processos internos e as suas restrições técnicas."
+        },
+        "transfer": {
+          "title": "Facilitar a transferência de conhecimento",
+          "description": "Dê às equipas que assumirão a responsabilidade pelas suas aplicações os meios para compreender e manter as suas fundações."
+        },
+        "infrastructure": {
+          "title": "Manter o controlo da sua infraestrutura",
+          "description": "Preserve a liberdade de escolher os seus ambientes de execução, soluções de armazenamento e prestadores de serviços, de acordo com as possibilidades oferecidas por cada projeto."
+        }
+      }
+    },
+    "sprint": {
+      "eyebrow": "Opensya Sprint",
+      "title": "Da conceção à integração",
+      "description": "Algumas decisões técnicas exigem tempo, experiência e competências específicas. Com a Opensya Sprint, queremos colocar a nossa experiência em engenharia de software ao serviço das empresas que desenvolvem ou fazem evoluir os seus sistemas digitais.",
+      "items": {
+        "architecture": {
+          "title": "Arquitetura de software",
+          "description": "Conceber as fundações técnicas das suas aplicações."
+        },
+        "development": {
+          "title": "Desenvolvimento à medida",
+          "description": "Construir aplicações adaptadas aos seus processos e utilizadores."
+        },
+        "integration": {
+          "title": "Integração técnica",
+          "description": "Ligar as suas aplicações e integrar novas tecnologias."
+        },
+        "modernization": {
+          "title": "Modernização de software",
+          "description": "Acompanhar a evolução das suas aplicações e da infraestrutura existente."
+        }
+      },
+      "action": "Agendar uma reunião"
+    },
+    "contact": {
+      "eyebrow": "Vamos falar sobre o seu projeto",
+      "title": "Quais são os próximos desafios técnicos da sua empresa?",
+      "description": "Está a preparar uma nova aplicação, pretende modernizar um sistema existente ou procura melhorar a comunicação entre as suas aplicações?",
+      "lead": "Vamos falar sobre as suas necessidades, as suas restrições e as possibilidades ao seu alcance.",
+      "primaryAction": "Contacte-nos"
+    }
+  },
+
   "header": {
-    "menu": "Menu"
+    "menu": "Menu",
+    "actions": { "contact": "Entre em contato conosco" }
   },
   "carousel": {
     "previous": "Anterior",

@@ -421,8 +421,131 @@
     }
   },
 
+  "forCompany": {
+    "header": {
+      "title": "For businesses"
+    },
+    "seo": {
+      "title": "Opensya for businesses — Stay in control of your software",
+      "description": "Discover how Opensya's open technologies and software engineering expertise can support the development and evolution of your applications."
+    },
+    "hero": {
+      "eyebrow": "Opensya for businesses",
+      "title": "Make your software evolve with your business.",
+      "description": "Your needs change, your teams grow, and new services emerge. We build open software foundations that allow you to evolve your applications while protecting your technology investments.",
+      "primaryAction": "Let's discuss your project",
+      "secondaryAction": "Explore our technologies"
+    },
+    "challenges": {
+      "title": "Your software should evolve with your business",
+      "description": "A business may start with a single application and later need a customer portal, an employee workspace, or new services. Each change raises questions about compatibility, maintenance, and business continuity.",
+      "highlight": "The technical choices you make today should give you enough flexibility to meet tomorrow's needs.",
+      "items": {
+        "interoperability": {
+          "title": "Connect your applications",
+          "description": "Share user accounts, data, and business rules across multiple services."
+        },
+        "reuse": {
+          "title": "Preserve the work already done",
+          "description": "Build on existing components to develop new services."
+        },
+        "modernization": {
+          "title": "Modernize progressively",
+          "description": "Evolve different parts of your system at a pace that suits your needs."
+        },
+        "independence": {
+          "title": "Stay in control of your software",
+          "description": "Understand your dependencies and retain the ability to decide how your applications evolve."
+        }
+      }
+    },
+    "foundations": {
+      "title": "Shared foundations for multiple applications",
+      "description": "Several applications within the same business can share essential requirements, including user identity, data validation, and the execution of business rules.",
+      "lead": "We build technologies that your teams can integrate and reuse across different projects.",
+      "diagram": {
+        "applications": {
+          "customerPortal": "Customer portal",
+          "humanResources": "HR application",
+          "internalTools": "Internal tools"
+        },
+        "foundations": {
+          "title": "Opensya software foundations",
+          "identity": "Identity",
+          "businessRules": "Business rules",
+          "data": "Data"
+        },
+        "infrastructure": "Your technical infrastructure",
+        "caption": "An example of an architecture where multiple applications rely on shared foundations."
+      },
+      "action": "Explore our projects"
+    },
+    "durability": {
+      "title": "The value of your software should outlast its technologies",
+      "paragraphs": [
+        "A framework may evolve. A database may be replaced. A provider may change its terms of service. The rules that define how your business operates, however, can remain relevant for many years.",
+        "We pay particular attention to separating these rules from the technologies that execute them. This approach allows your teams to consider technical changes while preserving part of the work already done."
+      ]
+    },
+    "openSource": {
+      "title": "Open source for greater independence",
+      "lead": "When your business relies on software, understanding how it works becomes a strategic concern.",
+      "description": "Open source code gives you the ability to evaluate the tools you adopt, understand their dependencies, and adapt them as your needs evolve.",
+      "items": {
+        "evaluate": {
+          "title": "Evaluate before adopting",
+          "description": "Review the code, documentation, and integration requirements of a technology."
+        },
+        "adapt": {
+          "title": "Adapt to your organization",
+          "description": "Evolve your tools according to your internal processes and technical constraints."
+        },
+        "transfer": {
+          "title": "Make software handovers easier",
+          "description": "Give the teams taking over your applications the means to understand and maintain their foundations."
+        },
+        "infrastructure": {
+          "title": "Stay in control of your infrastructure",
+          "description": "Retain the freedom to choose your runtime environments, storage solutions, and service providers, according to the capabilities of each project."
+        }
+      }
+    },
+    "sprint": {
+      "eyebrow": "Opensya Sprint",
+      "title": "From design to integration",
+      "description": "Some technical decisions require time, experience, and specialized skills. With Opensya Sprint, we aim to bring our software engineering expertise to businesses building or evolving their digital systems.",
+      "items": {
+        "architecture": {
+          "title": "Software architecture",
+          "description": "Design the technical foundations of your applications."
+        },
+        "development": {
+          "title": "Custom software development",
+          "description": "Build applications tailored to your processes and users."
+        },
+        "integration": {
+          "title": "Technical integration",
+          "description": "Connect your applications and integrate new technologies."
+        },
+        "modernization": {
+          "title": "Software modernization",
+          "description": "Support the evolution of your existing applications and infrastructure."
+        }
+      },
+      "action": "Book a meeting"
+    },
+    "contact": {
+      "eyebrow": "Let's discuss your project",
+      "title": "What technical challenges lie ahead for your business?",
+      "description": "Are you planning a new application, looking to modernize an existing system, or seeking better ways to connect your software?",
+      "lead": "Let's discuss your needs, your constraints, and the possibilities available to you.",
+      "primaryAction": "Contact us"
+    }
+  },
+
   "header": {
-    "menu": "Menu"
+    "menu": "Menu",
+    "actions": { "contact": "Contact Us" }
   },
   "carousel": {
     "previous": "Previous",

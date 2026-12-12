@@ -421,8 +421,130 @@
     }
   },
 
+  "forCompany": {
+    "header": { "title": "Pour les entreprises" },
+
+    "seo": {
+      "title": "Opensya pour les entreprises — Gardez la maîtrise de vos logiciels",
+      "description": "Découvrez comment les technologies ouvertes d’Opensya et son expertise en ingénierie logicielle peuvent accompagner la construction et l’évolution de vos applications."
+    },
+    "hero": {
+      "eyebrow": "Opensya pour les entreprises",
+      "title": "Faites évoluer vos logiciels au rythme de votre entreprise.",
+      "description": "Vos besoins changent, vos équipes grandissent et de nouveaux services voient le jour. Nous construisons des fondations logicielles ouvertes qui vous permettent de faire évoluer vos applications tout en préservant vos investissements techniques.",
+      "primaryAction": "Parlons de votre projet",
+      "secondaryAction": "Découvrir nos technologies"
+    },
+    "challenges": {
+      "title": "Vos logiciels doivent pouvoir évoluer avec votre activité",
+      "description": "Une entreprise peut commencer avec une seule application, puis avoir besoin d’un portail client, d’un espace collaborateur ou de nouveaux services. Chaque évolution soulève des questions de compatibilité, de maintenance et de continuité de l’activité.",
+      "highlight": "Les choix techniques faits aujourd’hui doivent laisser suffisamment de possibilités pour répondre aux besoins de demain.",
+      "items": {
+        "interoperability": {
+          "title": "Faire communiquer vos applications",
+          "description": "Partagez des comptes utilisateurs, des données et des règles métier entre plusieurs services."
+        },
+        "reuse": {
+          "title": "Préserver le travail déjà accompli",
+          "description": "Appuyez-vous sur les composants existants pour développer de nouveaux services."
+        },
+        "modernization": {
+          "title": "Moderniser progressivement",
+          "description": "Faites évoluer les différentes parties de votre système au rythme de vos besoins."
+        },
+        "independence": {
+          "title": "Garder la maîtrise de vos logiciels",
+          "description": "Comprenez vos dépendances et conservez la capacité de décider comment vos applications évoluent."
+        }
+      }
+    },
+    "foundations": {
+      "title": "Des fondations communes à plusieurs applications",
+      "description": "Plusieurs applications d’une même entreprise peuvent partager des besoins essentiels. L’identité des utilisateurs, la validation des données et l’application des règles métier en font partie.",
+      "lead": "Nous construisons des technologies que vos équipes peuvent intégrer et réutiliser dans différents projets.",
+      "diagram": {
+        "applications": {
+          "customerPortal": "Portail client",
+          "humanResources": "Application RH",
+          "internalTools": "Outils internes"
+        },
+        "foundations": {
+          "title": "Fondations logicielles Opensya",
+          "identity": "Identité",
+          "businessRules": "Règles métier",
+          "data": "Données"
+        },
+        "infrastructure": "Votre infrastructure technique",
+        "caption": "Exemple d’architecture dans laquelle plusieurs applications s’appuient sur des fondations communes."
+      },
+      "action": "Découvrir nos projets"
+    },
+    "durability": {
+      "title": "La valeur de votre logiciel doit survivre à ses technologies",
+      "paragraphs": [
+        "Un framework peut évoluer. Une base de données peut être remplacée. Un fournisseur peut modifier ses conditions de service. Les règles qui définissent le fonctionnement de votre activité peuvent, elles, rester pertinentes pendant de nombreuses années.",
+        "Nous accordons une attention particulière à la séparation entre ces règles et les technologies qui les exécutent. Cette approche permet à vos équipes d’envisager des évolutions techniques en préservant une partie du travail déjà réalisé."
+      ]
+    },
+    "openSource": {
+      "title": "L’open source au service de votre indépendance",
+      "lead": "Lorsque votre activité dépend d’un logiciel, comprendre son fonctionnement devient un enjeu stratégique.",
+      "description": "L’ouverture du code vous donne la possibilité d’évaluer les outils que vous adoptez, de comprendre leurs dépendances et de les adapter lorsque vos besoins évoluent.",
+      "items": {
+        "evaluate": {
+          "title": "Évaluer avant d’adopter",
+          "description": "Examinez le code, la documentation et les conditions d’intégration d’une technologie."
+        },
+        "adapt": {
+          "title": "Adapter à votre organisation",
+          "description": "Faites évoluer les outils selon vos processus internes et vos contraintes techniques."
+        },
+        "transfer": {
+          "title": "Transmettre vos logiciels",
+          "description": "Donnez aux équipes qui reprendront vos applications les moyens de comprendre et de maintenir leurs fondations."
+        },
+        "infrastructure": {
+          "title": "Maîtriser votre infrastructure",
+          "description": "Conservez la liberté de choisir vos environnements d’exécution, vos solutions de stockage et vos prestataires selon les possibilités offertes par chaque projet."
+        }
+      }
+    },
+    "sprint": {
+      "eyebrow": "Opensya Sprint",
+      "title": "De la conception à l’intégration",
+      "description": "Certaines décisions techniques nécessitent du temps, de l’expérience et des compétences spécifiques. Avec Opensya Sprint, nous souhaitons mettre notre expertise en ingénierie logicielle au service des entreprises qui construisent ou font évoluer leurs systèmes numériques.",
+      "items": {
+        "architecture": {
+          "title": "Architecture logicielle",
+          "description": "Concevoir les fondations techniques de vos applications."
+        },
+        "development": {
+          "title": "Développement sur mesure",
+          "description": "Construire des applications adaptées à vos processus et à vos utilisateurs."
+        },
+        "integration": {
+          "title": "Intégration technique",
+          "description": "Faire communiquer vos applications et intégrer de nouvelles technologies."
+        },
+        "modernization": {
+          "title": "Modernisation logicielle",
+          "description": "Accompagner l’évolution de vos applications et de votre infrastructure existante."
+        }
+      },
+      "action": "Prendre rendez-vous"
+    },
+    "contact": {
+      "eyebrow": "Parlons de votre projet",
+      "title": "Quels sont les prochains défis techniques de votre entreprise ?",
+      "description": "Vous préparez une nouvelle application, souhaitez moderniser un système existant ou cherchez à mieux faire communiquer vos logiciels ?",
+      "lead": "Parlons de vos besoins, de vos contraintes et des possibilités qui s’offrent à vous.",
+      "primaryAction": "Contactez-nous"
+    }
+  },
+
   "header": {
-    "menu": "Menu"
+    "menu": "Menu",
+    "actions": { "contact": "Contactez-nous" }
   },
   "carousel": {
     "previous": "Précédent",
