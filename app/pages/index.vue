@@ -391,6 +391,64 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
+    <section class="relative max-md:hidden">
+      <ScrollRevealText
+        class="mx-auto px-4 sm:px-6 lg:px-8"
+        :text="$t('forCompany.challenges.highlight')"
+        :ui="{
+          text: 'mx-auto text-hero-sm font-bold font-notch max-w-400 text-center relative z-15',
+        }"
+      >
+        <template #before>
+          <div class="text-center">
+            <UIcon name="i-iconoir-quote-solid" class="size-16" />
+          </div>
+        </template>
+        <template #after>
+          <div class="flex items-center justify-center gap-3 mt-8">
+            <img
+              src="/images/domutala.jpeg"
+              alt=""
+              width="64"
+              height="64"
+              class="size-12 rounded-full"
+            />
+            <div>
+              <div class="text-xl font-bold leading-[1.1]">Mamadou DIA</div>
+              <div>Founder of Opensya</div>
+            </div>
+          </div>
+        </template>
+      </ScrollRevealText>
+    </section>
+    <section class="md:hidden">
+      <UContainer>
+        <div class="text-center">
+          <UIcon name="i-iconoir-quote-solid" class="size-16" />
+        </div>
+
+        <div class="mx-auto text-hero-sm font-bold font-notch text-center">
+          <p>
+            {{ $t("forCompany.challenges.highlight") }}
+          </p>
+        </div>
+
+        <div class="flex items-center justify-center gap-3 mt-8">
+          <img
+            src="/images/domutala.jpeg"
+            alt=""
+            width="64"
+            height="64"
+            class="size-12 rounded-full transition-transform duration-500 motion-reduce:transition-none"
+          />
+          <div>
+            <div class="text-xl font-bold leading-[1.1]">Mamadou DIA</div>
+            <div>Founder of Opensya</div>
+          </div>
+        </div>
+      </UContainer>
+    </section>
+
     <section class="durability relative">
       <div class="py-16 relative overflow-hidden border-default">
         <!-- <div class="absolute inset-0">
@@ -727,7 +785,7 @@ const currentItem = ref(2);
       </UContainer>
     </section>
 
-    <section class="relative">
+    <section class="relative max-sm:hidden">
       <ScrollRevealText
         class="mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('home.contribute.highlight')"
@@ -735,34 +793,36 @@ const currentItem = ref(2);
           text: 'mx-auto text-hero font-bold font-notch max-w-350 text-center relative z-15',
         }"
       >
-        <template #after="{ isFullyRevealed }">
-          <div :class="{ 'opacity-0': !isFullyRevealed }" class="mt-6 relative">
-            <div class="max-w-3xl mx-auto text-center">
-              <p class="section-eyebrow">{{ $t("home.contribute.eyebrow") }}</p>
-
-              <h2 class="mt-4 text-4xl font-notch text-primary">
-                {{ $t("home.contribute.title") }}
-              </h2>
-
-              <p class="mt-5 text-lg font-light">
-                {{ $t("home.contribute.description") }}
-              </p>
-
-              <div class="mt-8 flex justify-center gap-3">
-                <UButton
-                  href="https://github.com/orgs/opensya/discussions"
-                  target="_blank"
-                  size="2xl"
-                  class="font-normal"
-                  color="neutral"
-                >
-                  {{ $t("home.contribute.action") }}
-                </UButton>
-              </div>
-            </div>
-          </div>
-        </template>
       </ScrollRevealText>
+    </section>
+
+    <section class="mb-24">
+      <UContainer class="mt-6 relative">
+        <div class="max-w-3xl mx-auto text-center">
+          <p class="section-eyebrow">{{ $t("home.contribute.eyebrow") }}</p>
+
+          <h2 class="mt-4 text-4xl font-notch text-primary">
+            {{ $t("home.contribute.title") }}
+          </h2>
+
+          <p class="mt-5 text-lg font-light">
+            {{ $t("home.contribute.description") }}
+          </p>
+
+          <div class="mt-8 flex justify-center gap-3">
+            <UButton
+              href="https://github.com/orgs/opensya/discussions"
+              target="_blank"
+              size="2xl"
+              class="font-normal"
+              color="neutral"
+              icon="i-simple-icons-github"
+            >
+              {{ $t("home.contribute.action") }}
+            </UButton>
+          </div>
+        </div>
+      </UContainer>
     </section>
   </main>
 </template>
