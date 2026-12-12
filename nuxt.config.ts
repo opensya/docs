@@ -14,6 +14,8 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
+  components: [{ global: true, path: "./components/app" }],
+
   runtimeConfig: {
     resendApiKey: "",
     contactFrom: "",

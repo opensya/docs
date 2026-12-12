@@ -1,6 +1,8 @@
 <script lang="ts" setup>
 import type { Collections } from "@nuxt/content";
 import AppHeader from "./components/Header.vue";
+import AppFooter from "./components/Footer.vue";
+import PostStudioBuilder from "./components/PostStudio/technical-choice.vue";
 
 const { locale } = useI18n();
 const postID = "K8mR4vN2pL7xQ9wB";
@@ -21,6 +23,9 @@ const { data: post } = await useAsyncData(
 
 <template>
   <UApp>
+    <!-- <ClientOnly>
+      <PostStudioBuilder />
+    </ClientOnly> -->
     <div
       v-if="post"
       color="neutral"

@@ -32,12 +32,18 @@ importers:
       '@takumi-rs/core':
         specifier: ^2.22.1
         version: 2.22.1(csstype@3.2.4)
+      '@vueuse/core':
+        specifier: ^15.1.0
+        version: 15.1.0(vue@3.5.46(typescript@7.0.2))
       better-sqlite3:
         specifier: ^13.2.0
         version: 13.2.0
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
+      html-to-image:
+        specifier: ^1.11.13
+        version: 1.11.13
       nuxt:
         specifier: ^4.5.2
         version: 4.7.0(3af06d60eb007c0d66455c17c713e9fb)
@@ -4381,6 +4387,9 @@ packages:
 
   hookable@6.1.2:
     resolution: {integrity: sha512-+abwxtiEA52GCVIsQqut3S/uKTbUwYIp4Pe/vv+6py5XiXBCqMZHg6pA6Y5qhgLSEys0/cYuPbO0z1QFj5ZCmg==}
+
+  html-to-image@1.11.13:
+    resolution: {integrity: sha512-cuOPoI7WApyhBElTTb9oqsawRvZ0rHhaHwghRLlTuffoD1B2aDemlCruLeZrUIIdvG7gs9xeELEPm6PhuASqrg==}
 
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
@@ -10893,6 +10902,8 @@ snapshots:
   hookable@5.5.3: {}
 
   hookable@6.1.2: {}
+
+  html-to-image@1.11.13: {}
 
   html-void-elements@3.0.0: {}
 

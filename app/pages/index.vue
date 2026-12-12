@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import ScrollRevealText from "~/components/ScrollRevealText.vue";
+// import AppScrollRevealText from "~/components/AppScrollRevealText.vue";
 
 useSeoMeta({
   ogTitle: "Opensya",
@@ -392,7 +392,7 @@ const currentItem = ref(2);
     </section>
 
     <section class="relative max-md:hidden">
-      <ScrollRevealText
+      <AppScrollRevealText
         class="mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('forCompany.challenges.highlight')"
         :ui="{
@@ -419,7 +419,7 @@ const currentItem = ref(2);
             </div>
           </div>
         </template>
-      </ScrollRevealText>
+      </AppScrollRevealText>
     </section>
     <section class="md:hidden">
       <UContainer>
@@ -786,14 +786,14 @@ const currentItem = ref(2);
     </section>
 
     <section class="relative max-sm:hidden">
-      <ScrollRevealText
+      <AppScrollRevealText
         class="mx-auto px-4 sm:px-6 lg:px-8"
         :text="$t('home.contribute.highlight')"
         :ui="{
           text: 'mx-auto text-hero font-bold font-notch max-w-350 text-center relative z-15',
         }"
       >
-      </ScrollRevealText>
+      </AppScrollRevealText>
     </section>
 
     <section class="mb-24">
