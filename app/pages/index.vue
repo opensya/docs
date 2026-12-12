@@ -1,6 +1,4 @@
 <script setup lang="ts">
-// import AppScrollRevealText from "~/components/AppScrollRevealText.vue";
-
 useSeoMeta({
   ogTitle: "Opensya",
   ogDescription: $t("home.hero.title"),
