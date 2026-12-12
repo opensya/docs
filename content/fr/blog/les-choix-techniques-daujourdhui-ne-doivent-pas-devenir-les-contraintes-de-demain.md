@@ -4,7 +4,7 @@ locale: fr
 title: "Les choix techniques d’aujourd’hui ne doivent pas devenir les contraintes de demain"
 subtitle: "Construire aujourd’hui sans fermer les portes de demain."
 description: "Comment préserver la capacité d’évolution de ses logiciels, maîtriser ses dépendances et protéger la valeur de ses investissements techniques."
-author: "Opensya"
+author: "Mamadou DIA"
 date: "12/12/2026 13:48"
 category: "inside"
 cover: "/images/technical-choice-linkedin.png"
