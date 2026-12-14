@@ -368,6 +368,79 @@ const currentItem = ref(2);
           </AppFrame>
         </div>
 
+        <div
+          class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-8 w-full"
+        >
+          <AppFrame
+            v-for="{ key, label, url } in toolItems"
+            :key="key"
+            class="relative group rounded-xl p-5 md:p-8 hover:bg-accented/15"
+          >
+            <UIcon
+              name="i-lucide-arrow-up-right"
+              class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+              aria-hidden="true"
+            />
+
+            <a
+              :href="url"
+              class="arrow-link mt-5 absolute inset-0"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+            </a>
+
+            <div class="pointer-events-none group relative flex flex-col">
+              <h3 class="font-notch text-2xl">
+                {{ label }}
+                <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
+              </h3>
+              <p class="text-sm text-muted">
+                {{ $t(`home.developerTools.items.${key}.category`) }}
+              </p>
+
+              <div class="mt-5"></div>
+
+              <i18n-t
+                v-if="key === 'runable'"
+                keypath="home.developerTools.items.runable.description"
+                scope="global"
+                tag="p"
+              >
+                <template #vueLink>
+                  <a
+                    href="https://vuejs.org"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="underline underline-offset-2 mr-1"
+                  >
+                    Vue.js
+                  </a>
+                </template>
+              </i18n-t>
+
+              <p v-else>
+                {{ $t(`home.developerTools.items.${key}.description`) }}
+              </p>
+
+              <!-- <p class="mt-5">
+              {{ $t(`home.developerTools.items.${key}.description`) }}
+            </p> -->
+
+              <!-- <div class="mt-auto">
+                <a
+                  :href="url"
+                  class="arrow-link mt-5 pointer-events-auto"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {{ $t(`home.developerTools.items.${key}.action`) }}
+                </a>
+              </div> -->
+            </div>
+          </AppFrame>
+        </div>
+
         <div class="mt-auto pt-18 px-5 flex flex-wrap justify-center gap-3">
           <UButton
             :to="$localePath({ name: 'projects' })"
@@ -636,7 +709,7 @@ const currentItem = ref(2);
     </section>
 
     <!-- Outils développeurs -->
-    <AppOblicContainer class="py-16 lg:py-30 bg-surface" :rotate="-3">
+    <AppOblicContainer class="py-16 lg:py-30 bg-surface hidden" :rotate="-3">
       <UContainer>
         <div class="max-w-2xl">
           <!-- <p class="section-eyebrow">{{ $t("home.tools.eyebrow") }}</p> -->
