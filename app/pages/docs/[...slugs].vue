@@ -157,6 +157,9 @@ const headline = computed(() =>
       <UContentToc
         v-if="page?.body?.toc?.links?.length"
         :links="page.body?.toc?.links"
+        highlight
+        color="neutral"
+        highlight-variant="circuit"
       >
       </UContentToc>
     </template>

@@ -122,7 +122,7 @@ const showBubleContacts = computed(() => {
   >
     <div
       :class="[expand ? 'max-w-full' : 'max-w-(--ui-container)']"
-      class="header-bar flex h-full w-full mx-auto items-center gap-6 px-4 sm:px-6 lg:px-8"
+      class="header-bar flex h-full w-full mx-auto items-center gap-6 px-4 sm:px-6 lg:px-8 relative"
     >
       <slot name="brand">
         <NuxtLink
