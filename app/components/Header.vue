@@ -1,6 +1,12 @@
 <script lang="ts" setup>
 import type { NavigationMenuChildItem, NavigationMenuItem } from "@nuxt/ui";
 
+defineProps<{
+  hideContactBubble?: boolean;
+  ping?: boolean;
+  expand?: boolean;
+}>();
+
 const localePath = useLocalePath();
 const route = useRoute();
 const { open: openContactBubble } = useContactBubble();
@@ -34,28 +40,15 @@ onUnmounted(() => {
 });
 
 const projects = computed(() => {
+  const p = ["runable", "persistence", "unvite"] as const;
   const projects: NavigationMenuChildItem[] = [
-    {
-      key: "persistence",
-      to: "https://persistence.opensya.com/",
-      target: "_blank",
-      label: $t(`home.projects.items.persistence.name`),
-      description: $t(`home.projects.items.persistence.description`),
-    },
-    {
-      key: "unvite",
-      to: "https://github.com/opensya/unvite",
-      target: "_blank",
-      label: $t(`home.projects.items.unvite.name`),
-      description: $t(`home.projects.items.unvite.description`),
-    },
-    {
-      key: "authen",
-      to: localePath({ name: "authen" }),
-      target: "_self",
-      label: $t(`home.projects.items.authen.name`),
-      description: $t(`home.projects.items.authen.description`),
-    },
+    ...p.map((key) => ({
+      key,
+      to: localePath(Projects[key].url),
+      target: Projects[key].target,
+      label: $t(`projects.items.${key}.name`),
+      description: $t(`projects.items.${key}.description`),
+    })),
   ];
 
   return projects;
@@ -66,7 +59,7 @@ const items = computed(() => {
     {
       label: $t("project.title"),
       slot: "projects" as const,
-      to: localePath({ name: "iprojects" }),
+      to: localePath({ name: "projects" }),
       children: projects.value,
     },
 
@@ -85,76 +78,19 @@ const items = computed(() => {
       to: localePath({ name: "about" }),
     },
 
-    // {
-    //   label: $t("leadership.header.title"),
-    //   to: localePath({ name: "leadership" }),
-    // },
-
-    // {
-    //   label: $t("investors.hero.eyebrow"),
-    //   to: localePath({ name: "investors" }),
-    // },
-
     {
       label: $t("blog.header.title"),
       to: localePath({ name: "blog" }),
     },
-
-    // {
-    //   label: "GitHub",
-    //   icon: "i-simple-icons-github",
-    //   to: "https://github.com/opensya",
-    //   target: "_blank",
-    // },
   ];
 
   return items;
-});
-
-const tools = computed(() => {
-  return [
-    {
-      key: "runable",
-      url: "https://runablejs.com",
-    },
-
-    // {
-    //   key: "persistence",
-    //   url: "https://persistence.opensya.com/",
-    // },
-    {
-      key: "epizod",
-      url: "https://github.com/domutala/epizod",
-    },
-    {
-      key: "syt",
-      url: "https://github.com/domutala/syt",
-    },
-    {
-      key: "vContent",
-      url: "https://github.com/domutala/v-content",
-    },
-  ].map((tool) => {
-    return {
-      ...tool,
-      value: tool.key,
-      label: $t(`home.developerTools.items.${tool.key}.name`),
-    };
-  });
 });
 
 const mobileItems = computed(() => [
   ...items.value.slice(1),
   ...projects.value,
   { label: $t("vision.title"), to: localePath({ name: "vision" }) },
-  // {
-  //   label: $t("leadership.header.title"),
-  //   to: localePath({ name: "leadership" }),
-  // },
-  // {
-  //   label: $t("investors.hero.eyebrow"),
-  //   to: localePath({ name: "investors" }),
-  // },
 ]);
 
 const isHome = computed(() => {
@@ -181,22 +117,26 @@ const showBubleContacts = computed(() => {
         scrollY > 50,
       'is-home': isHome,
       'dark text-highlighted': isHome && scrollY === 0,
+      'header--ping': ping,
     }"
   >
     <div
-      class="header-bar flex h-full w-full max-w-(--ui-container) mx-auto items-center gap-6 px-4 sm:px-6 lg:px-8"
+      :class="[expand ? 'max-w-full' : 'max-w-(--ui-container)']"
+      class="header-bar flex h-full w-full mx-auto items-center gap-6 px-4 sm:px-6 lg:px-8"
     >
-      <NuxtLink
-        :to="localePath('/')"
-        class="flex items-end gap-1.5 leading-[1.1] select-none"
-        :aria-label="$t('footer.homeLabel')"
-      >
-        <AppLogo aria-hidden="true" class="text- h-8" />
+      <slot name="brand">
+        <NuxtLink
+          :to="localePath('/')"
+          class="flex items-end gap-1.5 leading-[1.1] select-none"
+          :aria-label="$t('footer.homeLabel')"
+        >
+          <AppLogo aria-hidden="true" class="text- h-8" />
 
-        <span class="font-notch font-semibold leading-[1.1] text-2xl">
-          Opensya
-        </span>
-      </NuxtLink>
+          <span class="font-notch font-semibold leading-[1.1] text-2xl">
+            Opensya
+          </span>
+        </NuxtLink>
+      </slot>
 
       <UNavigationMenu
         :items
@@ -214,7 +154,7 @@ const showBubleContacts = computed(() => {
       >
         <template #item-trailing> <div></div> </template>
 
-        <template #projects-content="{ item }">
+        <!-- <template #projects-content="{ item }">
           <div class="lg:w-160">
             <div
               class="grid grid-cols-12 rounded-b-2xl overflow-hidden border-b border-border bg-surface/80"
@@ -292,13 +232,16 @@ const showBubleContacts = computed(() => {
               </UButton>
             </div>
           </div>
-        </template>
+        </template> -->
       </UNavigationMenu>
 
-      <div
-        class="ml-auto w-full max-md:hidden flex items-center justify-end gap-2"
-      >
-        <!-- <UButton
+      <div class="flex items-center ml-auto gap-2">
+        <slot name="right" />
+
+        <div
+          class="ml-auto w-full max-md:hidden flex items-center justify-end gap-2"
+        >
+          <!-- <UButton
           href="https://github.com/opensya"
           target="_blank"
           rel="noopener noreferrer"
@@ -310,83 +253,84 @@ const showBubleContacts = computed(() => {
           GitHub
         </UButton> -->
 
-        <UColorModeButton v-if="!$colorMode.forced" />
+          <UColorModeButton v-if="!$colorMode.forced" />
 
-        <AppLanguage v-slot="{ label }">
+          <AppLanguage v-slot="{ label }">
+            <UButton
+              icon="i-lucide-globe"
+              color="neutral"
+              variant="ghost"
+              size="lg"
+              class="rounded-4xl border-default"
+            />
+          </AppLanguage>
+
           <UButton
-            icon="i-lucide-globe"
+            target="_blank"
+            rel="noopener noreferrer"
+            color="primary"
+            variant="solid"
+            size="xl"
+            class="rounded-4xl text-nowrap"
+            @click="openContactBubble = true"
+          >
+            {{ $t("header.actions.contact") }}
+          </UButton>
+        </div>
+
+        <UDrawer
+          v-model:open="isMenuOpen"
+          :ui="{
+            content: 'h-auto max-h-3/4',
+            body: 'p-0',
+          }"
+        >
+          <UButton
+            icon="i-lucide-menu"
             color="neutral"
             variant="ghost"
-            size="lg"
-            class="rounded-4xl border-default"
+            class="ml-auto lg:hidden"
+            :aria-label="$t('header.menu')"
+            :aria-expanded="isMenuOpen"
           />
-        </AppLanguage>
 
-        <UButton
-          target="_blank"
-          rel="noopener noreferrer"
-          color="primary"
-          variant="solid"
-          size="xl"
-          class="rounded-4xl text-nowrap"
-          @click="openContactBubble = true"
-        >
-          {{ $t("header.actions.contact") }}
-        </UButton>
+          <template #body>
+            <nav :aria-label="$t('header.menu')">
+              <ul class="divide-y divide-default">
+                <li v-for="item in mobileItems" :key="item.to">
+                  <NuxtLink
+                    :to="item.to"
+                    class="flex items-center justify-between px-6 py-4 font-notch text-xl"
+                    active-class="text-primary"
+                    @click="isMenuOpen = false"
+                  >
+                    {{ item.label }}
+                    <UIcon
+                      :name="
+                        item.target === '_blank'
+                          ? 'i-lucide-arrow-up-right'
+                          : 'i-lucide-arrow-right'
+                      "
+                      class="size-4"
+                    />
+                  </NuxtLink>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/opensya"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-between px-6 py-4 font-notch text-xl"
+                  >
+                    GitHub
+                    <UIcon name="i-lucide-arrow-up-right" class="size-4" />
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </template>
+        </UDrawer>
       </div>
-
-      <UDrawer
-        v-model:open="isMenuOpen"
-        :ui="{
-          content: 'h-auto max-h-3/4',
-          body: 'p-0',
-        }"
-      >
-        <UButton
-          icon="i-lucide-menu"
-          color="neutral"
-          variant="ghost"
-          class="ml-auto lg:hidden"
-          :aria-label="$t('header.menu')"
-          :aria-expanded="isMenuOpen"
-        />
-
-        <template #body>
-          <nav :aria-label="$t('header.menu')">
-            <ul class="divide-y divide-default">
-              <li v-for="item in mobileItems" :key="item.to">
-                <NuxtLink
-                  :to="item.to"
-                  class="flex items-center justify-between px-6 py-4 font-notch text-xl"
-                  active-class="text-primary"
-                  @click="isMenuOpen = false"
-                >
-                  {{ item.label }}
-                  <UIcon
-                    :name="
-                      item.target === '_blank'
-                        ? 'i-lucide-arrow-up-right'
-                        : 'i-lucide-arrow-right'
-                    "
-                    class="size-4"
-                  />
-                </NuxtLink>
-              </li>
-              <li>
-                <a
-                  href="https://github.com/opensya"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="flex items-center justify-between px-6 py-4 font-notch text-xl"
-                >
-                  GitHub
-                  <UIcon name="i-lucide-arrow-up-right" class="size-4" />
-                </a>
-              </li>
-            </ul>
-          </nav>
-        </template>
-      </UDrawer>
     </div>
   </header>
 
@@ -398,7 +342,7 @@ const showBubleContacts = computed(() => {
     <UButton icon="i-lucide-arrow-up" variant="ghost" color="neutral" />
   </div>
 
-  <ContactBubble />
+  <ContactBubble v-if="!hideContactBubble && !openContactBubble" />
 </template>
 
 <style scoped lang="scss">
@@ -431,7 +375,9 @@ const showBubleContacts = computed(() => {
 
 /* Masque le header quand on scrolle vers le bas */
 .header--hidden {
-  transform: translateY(-100%);
+  &:not(.header--ping) {
+    transform: translateY(-100%);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

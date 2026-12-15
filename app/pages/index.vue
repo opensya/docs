@@ -7,60 +7,8 @@ useSeoMeta({
 
 definePageMeta({ colorMode: "dark" });
 
-const localePath = useLocalePath();
-
-const projects = [
-  {
-    key: "persistence",
-    url: "https://persistence.opensya.com/",
-    target: "_blank",
-  },
-  {
-    key: "unvite",
-    url: "https://github.com/opensya/unvite",
-    target: "_blank",
-  },
-  {
-    key: "authen",
-    url: "https://github.com/opensya/authen", // localePath({ name: "authen" }),
-    target: "_blank",
-  },
-] as const;
-
-const tools = [
-  {
-    key: "runable",
-    url: "https://runablejs.com",
-  },
-
-  {
-    key: "oruntime",
-    url: "https://oruntime.opensya.com",
-  },
-
-  // {
-  //   key: "persistence",
-  //   url: "https://persistence.opensya.com/",
-  // },
-  {
-    key: "epizod",
-    url: "https://github.com/domutala/epizod",
-  },
-  {
-    key: "syt",
-    url: "https://github.com/domutala/syt",
-  },
-  // {
-  //   key: "vContent",
-  //   url: "https://github.com/domutala/v-content",
-  // },
-];
-
-const toolItems = tools.map((tool) => ({
-  ...tool,
-  value: tool.key,
-  label: $t(`home.developerTools.items.${tool.key}.name`),
-}));
+const projects = ["runable", "unvite", "persistence"] as const;
+const tools = ["oruntime", "epizod", "syt", "vContent"] as const;
 
 const currentItem = ref(2);
 </script>
@@ -316,15 +264,15 @@ const currentItem = ref(2);
           class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-4 group"
         >
           <AppFrame
-            v-for="project in projects"
-            :key="project.key"
+            v-for="key in projects"
+            :key="key"
             tag="article"
             data-slot="project"
             class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/15 shadow-xs"
           >
             <NuxtLink
-              :to="project.url"
-              :target="project.target"
+              :to="Projects[key].url"
+              :target="Projects[key].target"
               class="absolute inset-0"
             >
             </NuxtLink>
@@ -333,15 +281,15 @@ const currentItem = ref(2);
               class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-border pointer-events-none"
             >
               <h3 class="font-display text-h3 text-primary">
-                {{ $t(`home.projects.items.${project.key}.name`) }}
+                {{ $t(`projects.items.${key}.name`) }}
               </h3>
 
               <p class="text-pretty text-lg font-medium text-fg">
-                {{ $t(`home.projects.items.${project.key}.tagline`) }}
+                {{ $t(`projects.items.${key}.tagline`) }}
               </p>
 
               <p class="text-pretty text-body text-fg opacity-75">
-                {{ $t(`home.projects.items.${project.key}.description`) }}
+                {{ $t(`projects.items.${key}.description`) }}
               </p>
             </div>
 
@@ -358,8 +306,9 @@ const currentItem = ref(2);
             </div> -->
 
             <UIcon
+              v-if="Projects[key].target === '_blank'"
               :name="
-                project.target === '_blank'
+                Projects[key].target === '_blank'
                   ? 'i-lucide-arrow-up-right'
                   : 'i-lucide-arrow-right'
               "
@@ -372,27 +321,28 @@ const currentItem = ref(2);
           class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-8 w-full"
         >
           <AppFrame
-            v-for="{ key, label, url } in toolItems"
+            v-for="key in tools"
             :key="key"
             class="relative group rounded-xl p-5 md:p-8 hover:bg-accented/15"
           >
             <UIcon
+              v-if="Projects[key].target === '_blank'"
               name="i-lucide-arrow-up-right"
               class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
               aria-hidden="true"
             />
 
-            <a
-              :href="url"
+            <NuxtLink
+              :to="$localePath(Projects[key].url)"
+              :target="Projects[key].target"
               class="arrow-link mt-5 absolute inset-0"
-              target="_blank"
               rel="noopener noreferrer"
             >
-            </a>
+            </NuxtLink>
 
             <div class="pointer-events-none group relative flex flex-col">
               <h3 class="font-notch text-2xl">
-                {{ label }}
+                {{ $t(`home.developerTools.items.${key}.name`) }}
                 <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
               </h3>
               <p class="text-sm text-muted">
@@ -401,25 +351,7 @@ const currentItem = ref(2);
 
               <div class="mt-5"></div>
 
-              <i18n-t
-                v-if="key === 'runable'"
-                keypath="home.developerTools.items.runable.description"
-                scope="global"
-                tag="p"
-              >
-                <template #vueLink>
-                  <a
-                    href="https://vuejs.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="underline underline-offset-2 mr-1"
-                  >
-                    Vue.js
-                  </a>
-                </template>
-              </i18n-t>
-
-              <p v-else>
+              <p>
                 {{ $t(`home.developerTools.items.${key}.description`) }}
               </p>
 
@@ -725,7 +657,7 @@ const currentItem = ref(2);
 
         <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-3 mt-8">
           <AppFrame
-            v-for="{ key, label, url } in toolItems"
+            v-for="key in tools"
             :key="key"
             class="relative group rounded-xl p-5 md:p-8 hover:bg-accented/15"
           >
@@ -735,17 +667,17 @@ const currentItem = ref(2);
               aria-hidden="true"
             />
 
-            <a
-              :href="url"
+            <NuxtLink
+              :to="$localePath(Projects[key].url)"
+              :target="Projects[key].target"
               class="arrow-link mt-5 absolute inset-0"
-              target="_blank"
               rel="noopener noreferrer"
             >
-            </a>
+            </NuxtLink>
 
             <div class="pointer-events-none group relative flex flex-col">
               <h3 class="font-notch text-2xl">
-                {{ label }}
+                {{ $t(`home.developerTools.items.${key}.name`) }}
                 <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
               </h3>
               <p class="text-sm text-muted">
@@ -754,25 +686,7 @@ const currentItem = ref(2);
 
               <div class="mt-5"></div>
 
-              <i18n-t
-                v-if="key === 'runable'"
-                keypath="home.developerTools.items.runable.description"
-                scope="global"
-                tag="p"
-              >
-                <template #vueLink>
-                  <a
-                    href="https://vuejs.org"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="underline underline-offset-2 mr-1"
-                  >
-                    Vue.js
-                  </a>
-                </template>
-              </i18n-t>
-
-              <p v-else>
+              <p>
                 {{ $t(`home.developerTools.items.${key}.description`) }}
               </p>
 

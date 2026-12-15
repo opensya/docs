@@ -1,6 +1,5 @@
 <script lang="ts" setup>
 import type { Collections } from "@nuxt/content";
-import AppHeader from "./components/Header.vue";
 import AppFooter from "./components/Footer.vue";
 import PostStudioBuilder from "./components/PostStudio/technical-choice.vue";
 
@@ -60,8 +59,6 @@ const { data: post } = await useAsyncData(
         </div>
       </UContainer>
     </div>
-
-    <AppHeader />
 
     <NuxtLayout>
       <NuxtPage />

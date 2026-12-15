@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import type { TabsItem } from "@nuxt/ui";
+import AppHeader from "~/components/Header.vue";
 
 const localePath = useLocalePath();
 const route = useRoute();
@@ -68,6 +69,8 @@ const active = computed({
 </script>
 
 <template>
+  <AppHeader />
+
   <div class="relative h- flex flex-col justify-center overflow-hidden">
     <AppPulse class="w-full h-full absolute inset-0" />
 

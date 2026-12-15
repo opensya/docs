@@ -1,4 +1,11 @@
-import { defineContentConfig, defineCollection, z } from "@nuxt/content";
+import {
+  defineContentConfig,
+  defineCollection,
+  z,
+  defineCollectionSource,
+  DefinedCollection,
+} from "@nuxt/content";
+import { sources } from "./content/utils/index";
 
 const blogSchema = z.object({
   index: z.string().optional(),
@@ -50,6 +57,12 @@ const noteLinkSchema = z.discriminatedUnion("type", [
     to: z.string().min(1),
   }),
 ]);
+
+const docCollections: Record<string, DefinedCollection> = {};
+
+for (const [key, source] of Object.entries(sources)) {
+  docCollections[key] = defineCollection({ type: "page", source });
+}
 
 export default defineContentConfig({
   collections: {
@@ -120,5 +133,7 @@ export default defineContentConfig({
         date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
       }),
     }),
+
+    ...docCollections,
   },
 });

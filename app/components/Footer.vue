@@ -5,51 +5,36 @@ const route = useRoute();
 const localePath = useLocalePath();
 const { t } = useI18n();
 
+const projects = ["runable", "unvite", "persistence"] as const;
+
 const columns = computed(() => {
   const columns: FooterColumn[] = [
     {
       label: $t("footer.projects"),
       children: [
+        ...projects.map((key) => ({
+          to: localePath(Projects[key].url),
+          target: Projects[key].target,
+          label: $t(`projects.items.${key}.name`),
+        })),
+
         {
-          to: "https://persistence.opensya.com/",
-          target: "_blank",
-          label: $t(`home.projects.items.persistence.name`),
-        },
-        {
-          to: localePath({ name: "authen" }),
-          target: "_self",
-          label: $t(`home.projects.items.authen.name`),
+          to: localePath({ name: "projects" }),
+          label: $t(`projects.header.footer`),
         },
       ],
-    },
-
-    {
-      label: $t("footer.tools"),
-      children: [
-        {
-          key: "runable",
-          to: "https://runablejs.com",
-        },
-        {
-          key: "epizod",
-          to: "https://github.com/domutala/epizod",
-        },
-        {
-          key: "syt",
-          to: "https://github.com/domutala/syt",
-        },
-        {
-          key: "vContent",
-          to: "https://github.com/domutala/v-content",
-        },
-      ].map((tool) => {
-        return {
-          ...tool,
-          value: tool.key,
-          target: "_blank",
-          label: $t(`home.developerTools.items.${tool.key}.name`),
-        };
-      }),
+      // [
+      //   {
+      //     to: "https://persistence.opensya.com/",
+      //     target: "_blank",
+      //     label: $t(`home.projects.items.persistence.name`),
+      //   },
+      //   {
+      //     to: localePath({ name: "authen" }),
+      //     target: "_self",
+      //     label: $t(`home.projects.items.authen.name`),
+      //   },
+      // ],
     },
 
     {

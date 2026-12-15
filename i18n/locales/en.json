@@ -357,7 +357,7 @@
   },
 
   "projects": {
-    "header": { "title": "Our projects" },
+    "header": { "title": "Our projects", "footer": "All Projects" },
 
     "seo": {
       "title": "Open source projects | Opensya",
@@ -368,6 +368,65 @@
       "title": "Find the building block that fits your project",
       "description": "Do your customers need to access several applications with the same account? Does your data need to follow the same rules, however it is modified? Each project below addresses a specific need. Start with the one you are trying to solve.",
       "primaryAction": "Open source"
+    },
+
+    "items": {
+      "persistence": {
+        "name": "Persistence",
+        "category": "Data persistence",
+        "tagline": "Apply the same rules to your data, even when the entry point changes.",
+        "description": "Persistence is a persistence engine for TypeScript. It relies on a shared definition of your data to handle validation, relationships and the rules that apply to each operation.",
+        "action": "Read the Persistence documentation"
+      },
+      "authen": {
+        "name": "Authen",
+        "category": "Identity and authentication",
+        "tagline": "One account for several applications.",
+        "description": "Authen is an identity and authentication infrastructure project. We are designing it so that several applications can share the same user identity, while leaving the team free to choose its sign-in methods.",
+        "action": "Discover the Authen project"
+      },
+      "unvite": {
+        "name": "Unvite",
+        "category": "Vite integration",
+        "tagline": "Integrate Vite with the HTTP server of your choice.",
+        "description": "Unvite is a library that simplifies the integration of Vite with different HTTP servers. You can keep your existing server architecture while benefiting from Vite's development tools, including hot module replacement and server-side rendering.",
+        "action": "Discover Unvite on GitHub"
+      },
+      "runable": {
+        "name": "Runable",
+        "category": "Vue.js framework",
+        "tagline": "Keep your Vue conventions and choose your own server.",
+        "description": "Brings the conventions of {vueLink} for routing and server-side rendering, with the server of your choice.",
+        "action": "Discover Runable"
+      },
+      "vContent": {
+        "name": "v-content",
+        "category": "Dynamic content for Vue.js",
+        "tagline": "Integrate dynamic content into your Vue applications.",
+        "description": "A tool to manage and integrate content in Vue.js applications, with an approach designed to simplify its use and rendering.",
+        "action": "Discover v-content"
+      },
+      "epizod": {
+        "name": "ēpizod",
+        "category": "Forms and validation",
+        "tagline": "Define your form rules once and reuse them across environments.",
+        "description": "Lets you describe a form and its rules in a format that can be reused on both the client and the server.",
+        "action": "Discover ēpizod on GitHub"
+      },
+      "syt": {
+        "name": "Syt",
+        "category": "TypeScript configuration",
+        "tagline": "Build your TypeScript configuration with confidence.",
+        "description": "Helps you build a tsconfig.json with autocompletion and validation of its configuration.",
+        "action": "Discover Syt on GitHub"
+      },
+      "oruntime": {
+        "name": "ORuntime",
+        "category": "Compatibility across JavaScript runtimes",
+        "tagline": "Share the same code across JavaScript runtimes.",
+        "description": "Helps you share code between Node.js, Bun, Deno, Cloudflare Workers and the browser.",
+        "action": "Discover ORuntime"
+      }
     }
   },
 

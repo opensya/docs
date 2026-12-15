@@ -1,4 +1,5 @@
 import { fileURLToPath } from "node:url";
+import { sources } from "./content/utils/index";
 
 export default defineNuxtConfig({
   compatibilityDate: "2026-10-01",
@@ -70,5 +71,49 @@ export default defineNuxtConfig({
       { code: "en", name: "English", file: "en.json" },
       { code: "pt", name: "Portuguese", file: "pt.json" },
     ],
+  },
+
+  hooks: {
+    "content:file:afterParse"(ctx) {
+      const { content, collection } = ctx;
+      const source = sources[collection.name];
+      if (!source?.prefix || !content.body) return;
+
+      // Props qui contiennent un lien interne
+      const LINK_PROPS = ["href", "to"];
+
+      const rewrite = (props: any) => {
+        if (!props || typeof props !== "object") return;
+
+        for (const key of LINK_PROPS) {
+          const value = props[key];
+          if (
+            typeof value === "string" &&
+            value.startsWith("/") &&
+            !value.startsWith("//") &&
+            !(value === source.prefix || value.startsWith(`${source.prefix}/`))
+          ) {
+            props[key] = `${source.prefix}${value}`;
+          }
+        }
+      };
+
+      const visit = (node: any) => {
+        if (Array.isArray(node)) {
+          // minimark : [tag, props, ...children]
+          const [, props, ...children] = node;
+          rewrite(props);
+          children.forEach(visit);
+        } else if (node && typeof node === "object") {
+          // AST classique : { type, tag, props, children }
+          rewrite(node.props);
+          node.children?.forEach(visit);
+        }
+      };
+
+      const body: any = content.body;
+      if (Array.isArray(body.value)) body.value.forEach(visit);
+      else visit(body);
+    },
   },
 });

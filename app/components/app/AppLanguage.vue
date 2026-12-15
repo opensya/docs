@@ -4,6 +4,7 @@ const { locales, setLocale, localeProperties } = useI18n();
 
 <template>
   <UDropdownMenu
+    v-if="!$route.path.startsWith('/docs/')"
     :items="
       locales.map((locale) => ({
         value: locale.code,

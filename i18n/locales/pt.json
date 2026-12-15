@@ -357,17 +357,76 @@
   },
 
   "projects": {
-    "header": { "title": "Nossos projetos" },
-
+    "header": {
+      "title": "Os nossos projetos",
+      "footer": "Todos os projetos"
+    },
     "seo": {
       "title": "Projetos open source | Opensya",
-      "description": "Conheça os projetos da Opensya para gerenciamento de dados, autenticação e desenvolvimento de aplicações Vue e TypeScript."
+      "description": "Descubra os projetos da Opensya para a gestão de dados, autenticação e desenvolvimento de aplicações com Vue e TypeScript."
     },
-
     "hero": {
-      "title": "Encontre o bloco certo para o seu projeto",
-      "description": "Seus clientes precisam acessar várias aplicações com a mesma conta? Seus dados precisam seguir as mesmas regras, qualquer que seja a forma como são modificados? Cada projeto abaixo atende a uma necessidade específica. Comece por aquele que você quer resolver.",
+      "title": "Encontre o componente adequado ao seu projeto",
+      "description": "Os seus clientes precisam de aceder a várias aplicações com a mesma conta? Os seus dados devem seguir as mesmas regras, independentemente da forma como são alterados? Cada projeto apresentado responde a uma necessidade específica. Comece por aquela que pretende resolver.",
       "primaryAction": "Open source"
+    },
+    "items": {
+      "persistence": {
+        "name": "Persistence",
+        "category": "Persistência de dados",
+        "tagline": "Aplique as mesmas regras aos seus dados, mesmo quando o ponto de entrada muda.",
+        "description": "Persistence é um motor de persistência para TypeScript. Baseia-se numa definição comum dos seus dados para gerir a validação, as relações e as regras aplicáveis a cada operação.",
+        "action": "Ler a documentação do Persistence"
+      },
+      "authen": {
+        "name": "Authen",
+        "category": "Identidade e autenticação",
+        "tagline": "Uma única conta para várias aplicações.",
+        "description": "Authen é um projeto de infraestrutura de identidade e autenticação. Estamos a concebê-lo para que várias aplicações possam partilhar a mesma identidade de utilizador, permitindo à equipa escolher os seus métodos de autenticação.",
+        "action": "Descobrir o projeto Authen"
+      },
+      "unvite": {
+        "name": "Unvite",
+        "category": "Integração do Vite",
+        "tagline": "Integre o Vite com o servidor HTTP da sua escolha.",
+        "description": "Unvite é uma biblioteca que simplifica a integração do Vite com diferentes servidores HTTP. Pode manter a arquitetura do seu servidor e beneficiar das ferramentas de desenvolvimento do Vite, incluindo a substituição de módulos a quente e a renderização no lado do servidor.",
+        "action": "Descobrir Unvite no GitHub"
+      },
+      "runable": {
+        "name": "Runable",
+        "category": "Framework Vue.js",
+        "tagline": "Mantenha as convenções do Vue e escolha o seu servidor.",
+        "description": "Disponibiliza as convenções do {vueLink} para o encaminhamento de rotas e a renderização no lado do servidor, com o servidor da sua escolha.",
+        "action": "Descobrir Runable"
+      },
+      "vContent": {
+        "name": "v-content",
+        "category": "Conteúdo dinâmico para Vue.js",
+        "tagline": "Integre conteúdo dinâmico nas suas aplicações Vue.",
+        "description": "Uma ferramenta para gerir e integrar conteúdo em aplicações Vue.js, com uma abordagem concebida para simplificar a sua utilização e renderização.",
+        "action": "Descobrir v-content"
+      },
+      "epizod": {
+        "name": "ēpizod",
+        "category": "Formulários e validação",
+        "tagline": "Defina uma única vez as regras dos seus formulários e reutilize-as em diferentes ambientes.",
+        "description": "Permite descrever um formulário e as suas regras num formato reutilizável tanto no cliente como no servidor.",
+        "action": "Descobrir ēpizod no GitHub"
+      },
+      "syt": {
+        "name": "Syt",
+        "category": "Configuração TypeScript",
+        "tagline": "Crie a sua configuração TypeScript com confiança.",
+        "description": "Ajuda a construir um tsconfig.json com preenchimento automático e validação da sua configuração.",
+        "action": "Descobrir Syt no GitHub"
+      },
+      "oruntime": {
+        "name": "ORuntime",
+        "category": "Compatibilidade entre ambientes de execução JavaScript",
+        "tagline": "Partilhe o mesmo código entre diferentes ambientes de execução JavaScript.",
+        "description": "Ajuda a partilhar código entre Node.js, Bun, Deno, Cloudflare Workers e o navegador.",
+        "action": "Descobrir ORuntime"
+      }
     }
   },
 

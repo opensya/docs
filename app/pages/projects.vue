@@ -10,57 +10,16 @@ definePageMeta({
   },
 });
 
-const localePath = useLocalePath();
-
 const projects = [
-  {
-    key: "persistence",
-    url: "https://persistence.opensya.com",
-    target: "_blank",
-  },
-  {
-    key: "unvite",
-    url: "https://github.com/opensya/unvite",
-    target: "_blank",
-  },
-  {
-    key: "authen",
-    url: localePath({ name: "authen" }),
-    target: "_self",
-  },
+  "runable",
+  "unvite",
+  "persistence",
+  "oruntime",
+  "epizod",
+  "syt",
+  "vContent",
+  "authen",
 ] as const;
-
-const tools = computed(() => {
-  return [
-    {
-      key: "runable",
-      url: "https://runablejs.com",
-    },
-
-    {
-      key: "oruntime",
-      url: "https://oruntime.opensya.com",
-    },
-    {
-      key: "epizod",
-      url: "https://github.com/domutala/epizod",
-    },
-    {
-      key: "syt",
-      url: "https://github.com/domutala/syt",
-    },
-    {
-      key: "vContent",
-      url: "https://github.com/domutala/v-content",
-    },
-  ].map((tool) => {
-    return {
-      ...tool,
-      value: tool.key,
-      label: $t(`home.developerTools.items.${tool.key}.name`),
-    };
-  });
-});
 </script>
 
 <template>
@@ -119,33 +78,17 @@ const tools = computed(() => {
     class="relative py-16 sm:py-24"
   >
     <UContainer>
-      <header data-slot="header" class="mb-8 max-w-3xl space-y-4 sm:mb-12">
-        <h2 id="projects-title" class="font-notch-title text-h2 text-fg">
-          {{ $t("home.projects.title") }}
-        </h2>
-
-        <p class="text-pretty text-lg font-medium text-fg">
-          {{ $t("home.projects.lead") }}
-        </p>
-
-        <p
-          class="max-w-2xl text-pretty text-body text-ink-600 dark:text-fg-muted"
-        >
-          {{ $t("home.projects.description") }}
-        </p>
-      </header>
-
       <div data-slot="grid" class="grid gap-4 md:grid-cols-3 md:gap-4 group">
         <AppFrame
-          v-for="project in projects"
-          :key="project.key"
+          v-for="key in projects"
+          :key="key"
           tag="article"
           data-slot="project"
-          class="relative group flex h-full flex-col border border-border rounded-2xl group-hover:opacity-30 hover:opacity-100 hover:bg-accented/50 shadow-xs"
+          class="relative group flex h-full flex-col border border-border rounded-2xl hover:opacity-100 hover:bg-accented/50 shadow-xs"
         >
           <NuxtLink
-            :to="project.url"
-            :target="project.target"
+            :to="$localePath(Projects[key].url)"
+            :target="Projects[key].target"
             class="absolute inset-0"
           >
           </NuxtLink>
@@ -154,15 +97,15 @@ const tools = computed(() => {
             class="flex-1 space-y-4 p-6 sm:p-8 bg- rounded- border-b border-border pointer-events-none"
           >
             <h3 class="font-display text-h3 text-fg">
-              {{ $t(`home.projects.items.${project.key}.name`) }}
+              {{ $t(`projects.items.${key}.name`) }}
             </h3>
 
             <p class="text-pretty text-lg font-medium text-fg">
-              {{ $t(`home.projects.items.${project.key}.tagline`) }}
+              {{ $t(`projects.items.${key}.tagline`) }}
             </p>
 
             <p class="text-pretty text-body text-fg opacity-75">
-              {{ $t(`home.projects.items.${project.key}.description`) }}
+              {{ $t(`projects.items.${key}.description`) }}
             </p>
           </div>
 
@@ -179,101 +122,10 @@ const tools = computed(() => {
             </div> -->
 
           <UIcon
-            :name="
-              project.target === '_blank'
-                ? 'i-lucide-arrow-up-right'
-                : 'i-lucide-arrow-right'
-            "
+            v-if="Projects[key].target === '_blank'"
+            name="i-lucide-arrow-up-right"
             class="absolute top-5 right-5 size-4 transition-transform group-hover:text-primary group-hover:translate-x-0.5 motion-reduce:transform-none"
           />
-        </AppFrame>
-      </div>
-    </UContainer>
-  </section>
-
-  <!-- Outils développeurs -->
-  <section id="developer-tools" class="py-24">
-    <UContainer>
-      <div class="max-w-2xl">
-        <!-- <p class="section-eyebrow">{{ $t("home.tools.eyebrow") }}</p> -->
-
-        <h2 class="mt-4 text-4xl font-notch">
-          {{ $t("home.developerTools.title") }}
-        </h2>
-
-        <p class="mt-5 text-lg font-light">
-          {{ $t("home.developerTools.description") }}
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-8">
-        <AppFrame
-          v-for="{ key, label, url } in tools"
-          :key="key"
-          class="relative group rounded-xl p-5 md:p-8 hover:bg-accented/50"
-        >
-          <UIcon
-            name="i-lucide-arrow-up-right"
-            class="absolute top-5 right-5 size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-            aria-hidden="true"
-          />
-
-          <a
-            :href="url"
-            class="arrow-link mt-5 absolute inset-0"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-          </a>
-
-          <div class="pointer-events-none group relative flex flex-col h-full">
-            <h3 class="font-notch text-2xl">
-              {{ label }}
-              <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
-            </h3>
-            <p class="text-sm text-muted">
-              {{ $t(`home.developerTools.items.${key}.category`) }}
-            </p>
-
-            <div class="mt-5"></div>
-
-            <i18n-t
-              v-if="key === 'runable'"
-              keypath="home.developerTools.items.runable.description"
-              scope="global"
-              tag="p"
-            >
-              <template #vueLink>
-                <a
-                  href="https://vuejs.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="underline underline-offset-2 mr-1"
-                >
-                  Vue.js
-                </a>
-              </template>
-            </i18n-t>
-
-            <p v-else>
-              {{ $t(`home.developerTools.items.${key}.description`) }}
-            </p>
-
-            <!-- <p class="mt-5">
-              {{ $t(`home.developerTools.items.${key}.description`) }}
-            </p> -->
-
-            <div class="mt-auto">
-              <a
-                :href="url"
-                class="arrow-link mt-5 pointer-events-auto"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {{ $t(`home.developerTools.items.${key}.action`) }}
-              </a>
-            </div>
-          </div>
         </AppFrame>
       </div>
     </UContainer>
