@@ -57,7 +57,7 @@ const projects = computed(() => {
 const items = computed(() => {
   const items: NavigationMenuItem[] = [
     {
-      label: $t("project.title"),
+      label: $t("projects.header.title"),
       slot: "projects" as const,
       to: localePath({ name: "projects" }),
       children: projects.value,

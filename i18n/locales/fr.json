@@ -356,7 +356,8 @@
     }
   },
 
-  "projects": {
+  "projects0": {
+    "title": "Nos projcts",
     "header": { "title": "Nos projcts" },
 
     "seo": {
