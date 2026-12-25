@@ -1,15 +1,23 @@
 import type { Ref } from "vue";
-import type { Collections } from "@nuxt/content";
+import type {
+  Collections,
+  ContentNavigationItem,
+  PageCollections,
+} from "@nuxt/content";
 
 type CollectionItem = Collections[keyof Collections];
 
-export function useQueryCollection<T extends CollectionItem = CollectionItem>(
-  slug: Ref<string>,
+function useContent<T extends unknown>(
+  cb: (collectioName: keyof Collections) => Promise<T | null>,
   {
     collection = "content",
     isBlog = false,
     useLocale = true,
-  }: { collection?: string; isBlog?: boolean; useLocale?: boolean } = {},
+  }: {
+    collection?: string;
+    isBlog?: boolean;
+    useLocale?: boolean;
+  } = {},
 ) {
   const { locale, localeCodes } = useI18n();
 
@@ -22,17 +30,9 @@ export function useQueryCollection<T extends CollectionItem = CollectionItem>(
     return segments.join("_") as keyof Collections;
   }
 
-  async function findContent(code?: string): Promise<T | null> {
-    const content = await queryCollection(getCollectionName(code))
-      .path(slug.value)
-      .first();
-
-    return content as T | null;
-  }
-
   async function resolveContent(): Promise<T | null> {
     if (!useLocale) {
-      return findContent();
+      return cb(getCollectionName());
     }
 
     const codes = [
@@ -41,7 +41,7 @@ export function useQueryCollection<T extends CollectionItem = CollectionItem>(
     ];
 
     for (const code of codes) {
-      const content = await findContent(code);
+      const content = await cb(getCollectionName(code));
 
       if (content) return content;
     }
@@ -49,9 +49,34 @@ export function useQueryCollection<T extends CollectionItem = CollectionItem>(
     return null;
   }
 
-  const key = computed(() =>
-    ["query-collection", getCollectionName(locale.value), slug.value].join(":"),
-  );
+  return resolveContent;
+}
 
-  return useAsyncData<T | null>(key, resolveContent);
+export function useQueryCollection<T extends CollectionItem = CollectionItem>(
+  slug: Ref<string>,
+  options: Parameters<typeof useContent>[1] = {},
+) {
+  return useContent<T>(async (collectioName) => {
+    const content = await queryCollection(collectioName)
+      .path(slug.value)
+      .first();
+
+    return content as T | null;
+  }, options);
+}
+
+export function useqSeryCollectionItemSurroundings<
+  T extends ContentNavigationItem[] = ContentNavigationItem[],
+>(slug: Ref<string>, options: Parameters<typeof useContent>[1] = {}) {
+  return useContent<T>(async (collectioName) => {
+    const content = await queryCollectionItemSurroundings(
+      collectioName as keyof PageCollections,
+      slug.value,
+      {
+        fields: ["description"],
+      },
+    );
+
+    return content as T | null;
+  }, options);
 }

@@ -36,14 +36,31 @@ const { data: navigation } = await useAsyncData(
   { watch: [routePath] },
 );
 
-const { data: page } = await useQueryCollection<UnviteDocsCollectionItem>(
-  routePath,
-  { useLocale: false, collection: collectionSource.value.key },
+const { data: page } = await useAsyncData(
+  `query-collections:${routePath.value}`,
+  () => {
+    return useQueryCollection<UnviteDocsCollectionItem>(routePath, {
+      useLocale: false,
+      collection: collectionSource.value!.key,
+    })();
+  },
+  { watch: [routePath] },
 );
 
 if (!page.value) {
   throw createError({ status: 404, statusText: "Page not found", fatal: true });
 }
+
+const { data: surround } = await useAsyncData(
+  `query-collections-surround:${routePath.value}`,
+  () => {
+    return useqSeryCollectionItemSurroundings(routePath, {
+      useLocale: false,
+      collection: collectionSource.value!.key,
+    })();
+  },
+  { watch: [routePath] },
+);
 
 const headline = computed(() =>
   findPageHeadline(navigation?.value, page.value?.path),
@@ -53,6 +70,7 @@ const headline = computed(() =>
 <template>
   <UPage
     v-if="page"
+    :key="routePath"
     :ui="{
       center: 'lg:max-w-3xl mx-auto',
       right: 'lg:mt-16 max-lg:hidden',
@@ -119,8 +137,8 @@ const headline = computed(() =>
     <UPageBody>
       <ContentRenderer v-if="page" :value="page" />
 
-      <!-- <div
-        v-if="surround"
+      <div
+        v-if="surround?.some((v) => v !== null)"
         class="rounded-lg bg-muted p-1 border border-default flex items-center h-20 gap-1"
       >
         <UButton
@@ -154,7 +172,7 @@ const headline = computed(() =>
 
           Next
         </UButton>
-      </div> -->
+      </div>
 
       <!-- <UContentSurround :surround="surround" /> -->
     </UPageBody>
