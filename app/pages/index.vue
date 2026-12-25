@@ -5,7 +5,7 @@ useSeoMeta({
   twitterCard: "summary",
 });
 
-definePageMeta({ colorMode: "dark" });
+definePageMeta({ colorMode: "light" });
 
 const projects = ["runable", "unvite", "persistence"] as const;
 const tools = ["oruntime", "epizod", "syt", "vContent"] as const;
@@ -31,15 +31,15 @@ const currentItem = ref(2);
     <section
       class="relative lg:h-screen flex flex-col justify- overflow-hidden border-b- border-border text-"
     >
-      <!-- <img
-          src="/images/n1.gif"
-          alt=""
-          class="pointer-events-none absolute top-1/2 right-0 -translate-y-1/2 h-full w-full object-cover object-center"
-        /> -->
+      <img
+        src="/images/n1.gif"
+        alt=""
+        class="pointer-events-none absolute top-1/2 right-0 -translate-y-1/2 h-full w-full object-cover object-center"
+      />
 
-      <!-- <div
-          class="absolute inset-0 backdrop-blur-xl bg-radial-[at_25%_25%] from-ink-50/80 to-ink-200/80"
-        ></div> -->
+      <div
+        class="absolute inset-0 backdrop-blur-xl bg-radial-[at_25%_25%] from-ink-50/80 to-ink-200/80"
+      ></div>
 
       <!-- <div
         class="absolute inset-0 bg-linear-to-b from-transparent lg:from-default via-transparent to-default"
@@ -58,7 +58,7 @@ const currentItem = ref(2);
       ></div> -->
 
       <div
-        class="absolute inset-0 bg-linear-to-br from-bg to-neutral-300 dark:to-neutral-800"
+        class="absolute inset-0 bg-linear-to-br from-bg to-neutral-200/0 dark:to-neutral-800"
       >
         <div
           aria-hidden="true"
@@ -75,40 +75,40 @@ const currentItem = ref(2);
       <div
         class="relative mt-24 md:mt-40 flex flex-col justify-start text- h-full"
       >
-        <UContainer
-          class="relative mb-auto sm:-rotate-4 flex flex-col gap-5 max-w-4xl"
-        >
+        <UContainer class="relative mb-auto sm:-rotate-4">
           <!-- <h1 class="max-w-9xl font-notch text-hero-sm mt-auto">
           {{ $t("home.hero.title") }}
         </h1> -->
 
-          <h1 class="max-w-4xl font-notch lg:mt-24 lg:ml- lg:text-">
-            <!-- text-3xl md:text-6xl  -->
-            {{ $t("home.hero.title") }}
-          </h1>
+          <div class="max-w-4xl flex flex-col justify-start gap-5">
+            <h1 class="max-w-4xl font-notch lg:mt-24 lg:ml- lg:text-">
+              <!-- text-3xl md:text-6xl  -->
+              {{ $t("home.hero.title") }}
+            </h1>
 
-          <div class="max-lg:order-3">
-            <UButton
-              :to="$localePath({ name: 'projects' })"
-              rel="noopener noreferrer"
-              variant="solid"
-              color="primary"
-              size="3xl"
-              class="font-normal group rounded-4xl"
-            >
-              <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
-              {{ $t("home.hero.primaryAction") }}
+            <div class="max-lg:order-3">
+              <UButton
+                :to="$localePath({ name: 'projects' })"
+                rel="noopener noreferrer"
+                variant="solid"
+                color="primary"
+                size="3xl"
+                class="font-normal group rounded-4xl"
+              >
+                <!-- <UIcon name="i-lucide-message-circle-check" class="size-4" /> -->
+                {{ $t("home.hero.primaryAction") }}
 
-              <UIcon
-                name="i-lucide-arrow-right"
-                class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
-              />
-            </UButton>
+                <UIcon
+                  name="i-lucide-arrow-right"
+                  class="size-4 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none"
+                />
+              </UButton>
+            </div>
+
+            <p class="max-w-150 text- lg:ml-auto lg:text-right">
+              {{ $t("home.hero.description") }}
+            </p>
           </div>
-
-          <p class="max-w-150 text- lg:ml-auto lg:text-right">
-            {{ $t("home.hero.description") }}
-          </p>
         </UContainer>
 
         <section class="mt-10 relative z-51 mb-16 bg-">
@@ -463,7 +463,7 @@ const currentItem = ref(2);
           class="absolute inset-0 bg-default/10 lg:hiddend backdrop-blur-2xl"
         /> -->
 
-        <UContainer class="relative sm:rotate-3">
+        <UContainer class="relative sm:-rotate-3">
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div>
               <h1
