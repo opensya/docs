@@ -11,9 +11,15 @@ withDefaults(
   { expandHeader: true },
 );
 
+const { locale } = useI18n();
 const localePath = useLocalePath();
 const route = useRoute();
-const routePath = computed(() => withoutTrailingSlash(route.path));
+const routePath = computed(() => {
+  return withoutTrailingSlash(route.path).replace(
+    new RegExp(`^\/${locale.value}`),
+    "",
+  );
+});
 
 const source = computed(() => {
   const source = Object.entries(sources).find(([key, source]) =>

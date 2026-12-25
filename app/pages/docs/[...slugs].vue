@@ -6,7 +6,13 @@ import { withoutTrailingSlash } from "ufo";
 
 import { sources } from "~~/content/utils";
 
-const routePath = computed(() => withoutTrailingSlash(route.path));
+const { locale } = useI18n();
+const routePath = computed(() => {
+  return withoutTrailingSlash(route.path).replace(
+    new RegExp(`^\/${locale.value}`),
+    "",
+  );
+});
 const route = useRoute();
 
 const collectionSource = computed(() => {
