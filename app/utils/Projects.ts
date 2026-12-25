@@ -44,7 +44,7 @@ export const Projects: Record<(typeof ProjectKeys)[number], IProject> = {
   oruntime: {
     key: "oruntime",
     url: "/docs/oruntime",
-    github: "https://github.com/oruntime/epizod",
+    github: "https://github.com/opensya/oruntime",
   },
   epizod: {
     key: "epizod",

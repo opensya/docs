@@ -58,7 +58,7 @@ const currentItem = ref(2);
       ></div> -->
 
       <div
-        class="absolute inset-0 bg-linear-to-br from-bg to-neutral-200/0 dark:to-neutral-800"
+        class="absolute inset-0 bg-linear-to-br from-bg to-neutral-200/0 dark:to-neutral-800/80"
       >
         <div
           aria-hidden="true"
