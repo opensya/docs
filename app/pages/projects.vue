@@ -19,6 +19,7 @@ const projects = [
   "syt",
   "vContent",
   "authen",
+  "unchat",
 ] as const;
 </script>
 

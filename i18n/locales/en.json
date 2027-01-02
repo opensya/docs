@@ -371,6 +371,13 @@
     },
 
     "items": {
+      "unchat": {
+        "name": "Unchat",
+        "category": "End-to-end encryption",
+        "tagline": "Add end-to-end encryption to your JavaScript applications.",
+        "description": "Unchat is an infrastructure in development, based on the Messaging Layer Security (MLS) protocol and designed so that the server does not decrypt messages. It is not yet ready for production.",
+        "action": "Discover Unchat on GitHub"
+      },
       "persistence": {
         "name": "Persistence",
         "category": "Data persistence",

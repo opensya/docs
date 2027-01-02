@@ -40,7 +40,7 @@ onUnmounted(() => {
 });
 
 const projects = computed(() => {
-  const p = ["runable", "persistence", "unvite"] as const;
+  const p = ["runable", "persistence", "unchat"] as const;
   const projects: NavigationMenuChildItem[] = [
     ...p.map((key) => ({
       key,

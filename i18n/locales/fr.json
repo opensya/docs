@@ -567,6 +567,13 @@
       "primaryAction": "Open source"
     },
     "items": {
+      "unchat": {
+        "name": "Unchat",
+        "category": "Chiffrement de bout en bout",
+        "tagline": "Ajoutez le chiffrement de bout en bout à vos applications JavaScript.",
+        "description": "Unchat est une infrastructure en cours de développement, fondée sur le protocole Messaging Layer Security (MLS) et conçue pour que le serveur ne déchiffre pas les messages. Elle n’est pas encore prête pour la production.",
+        "action": "Découvrir Unchat sur GitHub"
+      },
       "persistence": {
         "name": "Persistence",
         "category": "Persistance des données",

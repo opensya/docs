@@ -1,0 +1,103 @@
+diff --git a/app/layouts/tools.vue b/app/layouts/tools.vue
+index c516336..17f0742 100644
+--- a/app/layouts/tools.vue
++++ b/app/layouts/tools.vue
+@@ -57,6 +57,7 @@ const projects = computed(() => {
+     "syt",
+     "vContent",
+     "authen",
++    "unchat",
+   ] as const;
+ 
+   return projects.map((key) => ({
+diff --git a/app/pages/projects.vue b/app/pages/projects.vue
+index d8814f8..cd1adad 100644
+--- a/app/pages/projects.vue
++++ b/app/pages/projects.vue
+@@ -19,6 +19,7 @@ const projects = [
+   "syt",
+   "vContent",
+   "authen",
++  "unchat",
+ ] as const;
+ </script>
+ 
+diff --git a/app/utils/Projects.ts b/app/utils/Projects.ts
+index a2dbcea..45b74e0 100644
+--- a/app/utils/Projects.ts
++++ b/app/utils/Projects.ts
+@@ -11,6 +11,7 @@ export const ProjectKeys = [
+   "persistence",
+   "unvite",
+   "authen",
++  "unchat",
+   "runable",
+   "oruntime",
+   "epizod",
+@@ -35,6 +36,12 @@ export const Projects: Record<(typeof ProjectKeys)[number], IProject> = {
+     target: "_blank",
+     github: "https://github.com/opensya/authen",
+   },
++  unchat: {
++    key: "unchat",
++    url: "https://github.com/opensya/unchat",
++    target: "_blank",
++    github: "https://github.com/opensya/unchat",
++  },
+   runable: {
+     key: "runable",
+     url: "https://runablejs.com",
+diff --git a/i18n/locales/en.json b/i18n/locales/en.json
+index 1e9e16d..7245c8b 100644
+--- a/i18n/locales/en.json
++++ b/i18n/locales/en.json
+@@ -371,6 +371,13 @@
+     },
+ 
+     "items": {
++      "unchat": {
++        "name": "Unchat",
++        "category": "End-to-end encryption",
++        "tagline": "Add end-to-end encryption to your JavaScript applications.",
++        "description": "Unchat is an infrastructure in development, based on the Messaging Layer Security (MLS) protocol and designed so that the server does not decrypt messages. It is not yet ready for production.",
++        "action": "Discover Unchat on GitHub"
++      },
+       "persistence": {
+         "name": "Persistence",
+         "category": "Data persistence",
+diff --git a/i18n/locales/fr.json b/i18n/locales/fr.json
+index cdfbc9b..e2476f2 100644
+--- a/i18n/locales/fr.json
++++ b/i18n/locales/fr.json
+@@ -567,6 +567,13 @@
+       "primaryAction": "Open source"
+     },
+     "items": {
++      "unchat": {
++        "name": "Unchat",
++        "category": "Chiffrement de bout en bout",
++        "tagline": "Ajoutez le chiffrement de bout en bout à vos applications JavaScript.",
++        "description": "Unchat est une infrastructure en cours de développement, fondée sur le protocole Messaging Layer Security (MLS) et conçue pour que le serveur ne déchiffre pas les messages. Elle n’est pas encore prête pour la production.",
++        "action": "Découvrir Unchat sur GitHub"
++      },
+       "persistence": {
+         "name": "Persistence",
+         "category": "Persistance des données",
+diff --git a/i18n/locales/pt.json b/i18n/locales/pt.json
+index 4b6a144..70b895f 100644
+--- a/i18n/locales/pt.json
++++ b/i18n/locales/pt.json
+@@ -371,6 +371,13 @@
+       "primaryAction": "Open source"
+     },
+     "items": {
++      "unchat": {
++        "name": "Unchat",
++        "category": "Encriptação de ponta a ponta",
++        "tagline": "Adicione encriptação de ponta a ponta às suas aplicações JavaScript.",
++        "description": "Unchat é uma infraestrutura em desenvolvimento, baseada no protocolo Messaging Layer Security (MLS) e concebida para que o servidor não desencripte as mensagens. Ainda não está pronta para produção.",
++        "action": "Descobrir Unchat no GitHub"
++      },
+       "persistence": {
+         "name": "Persistence",
+         "category": "Persistência de dados",

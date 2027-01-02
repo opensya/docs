@@ -11,6 +11,7 @@ export const ProjectKeys = [
   "persistence",
   "unvite",
   "authen",
+  "unchat",
   "runable",
   "oruntime",
   "epizod",
@@ -34,6 +35,12 @@ export const Projects: Record<(typeof ProjectKeys)[number], IProject> = {
     url: "https://github.com/opensya/authen",
     target: "_blank",
     github: "https://github.com/opensya/authen",
+  },
+  unchat: {
+    key: "unchat",
+    url: "https://unchat.opensya.com",
+    target: "_blank",
+    github: "https://github.com/opensya/unchat",
   },
   runable: {
     key: "runable",

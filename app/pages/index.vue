@@ -7,8 +7,8 @@ useSeoMeta({
 
 definePageMeta({ colorMode: "light" });
 
-const projects = ["runable", "unvite", "persistence"] as const;
-const tools = ["oruntime", "epizod", "syt", "vContent"] as const;
+const projects = ["unchat", "runable", "persistence"] as const;
+const tools = ["unvite", "oruntime", "epizod", "syt"] as const;
 
 const currentItem = ref(2);
 </script>
@@ -342,17 +342,16 @@ const currentItem = ref(2);
 
             <div class="pointer-events-none group relative flex flex-col">
               <h3 class="font-notch text-2xl">
-                {{ $t(`home.developerTools.items.${key}.name`) }}
-                <!-- {{ $t(`home.projects.items.${key}.name`) }} -->
+                {{ $t(`projects.items.${key}.name`) }}
               </h3>
               <p class="text-sm text-muted">
-                {{ $t(`home.developerTools.items.${key}.category`) }}
+                {{ $t(`projects.items.${key}.category`) }}
               </p>
 
               <div class="mt-5"></div>
 
               <p>
-                {{ $t(`home.developerTools.items.${key}.description`) }}
+                {{ $t(`projects.items.${key}.tagline`) }}
               </p>
 
               <!-- <p class="mt-5">

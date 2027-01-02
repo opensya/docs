@@ -371,6 +371,13 @@
       "primaryAction": "Open source"
     },
     "items": {
+      "unchat": {
+        "name": "Unchat",
+        "category": "Encriptação de ponta a ponta",
+        "tagline": "Adicione encriptação de ponta a ponta às suas aplicações JavaScript.",
+        "description": "Unchat é uma infraestrutura em desenvolvimento, baseada no protocolo Messaging Layer Security (MLS) e concebida para que o servidor não desencripte as mensagens. Ainda não está pronta para produção.",
+        "action": "Descobrir Unchat no GitHub"
+      },
       "persistence": {
         "name": "Persistence",
         "category": "Persistência de dados",

@@ -49,6 +49,7 @@ const { data: searchSections } = await useAsyncData(
 
 const projects = computed(() => {
   const projects = [
+    "unchat",
     "runable",
     "unvite",
     "persistence",
